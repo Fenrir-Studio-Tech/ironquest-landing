@@ -6,7 +6,169 @@
     <description>Articles on short gym programs, shoulder width, body fat and gym apps, with the sets, reps and calorie numbers for each one.</description>
     <language>en</language>
     <atom:link href="https://ironquest.app/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Gym apps with ranks: what each ranking system measures</title>
+      <link>https://ironquest.app/blog/gym-apps-with-ranks</link>
+      <guid isPermaLink="true">https://ironquest.app/blog/gym-apps-with-ranks</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Owen Ferris</dc:creator>
+      <description>Gym apps with ranks measure 1 of 3 things. Liftoff, Gym Rank, Stronger and Gymgress rank the weight you lift, adjusted for your bodyweight. GymLevels pays XP for every set you log. IronQuest ranks consistency, with 18 tiers from E I to S III climbed on XP from sessions, daily steps and quests. Pick a strength rank to compare your bench press, and a consistency rank if showing up 3 times a week is the hard part.</description>
+      <content:encoded><![CDATA[<p>A rank in a gym app measures 1 of 3 things: how heavy you lift compared with other lifters, how much work you log, or how often you turn up. Of the 6 iPhone apps below, 4 rank strength, 1 pays XP for every set and 1 ranks consistency. The rank decides who climbs. In a strength app, the lifter with the heavier bench press sits higher, whatever their training history. In IronQuest, a beginner on 3 sessions a week climbs from E by showing up.</p>
+<h2 id="what-does-the-rank-measure-in-each-app">What does the rank measure in each app?</h2>
+<p>The rank measures your lifts in 4 of the 6 apps, logged work in 1, and attendance in 1. The table groups them by that, with no order of merit. Every fact was read on the app&#39;s US App Store page or its own site on 29 Nov 2026. The <a href="https://ironquest.app/compare">IronQuest comparison pages</a> hold the full feature tables for Liftoff, Hevy, Strong, Fitbod and MacroFactor.</p>
+<table>
+<thead>
+<tr>
+<th>App</th>
+<th>What the rank measures</th>
+<th>Rank ladder</th>
+<th>Platforms</th>
+<th>Price on the US App Store</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Liftoff</td>
+<td>Estimated one-rep max, adjusted for bodyweight and sex</td>
+<td>9 ranks, Wood to Olympian</td>
+<td>iPhone, iPad, Apple Watch, Android</td>
+<td>Core tracking free. Liftoff Pro listed from $3.99 to $79.99, billing periods not named</td>
+</tr>
+<tr>
+<td>Gym Rank</td>
+<td>Percentile against other lifters, adjusted for bodyweight and age</td>
+<td>9 tiers of 5 divisions, Iron to Ascendant</td>
+<td>iPhone, iPad</td>
+<td>Free download. Yearly plans $29.99 and $39.99, monthly $3.99 and $8.99, weekly $3.99, lifetime $79.99</td>
+</tr>
+<tr>
+<td>Stronger</td>
+<td>Lifts against strength standards for bodyweight and sex</td>
+<td>18 ranks, Beginner I to World Class III</td>
+<td>iPhone, Android</td>
+<td>Free download. The rank needs Stronger Pro, with annual plans listed from $29.99 to $69.99, monthly $12.99</td>
+</tr>
+<tr>
+<td>Gymgress</td>
+<td>Squat, bench and deadlift scored with DOTS</td>
+<td>7 ranks, Iron to Elite</td>
+<td>iPhone only</td>
+<td>Free, no subscription</td>
+</tr>
+<tr>
+<td>GymLevels</td>
+<td>XP for every rep, set and workout</td>
+<td>Player level, plus 16 ranks per muscle group, Untrained to Legend</td>
+<td>iPhone only</td>
+<td>Every feature needs a trial or a subscription. Annual plans $29.99 to $59.99</td>
+</tr>
+<tr>
+<td>IronQuest</td>
+<td>XP from sessions, daily steps and quests</td>
+<td>18 tiers, E I to S III</td>
+<td>iPhone only</td>
+<td>Yearly plans $29.99 to $59.99, monthly $9.99, weekly $9.99, 14-day free trial for eligible players</td>
+</tr>
+</tbody></table>
+<p>Facts checked on 29 Nov 2026. Prices change, so the App Store shows the price for your country before you pay.</p>
+<h2 id="how-do-the-strength-ranks-work">How do the strength ranks work?</h2>
+<p>A strength rank turns the weight you lift into a score, then places the score on a ladder. Each app does the maths a little differently.</p>
+<p>Liftoff estimates your one-rep max from every set you log and scores it from 1 to 1,000, adjusted for your bodyweight and sex. The rating lands on 1 of 9 ranks: Wood, Bronze, Silver, Gold, Platinum, Diamond, Champion, Titan and Olympian. Your ratings per muscle roll up into an overall rank, and leaderboards put you against friends, your country and the world in weekly cohorts.</p>
+<p>Gym Rank turns each set into a percentile against other lifters, adjusted for bodyweight and age. It ranks 160+ exercises and gives you 1 overall rank plus 1 for each of 9 muscle groups. The ladder has 9 tiers of 5 divisions each, so 45 steps, from Iron to Ascendant.</p>
+<p>Stronger compares your lifts with strength standards for your bodyweight and sex, across 12 muscle groups. Its 6 levels run from Beginner to World Class, in 18 ranks from Beginner I to World Class III.</p>
+<p>Gymgress scores only the squat, bench and deadlift, with the DOTS formula, from the heaviest weight you have lifted, with no one-rep max estimate. The ladder has 7 ranks: Iron, Bronze from 150, Silver from 225, Gold from 300, Platinum from 350, Diamond from 400 and Elite from 450 DOTS.</p>
+<h2 id="what-does-a-rank-based-on-logged-work-measure">What does a rank based on logged work measure?</h2>
+<p>GymLevels pays XP for every rep, set and workout you log, and that XP climbs a player level. On top, each of 17 muscle groups carries its own rank, with 16 ranks from Untrained to Legend. Its App Store page doesn&#39;t say what moves a muscle from one rank to the next.</p>
+<p>An XP rank rewards volume: a 25-set session pays more than a 15-set one. Hitting a personal record and finishing challenges also level up the profile. GymLevels adds a streak with up to 2 freezes a week and milestones at 7, 30, 100 and 365 days.</p>
+<p>The listing says every feature, the workouts and the muscle ranks included, needs an active trial or a paid plan, with annual plans listed at $29.99, $39.99 and $59.99.</p>
+<h2 id="how-does-the-ironquest-rank-from-e-to-s-work">How does the IronQuest rank from E to S work?</h2>
+<p>IronQuest ranks consistency. Every completed session pays 500 XP, plus 100 XP per completed set and 200 XP per new record. Daily steps pay XP at 5 milestones, and daily and weekly quests pay more. That XP moves you through 6 ranks, E, D, C, B, A and S, each split into 3 tiers.</p>
+<p>A week on the <a href="https://ironquest.app/3-day-workout-program">3-day workout program</a>, at 10,000 steps a day and with no record set, pays 11,350 XP. The 3 sessions hold 60 working sets in 125 minutes.</p>
+<table>
+<thead>
+<tr>
+<th>Source of XP</th>
+<th>Count in the week</th>
+<th>XP</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>V-Taper, 21 sets</td>
+<td>1 session</td>
+<td>2,600 XP</td>
+</tr>
+<tr>
+<td>Iron Legs, 18 sets</td>
+<td>1 session</td>
+<td>2,300 XP</td>
+</tr>
+<tr>
+<td>Boulder Shoulders, 21 sets</td>
+<td>1 session</td>
+<td>2,600 XP</td>
+</tr>
+<tr>
+<td>10,000 steps a day (2,500, 5,000 and 10,000 milestones: 50, 150 and 350 XP)</td>
+<td>7 days</td>
+<td>3,850 XP</td>
+</tr>
+<tr>
+<td>Week total, before quests and achievement cards</td>
+<td></td>
+<td>11,350 XP</td>
+</tr>
+</tbody></table>
+<p>E II starts at 1,730 XP, so the first session moves you up. E III starts at 10,647 XP and falls inside the first week. At 11,350 XP a week, D I, which starts at 30,825 XP, arrives during week 3.</p>
+<h2 id="which-kind-of-rank-suits-which-lifter">Which kind of rank suits which lifter?</h2>
+<p>Pick by the question you want the app to answer.</p>
+<p>If you want to know where your bench press sits next to lifters of your bodyweight, a strength rank answers it, and IronQuest doesn&#39;t. Gymgress does it for free on the 3 powerlifts. Liftoff ranks 400 exercises with free core tracking, runs on Android and Apple Watch, and puts you on country and world leaderboards. Gym Rank is the one to try if you want weekly leagues against lifters at your level.</p>
+<p>A strength rank moves slowly once the beginner gains stop. Your rank then climbs only when the lift does, and a stalled bench press means a stalled rank for months. A consistency rank keeps paying for the sessions you turn up to. Mazeas, Duclos, Pereira and Chalabaev&#39;s <a rel="noopener" href="https://doi.org/10.2196/26779">2022 meta-analysis</a> of 16 randomised trials found game mechanics raised physical activity by a small to medium amount, and part of the effect was still there about 14 weeks after the programs ended.</p>
+<p>IronQuest suits a lifter whose goal is a V-shaped body more than a heavy total. The <a href="https://ironquest.app/compare/ironquest-vs-liftoff">Liftoff comparison</a> lays the 2 rank systems side by side. On IronQuest, your shape is measured with a tape against the 1.618 shoulder-to-waist ratio, apart from the rank.</p>
+<h2 id="what-does-a-ranked-app-cost-over-a-year">What does a ranked app cost over a year?</h2>
+<p>Gymgress costs nothing, and the cheapest yearly plan is $29.99 in the 4 other apps that name one, going by the US App Store listings on 29 Nov 2026. A monthly plan kept for 12 months costs more, up to $155.88 for Stronger.</p>
+<table>
+<thead>
+<tr>
+<th>App</th>
+<th>Cheapest yearly plan</th>
+<th>Monthly plan kept 12 months</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Gymgress</td>
+<td>Free</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Gym Rank</td>
+<td>$29.99</td>
+<td>$47.88 at $3.99, $107.88 at $8.99</td>
+</tr>
+<tr>
+<td>Stronger</td>
+<td>$29.99</td>
+<td>$155.88 at $12.99</td>
+</tr>
+<tr>
+<td>GymLevels</td>
+<td>$29.99</td>
+<td>No monthly plan listed (weekly $9.99)</td>
+</tr>
+<tr>
+<td>IronQuest</td>
+<td>$29.99</td>
+<td>$119.88 at $9.99</td>
+</tr>
+<tr>
+<td>Liftoff</td>
+<td>Not stated: the listing names no billing periods</td>
+<td>Not stated</td>
+</tr>
+</tbody></table>
+<p>Several listings carry 2 or more yearly prices, often an offer and a full price, and the store doesn&#39;t say which one you&#39;ll be shown. Count the price your phone shows on the paywall, then multiply a monthly plan by 12 before you compare.</p>
+<p>For that price, IronQuest gives you the program with the weight and reps of every set and a calorie and protein target set by your body type. Its rank climbs from E to S on the sessions you turn up to, so 3 sessions a week and a daily walk move you up from the first day, whatever you bench.</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>Is 2 hours a week at the gym enough to build muscle?</title>
       <link>https://ironquest.app/blog/is-2-hours-a-week-at-the-gym-enough</link>
