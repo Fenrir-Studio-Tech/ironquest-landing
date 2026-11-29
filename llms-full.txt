@@ -253,6 +253,92 @@ Updated: 2026-11-20
 
 ## Blog
 
+### Should I bulk or cut at 15 % body fat?
+
+URL: https://ironquest.app/blog/should-i-bulk-or-cut-at-15-percent-body-fat
+Author: Priya Raman
+Updated: 2026-11-30
+
+At 15 % body fat, build, and start the build at maintenance calories with no surplus. IronQuest builds at 15 % and under. From 15 to 20 %, a cut takes 450 kcal a day off maintenance. A trained man who wants to be leaner first can still cut from 15 %. At 180 lb (81.6 kg), he starts on 2,450 kcal a day and reaches 10 % in about 20 weeks.
+
+Key facts:
+
+- IronQuest builds at 15 % body fat and under, starting at maintenance calories.
+- From 15 to 20 % body fat, an IronQuest cut takes 450 kcal a day off maintenance; from 12 to 15 %, it takes 350 kcal.
+- A 180 lb (81.6 kg) man at 15 % who cuts starts on 2,450 kcal a day and reaches 10 % in about 20 weeks.
+- In Garthe's 2013 trial, elite athletes eating about 600 kcal a day more gained 15 % fat mass against 3 %, with no difference in lean mass gained.
+- Slater and colleagues advised in 2019 to start a surplus at 1,500 to 2,000 kJ a day, about 360 to 480 kcal.
+
+At 15 % body fat, build, and start the build at maintenance calories. In IronQuest, 15 % and under means a build. Anything above 15 % means losing fat first, with a 450 kcal daily deficit up to 20 %. A 180 lb (81.6 kg) man at 15 % who walks 7,500 to 9,999 steps a day maintains on about 2,900 kcal. His build starts at that number. If he has trained for years and wants to be leaner first, he can cut instead. The cut to 10 % then starts on 2,450 kcal a day and takes about 20 weeks.
+
+#### Why build at 15 % rather than cut?
+
+At 15 %, a man sits 5 points above the 10 % line where every IronQuest cut ends and the build begins. If he has never trained, or looks narrow in the mirror, muscle is what he is missing. Slater and colleagues note in their 2019 review in [Frontiers in Nutrition](https://doi.org/10.3389/fnut.2019.00131) that younger, less experienced lifters have a greater potential for muscle growth. They also write that the surplus that gets the most muscle for the least fat is unknown.
+
+IronQuest's build starts at maintenance for that reason. The skinny silhouette at setup covers 10 to 15 % body fat and goes straight to the build. If the weekly average weight has not gone up for 2 reviews in a row, the app adds 200 kcal a day, up to 600 kcal above maintenance. The rule for every body type sits on the [bulk or cut calculator](https://ironquest.app/build-recomp-or-cut).
+
+#### Why not start with a big surplus?
+
+A bigger surplus adds more fat without adding more muscle, even in people who train hard. Garthe, Raastad, Refsnes and Sundgot-Borgen ran an 8 to 12-week weight-gain trial on 39 elite athletes, published in 2013 in the [European Journal of Sport Science](https://doi.org/10.1080/17461391.2011.643923). Both groups added 4 strength sessions a week. The counselled group ate 3,585 kcal a day against 2,964 kcal for the group eating freely, about 600 kcal more. Their body weight went up 3.9 % against 1.5 %, and their fat mass went up 15 % against 3 %. The gain in lean mass did not differ between the groups.
+
+Slater's review advises starting conservatively, at 1,500 to 2,000 kJ a day above maintenance, which is about 360 to 480 kcal. IronQuest starts below that, at maintenance, and climbs in 200 kcal steps only when the scale stops moving. Its ceiling is 600 kcal, which a lifter reaches only after at least 6 flat weekly reviews.
+
+#### When does a cut from 15 % make sense?
+
+A cut makes sense for a trained man who already has the muscle and wants to see it first. In IronQuest, he picks the muscular-but-fat silhouette at setup. That silhouette assumes 18 % or more, but the same 450 kcal deficit applies anywhere from 15 to 20 %. At the day-one check-in, he types his belly measurement, the app estimates his body fat from it and his height, and the plan runs from there.
+
+A 450 kcal deficit removes about 0.9 lb (0.41 kg) a week, which is 0.5 % of a 180 lb (81.6 kg) body. That is the slow end of the 0.5 to 1 % a week that Helms, Aragon and Fitschen give natural bodybuilders preparing for a contest, in their 2014 review in the [Journal of the International Society of Sports Nutrition](https://doi.org/10.1186/1550-2783-11-20). Once he drops under 15 %, about a week in, the deficit falls to 350 kcal, then to 250 kcal under 12 %. At 10 % the plan moves to maintenance and builds.
+
+| Start | Weight | Starting daily target on a cut | Deficit | Weeks to 10 % | Weight at 10 % | Build calories |
+| --- | --- | --- | --- | --- | --- | --- |
+| 15 % | 160 lb (72.6 kg) | 2,200 kcal | 450 kcal | 17 | 149 lb (67.7 kg) | 2,650 kcal |
+| 15 % | 180 lb (81.6 kg) | 2,450 kcal | 450 kcal | 20 | 168 lb (76.2 kg) | 2,900 kcal |
+| 15 % | 200 lb (90.7 kg) | 2,700 kcal | 450 kcal | 22 | 187 lb (84.7 kg) | 3,150 kcal |
+
+The table runs IronQuest's projection at 7,500 to 9,999 steps a day. It reads body fat again every 7 days, counts 7,700 kcal per kg of weight lost and counts 15 % of every kilo lost as lean mass.
+
+#### What is the verdict at 14, 16 and 17 %?
+
+At 14 % the verdict is a build, and at 16 and 17 % it is fat loss first. The table gives one row per body for a 180 lb (81.6 kg) man at 7,500 to 9,999 steps a day, so one page answers every percent around 15.
+
+| Body fat | Body | Verdict in IronQuest | Starting daily calories | Weeks to 10 % |
+| --- | --- | --- | --- | --- |
+| 14 % | Skinny, never trained | Build at maintenance | 2,900 kcal | None |
+| 14 % | Trained, wants to lean out | Cut, 350 kcal deficit | 2,550 kcal | 16 |
+| 15 % | Skinny, never trained | Build at maintenance | 2,900 kcal | None |
+| 15 % | Trained, wants to lean out | Cut, 450 kcal deficit | 2,450 kcal | 20 |
+| 16 % | Soft, little muscle | Recomp, 450 kcal deficit | 2,400 kcal | 22 |
+| 17 % | Soft, little muscle | Recomp, 450 kcal deficit | 2,400 kcal | 25 |
+
+At 16 and 17 %, an untrained man runs a recomp and a trained one runs a cut. Both use the same 450 kcal deficit, so the calories and the weeks match. The beginner gets the name recomp because he can add muscle while he loses fat: Slater's review calls muscle growth in a deficit more likely in people new to lifting, overweight or obese. The [20 % body fat post](https://ironquest.app/blog/should-i-bulk-or-cut-at-20-percent-body-fat) works the same choice one band higher, where the deficit is 625 kcal.
+
+#### How do you know you are at 15 %?
+
+Measure your belly at the navel and divide your height by it. IronQuest's check-in uses Relative Fat Mass, an equation from Woolcott and Bergman in [Scientific Reports in 2018](https://doi.org/10.1038/s41598-018-29362-1). For men, it reads 64 − 20 × height ÷ belly, in percent. They built it against DXA scans of 12,581 American adults and tested it on 3,456 more. Their tape sat at the top of the hip bone, while IronQuest's check-in takes the belly at the navel.
+
+For a man of 5 ft 10 in (178 cm), 15 % is a belly of about 28.6 in (72.6 cm). At 29.8 in (75.7 cm), the same man reads 17 %. At that height, each inch (2.5 cm) of belly moves the estimate by about 1.7 points, so a tape pulled loose can move you into another band. The bands and the 10 % finish line are IronQuest's rules for men, and women should not use these numbers.
+
+In IronQuest, the player gets his daily calories and his protein in grams from the first day, on a build or on a cut. Each weekly check-in reads his average weight and moves the target as his body changes. His 3 gym sessions take 125 min a week, set by set, in the [3-day workout program](https://ironquest.app/3-day-workout-program).
+
+Questions:
+
+Q: What changes at 14 % body fat?
+A: At 14 % the verdict is still a build at maintenance, about 2,900 kcal a day for a 180 lb (81.6 kg) man who walks 7,500 to 9,999 steps. If he cuts anyway, 14 % sits in the 12 to 15 % band, so the deficit is 350 kcal: he starts on 2,550 kcal and reaches 10 % in about 16 weeks.
+
+Q: How much protein at 15 % body fat?
+A: IronQuest sets protein per kg of lean mass: 2.2 g on a build and 2.6 g on a cut. A 180 lb (81.6 kg) man at 15 % carries 153 lb (69.4 kg) of lean mass, so he eats 153 g a day on a build and 180 g on a cut. The build figure is 1.9 g per kg of body weight, inside the 1.6 to 2.2 g that Iraki and colleagues give bodybuilders in the off-season.
+
+Q: How fast should the scale go up on a build?
+A: Iraki, Fitschen, Espinar and Helms give novice and intermediate bodybuilders about 0.25 to 0.5 % of body weight a week, which is 0.45 to 0.9 lb (0.2 to 0.4 kg) for a 180 lb (81.6 kg) man. Advanced lifters should gain more slowly. IronQuest reads the weekly average weight and adds 200 kcal only when it has not risen for 2 reviews in a row.
+
+Sources:
+
+- [Garthe, Raastad, Refsnes and Sundgot-Borgen, 2013, European Journal of Sport Science](https://doi.org/10.1080/17461391.2011.643923)
+- [Slater, Dieter, Marsh, Helms, Shaw and Iraki, 2019, Frontiers in Nutrition](https://doi.org/10.3389/fnut.2019.00131)
+- [Iraki, Fitschen, Espinar and Helms, 2019, Sports](https://doi.org/10.3390/sports7070154)
+- [Helms, Aragon and Fitschen, 2014, Journal of the International Society of Sports Nutrition](https://doi.org/10.1186/1550-2783-11-20)
+- [Woolcott and Bergman, 2018, Scientific Reports](https://doi.org/10.1038/s41598-018-29362-1)
+
 ### Gym apps with ranks: what each ranking system measures
 
 URL: https://ironquest.app/blog/gym-apps-with-ranks
