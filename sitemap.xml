@@ -6532,4 +6532,18 @@
 <changefreq>yearly</changefreq>
 <priority>0.2</priority>
 </url>
+<url>
+<loc>https://ironquest.app/delete-account</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/delete-account" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/delete-account" />
+<changefreq>yearly</changefreq>
+<priority>0.2</priority>
+</url>
+<url>
+<loc>https://ironquest.app/fr/delete-account</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/delete-account" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/delete-account" />
+<changefreq>yearly</changefreq>
+<priority>0.2</priority>
+</url>
 </urlset>
