@@ -745,6 +745,116 @@ Sources:
 
 ## Blog (français)
 
+### Skinny fat : prise de masse ou sèche ?
+
+URL: https://ironquest.app/fr/blog/skinny-fat-prise-de-masse-ou-seche
+Author: Élodie Garnier
+Updated: 2026-12-04
+
+Ni prise de masse ni sèche classique : une recomposition. Tu manges sous ta maintenance, 450 kcal de moins par jour entre 18 et 20 % de masse grasse et 625 kcal de moins de 20 à moins de 25 % si tu marches au moins 7 500 pas par jour, avec 2,6 g de protéines par kg de masse maigre et 3 séances de musculation par semaine. Le déficit descend à 350 kcal sous 15 % et 250 kcal sous 12 %, et la prise de masse commence à 10 % de masse grasse.
+
+Key facts:
+
+- IronQuest place la silhouette skinny fat entre 18 et 25 % de masse grasse et la met en recomposition.
+- Un homme de 76 kg à 22 % de masse grasse démarre à 1 950 kcal et 154 g de protéines par jour.
+- La projection d’IronQuest l’amène à 70,3 kg et 16,9 % de masse grasse à la fin de la semaine 12.
+- Chez Longland (2016), le groupe à 2,4 g de protéines par kg de poids a pris 1,2 kg de masse maigre en 4 semaines de déficit.
+- Romero-Corral (2010) classe un homme d’IMC normal au-dessus de 23,1 % de masse grasse dans l’obésité à poids normal.
+
+Quand tu es skinny fat, tu ne fais ni prise de masse ni sèche classique : tu fais une recomposition. Dans IronQuest, ça veut dire 450 kcal de moins que ta maintenance chaque jour entre 18 et 20 % de masse grasse, 625 kcal de moins de 20 à moins de 25 %, 2,6 g de protéines par kg de masse maigre et 3 séances de musculation par semaine. Un homme de 76 kg à 22 % démarre ainsi à 1 950 kcal et 154 g de protéines par jour.
+
+#### C’est quoi, un homme skinny fat ?
+
+C’est un homme au poids normal sur la balance, mais avec trop de gras et pas assez de muscle. Habillé, il paraît mince. Torse nu, il a du ventre, des bras fins et peu d’épaules. IronQuest range cette silhouette entre 18 et 25 % de masse grasse.
+
+Les chercheurs ont un nom pour ce profil : l’obésité à poids normal. Romero-Corral et ses collègues l’ont étudiée en 2010 dans l’[European Heart Journal](https://doi.org/10.1093/eurheartj/ehp487), sur des adultes américains de l’enquête NHANES III dont l’IMC était normal, entre 18,5 et 24,9 kg/m². Chez les hommes, le tiers le plus gras dépassait 23,1 % de masse grasse, et c’est ce seuil qu’ils ont retenu. Notre homme à 22 % reste juste sous ce seuil.
+
+Prenons un homme de 1,78 m et 76 kg. Son IMC vaut 24,0 kg/m², dans la zone normale. Avec 22 % de masse grasse, il porte pourtant 16,7 kg de gras et seulement 59,3 kg de masse maigre. Le [calculateur d’IMC avec masse grasse](https://ironquest.app/fr/calculateur-imc) montre souvent ce décalage : un IMC rassurant à côté d’une masse grasse estimée qui l’est beaucoup moins.
+
+#### Pourquoi pas une prise de masse ou une sèche classique ?
+
+Parce qu’une prise de masse ajoute surtout du gras à un corps déjà gras, et qu’une sèche trop rapide entame le peu de muscle que tu as. L’article [Prise de masse ou sèche : par quoi commencer ?](https://ironquest.app/fr/blog/prise-de-masse-ou-seche-par-quoi-commencer) détaille pourquoi un surplus coûte plus de gras au-dessus de 15 %. Côté sèche, Helms, Aragon et Fitschen conseillent aux culturistes en préparation de viser une perte d’environ 0,5 à 1 % du poids de corps par semaine pour garder un maximum de muscle.
+
+La recomposition prend un déficit modéré, beaucoup de protéines et de la musculation lourde. Longland et ses collègues l’ont testée en 2016 dans l’[American Journal of Clinical Nutrition](https://doi.org/10.3945/ajcn.115.119339). Pendant 4 semaines, 40 jeunes hommes ont mangé environ 40 % sous leurs besoins et se sont entraînés 6 jours par semaine. Le groupe à 2,4 g de protéines par kg de poids a pris 1,2 kg de masse maigre et perdu 4,8 kg de gras. Le groupe à 1,2 g a pris 0,1 kg de masse maigre et perdu 3,5 kg de gras.
+
+Barakat et ses collègues ont passé en revue les études sur la recomposition en 2020, dans le [Strength and Conditioning Journal](https://doi.org/10.1519/SSC.0000000000000584). On la croyait réservée aux débutants et aux personnes en surpoids, et leur revue montre qu’elle marche aussi chez des pratiquants déjà entraînés. Le skinny fat qui débute la musculation part donc du cas le plus étudié.
+
+#### Combien manger quand on est skinny fat ?
+
+Ta maintenance moins 450 kcal entre 18 et 20 % de masse grasse, ou moins 625 kcal de 20 à moins de 25 %. Pour notre homme de 76 kg à 22 %, qui marche 7 500 à 9 999 pas par jour, le calcul d’IronQuest donne ces chiffres.
+
+| Étape | Calcul | Résultat |
+| --- | --- | --- |
+| Masse maigre | 76 kg × 0,78 | 59,3 kg |
+| Métabolisme de base (Katch-McArdle) | 370 + 21,6 × 59,3 | 1 650 kcal |
+| Maintenance | 1 650 × 1,55 | 2 558 kcal, affichée 2 550 kcal |
+| Objectif | 2 558 − 625, arrondi | 1 950 kcal |
+| Protéines | 2,6 g × 59,3 kg | 154 g |
+| Lipides | 25 % de 1 950 kcal, à 9 kcal par gramme | 54 g |
+| Glucides | Le reste des calories, à 4 kcal par gramme | 212 g |
+
+Sous 7 500 pas par jour, le déficit est plafonné pour que ta journée ne passe jamais sous ton métabolisme de base : à 59,3 kg de masse maigre, il tombe à 330 kcal sous 5 000 pas et à 619 kcal entre 5 000 et 7 499 pas.
+
+Les 154 g de protéines tombent dans la fourchette de Helms, Aragon et Fitschen, qui conseillent 2,3 à 3,1 g par kg de masse maigre aux culturistes naturels en sèche, dans le [Journal of the International Society of Sports Nutrition en 2014](https://doi.org/10.1186/1550-2783-11-20).
+
+Le [calculateur prise de masse ou sèche](https://ironquest.app/fr/prise-de-masse-ou-seche) refait ce calcul avec ton poids, ta masse grasse et tes pas.
+
+#### À quoi ressemblent les 12 premières semaines ?
+
+À une perte d’environ 0,57 kg par semaine pendant 5 semaines, puis d’environ 0,41 kg par semaine, avec un objectif qui remonte de 200 kcal quand tu passes sous 20 %. Le tableau suit la projection d’IronQuest, qui recalcule le déficit tous les 7 jours. La dernière colonne donne le tour de ventre qui correspond à cette masse grasse pour 1,78 m dans la formule RFM, celle qu’IronQuest utilise quand tu entres ton tour de ventre au bilan.
+
+| Fin de semaine | Calories par jour | Poids projeté | Masse grasse | Tour de ventre (RFM, 1,78 m) |
+| --- | --- | --- | --- | --- |
+| Départ | 1 950 kcal | 76,0 kg | 22,0 % | 84,8 cm |
+| 1 | 1 950 kcal | 75,4 kg | 21,5 % | 83,8 cm |
+| 2 | 1 950 kcal | 74,9 kg | 21,0 % | 82,9 cm |
+| 3 | 1 900 kcal | 74,3 kg | 20,6 % | 81,9 cm |
+| 4 | 1 900 kcal | 73,7 kg | 20,1 % | 81,0 cm |
+| 5 | 2 100 kcal | 73,2 kg | 19,6 % | 80,1 cm |
+| 6 | 2 100 kcal | 72,8 kg | 19,2 % | 79,4 cm |
+| 8 | 2 100 kcal | 71,9 kg | 18,4 % | 78,1 cm |
+| 10 | 2 100 kcal | 71,1 kg | 17,7 % | 76,8 cm |
+| 12 | 2 100 kcal | 70,3 kg | 16,9 % | 75,6 cm |
+
+La baisse à 1 900 kcal au bilan de la semaine 3 vient de la masse maigre, qui baisse un peu dans le calcul et fait baisser la maintenance avec elle. La hausse à 2 100 kcal au bilan de la semaine 5 vient du changement de tranche : sous 20 %, le déficit passe de 625 à 450 kcal.
+
+La projection est prudente. Elle compte 7 700 kcal par kilo perdu, dont 15 % de masse maigre, et ne compte aucun muscle gagné. Sur 12 semaines, elle retire ainsi 0,9 kg de masse maigre à notre homme. Si tu fais mieux, comme le groupe de Longland, ton poids baissera moins vite que la projection et ton tour de ventre baissera plus vite.
+
+Woolcott et Bergman ont construit la formule RFM en 2018, dans [Scientific Reports](https://doi.org/10.1038/s41598-018-29362-1) : chez l’homme, 64 − 20 × taille ÷ tour de taille. À 1,78 m et 80 cm de tour de ventre, chaque centimètre perdu retire environ 0,56 point de masse grasse au résultat. Mesure-le au niveau du nombril le matin de ton bilan hebdomadaire, à jeun, et note-le à côté du poids du jour.
+
+#### Et si ton poids ne bouge plus ?
+
+IronQuest creuse le déficit de 200 kcal après 2 bilans de suite sans baisse de ta moyenne de poids, et de 400 kcal au plus. Le bilan lit la moyenne de tes pesées sur 7 jours, pas une pesée isolée, donc un repas salé la veille pèse peu. Le déficit ne fait jamais passer ta journée sous ton métabolisme de base.
+
+Chez un skinny fat qui débute, une balance plate pendant une semaine peut venir de l’eau ou du muscle pris. Deux semaines plates d’affilée, avec un tour de ventre qui ne baisse pas non plus, veulent dire que le déficit ne suffit pas. Si tu entres ton tour de ventre au bilan et que tu enregistres l’estimation, IronQuest recalcule ta masse grasse avec la formule RFM et repart de cette valeur pour fixer ta tranche.
+
+#### Combien de séances de musculation par semaine ?
+
+3 séances, 125 min par semaine au total dans IronQuest. C’est moins que les 6 jours d’entraînement de l’étude de Longland, qui ne durait que 4 semaines, alors que notre homme met 33 semaines à arriver à 10 %. Les séances détaillées, exercice par exercice et série par série, sont dans le [programme sur 3 jours](https://ironquest.app/fr/programme-3-jours).
+
+Le déficit fait fondre le ventre, et les séances donnent au corps une raison de garder et de construire le muscle des épaules et du dos. Sans la musculation, une recomposition devient une sèche ordinaire, et tu finis maigre avec les mêmes bras fins.
+
+Dans IronQuest, tu choisis la silhouette skinny fat et tu reçois dès le premier jour tes calories, tes protéines en grammes, tes 3 séances et ta projection de poids et de masse grasse sur un an. Chaque bilan hebdomadaire ajuste l’objectif, puis passe ton plan en prise de masse, à ta maintenance, au premier bilan qui lit 10 % de masse grasse. L’essai gratuit dure 14 jours.
+
+Questions:
+
+Q: Combien de temps dure une recomposition quand on est skinny fat ?
+A: Pour un homme de 76 kg à 22 % de masse grasse qui marche 7 500 à 9 999 pas par jour, la projection d’IronQuest donne 15 % vers la semaine 17, à 68,4 kg, et 10 % vers la semaine 33, à 63,8 kg. À 10 %, le plan passe à ta maintenance et la prise de masse commence.
+
+Q: Un skinny fat a-t-il besoin de plus de protéines qu’un homme maigre ?
+A: Oui, dans IronQuest : 2,6 g par kg de masse maigre pendant la recomposition, contre 2,2 g en prise de masse. Pour 59,3 kg de masse maigre, ça fait 154 g par jour au lieu de 130 g. Helms, Aragon et Fitschen (2014) conseillent 2,3 à 3,1 g par kg de masse maigre aux culturistes naturels en sèche.
+
+Q: Que mesurer chaque semaine pendant une recomposition ?
+A: Ton poids tous les matins, pour en faire une moyenne sur 7 jours, et ton tour de ventre au niveau du nombril le matin de ton bilan hebdomadaire, à jeun. Note les deux côte à côte. Si le tour de ventre baisse alors que la moyenne de poids bouge peu, la recomposition fait son travail.
+
+Sources:
+
+- [Romero-Corral, Somers, Sierra-Johnson et al., 2010, European Heart Journal](https://doi.org/10.1093/eurheartj/ehp487)
+- [Longland, Oikawa, Mitchell, Devries et Phillips, 2016, American Journal of Clinical Nutrition](https://doi.org/10.3945/ajcn.115.119339)
+- [Barakat, Pearson, Escalante, Campbell et De Souza, 2020, Strength and Conditioning Journal](https://doi.org/10.1519/SSC.0000000000000584)
+- [Helms, Aragon et Fitschen, 2014, Journal of the International Society of Sports Nutrition](https://doi.org/10.1186/1550-2783-11-20)
+- [Woolcott et Bergman, 2018, Scientific Reports](https://doi.org/10.1038/s41598-018-29362-1)
+
 ### Ratio épaules/taille : le chiffre à viser
 
 URL: https://ironquest.app/fr/blog/ratio-epaules-taille
