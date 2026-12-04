@@ -745,6 +745,90 @@ Sources:
 
 ## Blog (français)
 
+### Musculation 3 fois par semaine : quels jours choisir ?
+
+URL: https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-quels-jours
+Author: Camille Rouvier
+Updated: 2026-12-05
+
+Lundi, mercredi et vendredi, ou n’importe quel trio avec un jour de repos entre deux séances, c’est le plus simple : chaque muscle a au moins 48 h pour récupérer, comme le conseille l’American College of Sports Medicine. Deux séances d’affilée marchent aussi. En 12 semaines, Yang et ses collègues (2018) n’ont trouvé aucune différence significative de force ni de masse maigre entre 3 jours consécutifs et 3 jours espacés. Évite seulement de mettre deux séances du haut du corps à 24 h d’écart.
+
+Key facts:
+
+- L’ACSM (Garber et al., 2011) conseille au moins 48 h entre deux séances qui travaillent le même groupe musculaire.
+- Chez Yang (2018), 3 séances sur 3 jours d’affilée ont fait progresser la force et la masse maigre en 12 semaines, sans différence mesurable avec 3 séances espacées de 48 à 72 h.
+- IronQuest présélectionne lundi, mercredi et vendredi, et accepte de 1 à 7 jours d’entraînement par semaine.
+- Aucune séance d’IronQuest n’est liée à un jour : l’appli propose toujours celle que tu as faite il y a le plus longtemps, ce qui donne l’ordre V-Taper, Iron Legs, Boulder Shoulders.
+- Une semaine IronQuest va du lundi au dimanche et elle est tenue dès que tu fais autant de séances que de jours choisis, quels que soient les jours.
+
+Avec 3 séances de musculation par semaine, lundi, mercredi et vendredi reste le trio le plus simple : un jour de repos entre chaque séance et le week-end libre. Ce n’est pas le seul qui marche. Deux séances d’affilée ont donné les mêmes résultats dans l’étude de Yang (2018). Pour rester dans la règle de l’ACSM, évite seulement de faire travailler les mêmes gros muscles deux jours de suite. Le reste se règle avec l’ordre des séances, et avec ce que tu fais d’une séance ratée.
+
+#### Faut-il un jour de repos entre deux séances ?
+
+Pas forcément, parce que la règle de récupération se compte muscle par muscle. La position de l’American College of Sports Medicine, signée par Garber et ses collègues en 2011 dans [Medicine and Science in Sports and Exercise](https://doi.org/10.1249/MSS.0b013e318213fefb), conseille au moins 48 h entre deux séances qui travaillent le même groupe musculaire. Le même texte cite les programmes en split, où une séance fait certains muscles et la suivante les autres.
+
+D’où viennent ces 48 h ? Le texte de l’ACSM parle de 48 à 72 h pour laisser se faire les adaptations cellulaires qui font grossir le muscle. La synthèse des protéines musculaires, le chantier qui construit le muscle après une séance, en fait partie. MacDougall et ses collègues rappellent en 1995, dans le [Canadian Journal of Applied Physiology](https://doi.org/10.1139/h95-038), qu’elle monte d’environ 50 % 4 h après une séance lourde et d’environ 109 % à 24 h. Chez leurs 6 jeunes hommes, après 12 séries de flexions du coude d’un seul bras, elle était revenue à 14 % près de l’autre bras 36 h plus tard. Chez eux, le gros du chantier tenait donc en un jour et demi.
+
+Yang et ses collègues ont testé la question directement en 2018, dans [Frontiers in Physiology](https://doi.org/10.3389/fphys.2018.00725). Trente hommes de 21 à 35 ans ont fait la même séance 3 fois par semaine pendant 12 semaines : presse à cuisses, tirage vertical, leg curl, développé épaules aux haltères et leg extension, 3 séries de 10 reps avec 2 minutes de repos, environ 45 minutes. La moitié s’entraînait 3 jours d’affilée, à 24 h d’écart, l’autre moitié avec 48 à 72 h entre les séances. Les deux groupes ont progressé sur tous les exercices, sans différence entre eux. La masse maigre est passée de 50,5 à 52,0 kg dans le groupe consécutif et de 48,6 à 50,6 kg dans le groupe espacé, là encore sans différence entre les groupes.
+
+Ce sont des hommes jeunes et actifs, suivis 12 semaines, avec une masse maigre lue au scanner DXA et pas une épaisseur de muscle. Mais le groupe consécutif refaisait exactement les mêmes muscles à 24 h d’écart, 3 jours de suite, sans progresser moins de façon mesurable. Une semaine avec 2 séances qui se suivent n’a donc rien d’un problème.
+
+#### Quelles semaines tiennent avec 3 séances ?
+
+Toutes celles où les deux séances du haut du corps ne se suivent pas. Dans IronQuest, la semaine tourne dans cet ordre : V-Taper (haut du corps, 44 min), Iron Legs (jambes, 43 min), Boulder Shoulders (haut du corps, 38 min), soit 125 min au total. Voici ce que donnent quelques semaines types, en gardant la même heure de séance d’un jour à l’autre.
+
+| Jours et séances | Écart entre les séances | Verdict |
+| --- | --- | --- |
+| Lundi V-Taper, mercredi Iron Legs, vendredi Boulder Shoulders | 48 h, 48 h, puis 72 h jusqu’au lundi | Le plus simple, et le réglage par défaut de l’appli |
+| Lundi V-Taper, mardi Iron Legs, jeudi Boulder Shoulders | 24 h, 48 h, puis 96 h | Bon : le haut puis les jambes se suivent |
+| Samedi V-Taper, dimanche Iron Legs, mercredi Boulder Shoulders | 24 h, 72 h, puis 72 h | Bon pour une semaine de travail chargée |
+| Vendredi V-Taper, samedi Iron Legs, dimanche Boulder Shoulders | 24 h, 24 h, puis 120 h | Tenable : c’est le format consécutif de Yang |
+| Lundi V-Taper, mercredi Iron Legs, dimanche Boulder Shoulders | 48 h, 96 h, puis 24 h jusqu’au lundi | À changer : deux séances du haut du corps à 24 h |
+
+La dernière ligne est la seule qui pose problème. V-Taper ouvre sur les tractions lestées et le développé incliné, avec des curls, des extensions triceps et des élévations latérales. Boulder Shoulders ouvre aussi sur des tractions, puis enchaîne développé militaire, développé couché et oiseau. Dos, pectoraux, épaules et bras passent deux fois en 24 h, la moitié de ce que conseille l’ACSM. Pour garder lundi, mercredi et dimanche, fais commencer la semaine par Iron Legs : lance-la à la main un lundi, et la rotation donne ensuite V-Taper le mercredi et Boulder Shoulders le dimanche. Les jambes tombent alors le lendemain du dimanche, et les deux séances du haut du corps ont au moins 72 h entre elles (96 h, puis 72 h).
+
+Les 3 séances détaillées, exercice par exercice avec les séries, les reps et les temps de repos, sont dans le [programme musculation 3 jours par semaine](https://ironquest.app/fr/programme-3-jours).
+
+#### Pourquoi éloigner les deux séances du haut du corps ?
+
+Parce que ce sont elles qui portent le travail du haut du corps 2 fois par semaine. La méta-analyse de Schoenfeld, Ogborn et Krieger parue en 2016 dans [Sports Medicine](https://doi.org/10.1007/s40279-016-0543-8) trouve plus de prise de muscle quand un groupe musculaire est travaillé 2 fois par semaine plutôt qu’une. IronQuest fait passer le dos, les pectoraux, les épaules et les bras dans V-Taper puis dans Boulder Shoulders, et les jambes une seule fois, en Iron Legs. Les épaules et le dos sont ceux qui font le [ratio épaules/taille](https://ironquest.app/fr/blog/ratio-epaules-taille), d’où leurs 2 passages.
+
+Placer Iron Legs entre les deux règle la question tout seul : le haut du corps a au moins 2 jours devant lui, et les jambes n’ont qu’une séance à récupérer dans la semaine. Iron Legs finit quand même sur 3 séries de rowing assis à la machine, donc le dos y travaille un peu.
+
+Côté minutes, la séance la plus longue, V-Taper en 44 min, va sur le jour où tu as le plus de temps. Boulder Shoulders, la plus courte en 38 min, va sur le jour le plus serré.
+
+#### Que faire si tu rates une séance ?
+
+La décaler, simplement : dans IronQuest, aucune séance n’est attachée à un jour. L’appli propose toujours la séance que tu as faite il y a le plus longtemps. Si Iron Legs saute le mercredi, c’est Iron Legs que l’appli te propose vendredi, et Boulder Shoulders passe à ta séance suivante, sans qu’aucune séance disparaisse. Tu peux aussi lancer à la main la séance de ton choix depuis l’écran du programme.
+
+La semaine se compte du lundi au dimanche. Elle est tenue dès que tu fais autant de séances que de jours d’entraînement choisis, peu importe lesquels. Un mercredi raté se rattrape donc le jeudi, le samedi ou le dimanche. La veille au soir du dernier jour où ton objectif reste possible, à 18 h par défaut, l’appli t’envoie un rappel du type « Encore 2 séances cette semaine », avec le nombre de séances qu’il te reste.
+
+Si la semaine finit quand même sous l’objectif, un freeze la couvre et ta streak, le total de tes séances, continue. Tu démarres avec 1 freeze, tu peux en garder 2 au plus, et tu en regagnes un toutes les 2 semaines tenues d’affilée. Sans freeze disponible, la streak repart à zéro.
+
+#### Comment régler tes jours dans IronQuest ?
+
+Au démarrage, l’appli te demande tes jours d’entraînement, avec lundi, mercredi et vendredi déjà cochés. Tu peux en choisir de 1 à 7, et ce nombre devient ton objectif de la semaine. Les jours se changent ensuite dans les réglages, et le nouvel objectif compte à partir du lundi suivant : la semaine en cours garde son objectif.
+
+La veille de chaque jour d’entraînement, à l’heure que tu choisis (20 h par défaut), l’appli t’envoie la séance du lendemain avec ses premiers exercices. Tu arrives à la salle en sachant quelle séance t’attend. Ce sont 3 séances et 125 min par semaine, dans les jours qui vont à ta semaine à toi, et l’essai gratuit dure 14 jours, si tu y as droit.
+
+Questions:
+
+Q: Peut-on s’entraîner le samedi et le dimanche d’affilée ?
+A: Oui. Dans l’ordre d’IronQuest, si V-Taper tombe le samedi, le dimanche est pour Iron Legs : le haut du corps puis les jambes, deux séances qui ne chargent pas les mêmes gros muscles. La troisième séance trouve sa place le mardi, le mercredi ou le jeudi. Chez Yang (2018), même 3 jours de suite n’ont pas freiné de façon mesurable la force ni la masse maigre sur 12 semaines.
+
+Q: Que faire les jours de repos ?
+A: Marcher. IronQuest ne programme pas de séance de cardio et donne 10 000 pas par jour comme repère, les jours de repos comme les jours d’entraînement.
+
+Q: Et si je ne peux faire que 2 séances une semaine ?
+A: La séance qui manque n’est pas perdue : IronQuest te la propose à ta séance suivante, la semaine d’après. Une semaine sous ton objectif consomme un freeze si tu en as un, sinon ta streak repart à zéro. Si ces semaines courtes reviennent souvent, passe ton objectif à 2 jours : le changement compte à partir du lundi suivant.
+
+Sources:
+
+- [Garber, Blissmer, Deschenes et al., 2011, Medicine and Science in Sports and Exercise (position de l’American College of Sports Medicine)](https://doi.org/10.1249/MSS.0b013e318213fefb)
+- [Yang, Bay, Wang, Huang, Teo et Goh, 2018, Frontiers in Physiology](https://doi.org/10.3389/fphys.2018.00725)
+- [MacDougall, Gibala, Tarnopolsky, MacDonald, Interisano et Yarasheski, 1995, Canadian Journal of Applied Physiology](https://doi.org/10.1139/h95-038)
+- [Schoenfeld, Ogborn et Krieger, 2016, Sports Medicine](https://doi.org/10.1007/s40279-016-0543-8)
+
 ### Skinny fat : prise de masse ou sèche ?
 
 URL: https://ironquest.app/fr/blog/skinny-fat-prise-de-masse-ou-seche
