@@ -253,6 +253,94 @@ Updated: 2026-11-20
 
 ## Blog
 
+### Full body vs upper/lower on 3 days a week: which one?
+
+URL: https://ironquest.app/blog/full-body-vs-upper-lower-3-days
+Author: Rachel Okafor
+Updated: 2026-12-06
+
+On 3 days a week, full body and upper/lower build about the same muscle when the weekly sets match. A 2024 meta-analysis of 14 studies by Ramos-Campo and colleagues found no difference in strength or growth between split and full-body routines. So pick the layout by minutes per session and by the muscles that get the extra day. Upper, lower, upper gives the upper body 2 of the 3 sessions, which is how IronQuest runs its week of 44, 43 and 38 min.
+
+Key facts:
+
+- Ramos-Campo and colleagues' 2024 meta-analysis pooled 14 studies and 392 people and found no difference between split and full-body routines with volume equated.
+- Schoenfeld, Grgic and Krieger's 2019 meta-analysis of 25 studies found no significant effect of weekly frequency on growth when the sets were matched.
+- Full body and upper, lower, upper hold the same 60 weekly sets in about 125 min; alternating upper and lower sessions holds 57 to 60 sets in 124 to 130 min.
+- Alternating upper and lower sessions on 3 days moves about 2 sets a week off the chest and the side delts and adds 3 to the quads and the hamstrings.
+- IronQuest runs upper, lower, upper, with V-Taper (44 min), Iron Legs (43 min) and Boulder Shoulders (38 min), 125 min a week.
+
+Full body and upper/lower build about the same muscle on 3 days a week, as long as the weekly sets match. A 2024 meta-analysis of 14 studies found no difference in strength or growth between split and full-body routines. That leaves 2 things to choose on: how many minutes each session takes, and which muscles get the extra day. On 3 days there are 3 layouts to compare, and the one most comparisons skip is upper, lower, upper.
+
+#### What do the 3 layouts look like on a 3-day week?
+
+Upper/lower is usually run on 4 days a week, with each half of the body trained twice. On 3 days the 2 halves can't share the sessions evenly, so you end up with one of 3 layouts. A full-body week trains every muscle group in each session. An alternating week runs upper, lower, upper, then lower, upper, lower the week after. A fixed upper, lower, upper week keeps the same order every week and gives the upper body 2 of the 3 sessions.
+
+The table builds all 3 from the same 20 exercises of the [IronQuest 3-day workout program](https://ironquest.app/3-day-workout-program), 3 working sets each, with the program's rest times. Full body only reshuffles them. The alternating week uses the program's 2 upper sessions in turn, so it repeats every 4 weeks, and its set counts are weekly averages with the lowest and highest week in brackets.
+
+| Layout | Minutes per session | Back | Chest | Side delts | Quads | Hamstrings |
+| --- | --- | --- | --- | --- | --- | --- |
+| Full body, 3 times | About 42 min each | 9 sets, 3 days | 9 sets, 3 days | 9 sets, 3 days | 6 sets, 2 days | 6 sets, 2 days |
+| Upper/lower, alternating | 38 to 44 min, 124 to 130 min a week | 9 sets | About 7 sets (3 to 9) | About 7 sets (3 to 9) | 9 sets (6 to 12) | 9 sets (6 to 12) |
+| Upper, lower, upper | 44, 43 and 38 min | 9 sets, 3 days | 9 sets, 2 days | 9 sets, 2 days | 6 sets, 1 day | 6 sets, 1 day |
+
+The full-body minutes are an estimate: 125 minutes shared over 3 sessions, because the sets and the rests stay the same. In that week each session carries at least one leg lift, so the quads and hamstrings get 2 days each. The back holds 9 sets in every layout, because the program's lower session ends on a seated machine row.
+
+The alternating week is where the numbers move. Over 4 weeks it holds 6 lower sessions and 6 upper ones, so the chest and the side delts each lose about 2 sets a week and the quads and the hamstrings each gain 3. In a week with 2 lower sessions, the chest can drop to 3 sets while the quads get 12.
+
+#### Does full body or upper/lower build more muscle?
+
+Neither, once the weekly sets match. [Ramos-Campo and colleagues' 2024 meta-analysis](https://doi.org/10.1519/JSC.0000000000004774) pooled 14 studies with 392 people and compared split routines with full-body routines. Bench press strength, lower-body strength, arm and thigh muscle size and lean mass all came out the same. The authors conclude that with volume equated, you can pick the routine you prefer.
+
+The frequency research gets to the same place by another road. In 2016, [Schoenfeld, Ogborn and Krieger](https://doi.org/10.1007/s40279-016-0543-8) pooled 10 studies and found more growth, with volume equated, when a muscle was trained twice a week than once. Their [2019 update with Grgic](https://doi.org/10.1080/02640414.2018.1555906) pooled 25 studies. With the weekly sets matched, training a muscle more often made no significant difference to growth. Where the sets weren't matched, higher frequencies came out ahead, by a margin the authors call modest between 1 day and 3 or more.
+
+Once a week is still the weak spot. In [Schoenfeld's 2015 trial](https://doi.org/10.1519/JSC.0000000000000970) on 20 trained men, a total-body routine done 3 times a week grew the elbow flexors, the muscles on the front of the upper arm, more than a split that trained each muscle once a week. Strength gains didn't differ between the groups. So the column to read in the table is the number of days each muscle gets, and in upper, lower, upper the legs get 1.
+
+#### How long does each session take?
+
+About 40 minutes in every layout, if the rests are timed. Full body and upper, lower, upper hold the same 60 sets every week, and at the program's pace of a little over 2 minutes per set, rest included, that comes to 125 minutes. The alternating week holds 57 to 60 sets. The [2-hours-a-week article](https://ironquest.app/blog/is-2-hours-a-week-at-the-gym-enough) shows how those 60 sets fit.
+
+What changes is how the minutes fall. Full body gives 3 even sessions of about 42 minutes, but each one has you moving between the squat rack, a bench and a cable station. At 6 pm in a busy gym, every one of those moves can mean a wait. Upper, lower, upper keeps the leg day on the rack and the leg machines, and the 2 upper days on benches, cables and the pull-up bar. The alternating week swings from 124 to 130 minutes, depending on which sessions land in it.
+
+Rest is where a 40-minute session turns into an hour. The program's rests run from 1:00 to 2:00 per set, and rest that nobody times runs long in any layout.
+
+#### What happens to each layout when you miss a session?
+
+A missed session costs the least in full body. Every muscle trained that day loses one day, and the back, the chest and the side delts still get 2 days and 6 sets that week. In upper, lower, upper the cost depends on the day. Miss Wednesday and the legs get no direct sets that week. Miss Monday and the chest and the side delts drop to 3 sets each.
+
+The alternating week has a different problem: a missed session shifts the rotation by one, and every later week changes shape. If your 6:30 am Monday slot is the one that keeps disappearing, full body is the safest bet. If your week is steady, the layout can follow your goal instead.
+
+#### Which layout should you pick?
+
+Pick by the muscles you want bigger first, then by the week you can keep. If the legs matter as much as the upper body, full body gives the quads and hamstrings 2 days and costs nothing elsewhere. If you want leg volume above 6 sets a week and can live with uneven weeks, the alternating layout averages 9 sets on each. If the target is a V-taper, with wide shoulders and back over a narrow waist, upper, lower, upper gives those muscles 2 or 3 days a week and keeps 6 quad and 6 hamstring sets on one heavy day.
+
+#### How does IronQuest lay out its 3 days?
+
+Upper, lower, upper. V-Taper runs 44 minutes, Iron Legs 43 and Boulder Shoulders 38, for 125 minutes a week, and the app suggests Monday, Wednesday and Friday. The program aims at a shoulder-to-waist ratio of 1.618, so the shoulders, back and chest get the extra session, and the legs get one heavy day with the squat, the Romanian deadlift, the leg curl and the leg extension.
+
+IronQuest doesn't tie a session to a weekday. The next session it offers is the one you haven't done for the longest, so a missed Iron Legs comes up next instead of dropping out of the week. When a station is taken, the lift swaps for an equivalent among 4,510 exercises, and the [exercise finder](https://ironquest.app/exercises) shows the alternatives for the most used lifts. You open the app, the next session is ready with its rests timed, and the week stays at 125 minutes.
+
+Questions:
+
+Q: Is push, pull, legs a good split on 3 days a week?
+A: It trains each muscle once a week, which is the weak spot of a 3-day week. In Schoenfeld's 2015 trial on trained men, a total-body routine done 3 times a week grew the elbow flexors more than a split that trained each muscle once a week. Full body or upper/lower gives most muscles 2 days or more.
+
+Q: How many exercises go in a full-body session?
+A: 6 or 7, if the week holds 20 exercises of 3 sets. That is the IronQuest program's count of 60 working sets, spread over 3 sessions of about 20 sets each.
+
+Q: Do I need a rest day between an upper and a lower session?
+A: No. An upper day and a lower day train different muscles, so they can fall on back-to-back days. A muscle trained in both, like the back in IronQuest's week, still gets a day off between sessions on a Monday, Wednesday, Friday schedule.
+
+Q: Are 6 sets a week enough for the quads?
+A: They clear the floor. Iversen and colleagues' 2021 review recommends at least 4 weekly sets per muscle group. In upper, lower, upper the quads and hamstrings get 6 direct sets each, all on the lower day.
+
+Sources:
+
+- [Ramos-Campo, Benito-Peinado, Andreu-Caravaca, Rojo-Tirado and Rubio-Arias, 2024, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0000000000004774)
+- [Schoenfeld, Grgic and Krieger, 2019, Journal of Sports Sciences](https://doi.org/10.1080/02640414.2018.1555906)
+- [Schoenfeld, Ogborn and Krieger, 2016, Sports Medicine](https://doi.org/10.1007/s40279-016-0543-8)
+- [Schoenfeld, Ratamess, Peterson, Contreras and Tiryaki-Sonmez, 2015, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0000000000000970)
+- [Iversen, Norum, Schoenfeld and Fimland, 2021, Sports Medicine](https://doi.org/10.1007/s40279-021-01490-1)
+
 ### Should I bulk or cut at 15 % body fat?
 
 URL: https://ironquest.app/blog/should-i-bulk-or-cut-at-15-percent-body-fat
