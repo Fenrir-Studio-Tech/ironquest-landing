@@ -833,6 +833,110 @@ Sources:
 
 ## Blog (français)
 
+### Appli de musculation gratuite ou payante ?
+
+URL: https://ironquest.app/fr/blog/application-musculation-gratuite-ou-payante
+Author: Karim Delmas
+Updated: 2026-12-07
+
+Une appli de musculation gratuite suffit si tu as déjà un programme et que tu sais quelles charges mettre : Hevy et Strong notent tes séances sans rien payer. Pour qu’une appli décide du programme, il faut payer, de 26,49 € par an (Hevy Pro et son Hevy Trainer) à 99,99 € (Fitbod). IronQuest n’a pas de version gratuite : 69,99 € par an ou 9,99 € par mois (App Store France, 7 décembre 2026).
+
+Key facts:
+
+- Sur l’App Store français, Hevy Pro coûte 26,49 € par an et Strong PRO de 24,49 € à 33,99 €.
+- Fitbod coûte 81,99 € ou 99,99 € par an et sa fiche française ne liste pas le français.
+- IronQuest n’a pas de version gratuite : 69,99 € par an ou 9,99 € par mois sur l’App Store français.
+- Chez Glass et Stanton (2004), 30 débutants ont choisi seuls des charges de 42 à 57 % de leur 1RM.
+- À 3 séances par semaine, l’abonnement annuel d’IronQuest revient à 0,45 € la séance sur 156 séances.
+
+Une appli de musculation gratuite fait très bien le travail d’un carnet : Hevy et Strong notent chaque série sans te demander un euro. Elle ne te dit pas quoi soulever. Dès que tu veux un programme fait pour toi, il faut payer, entre 26,49 € et 99,99 € par an sur l’App Store français. IronQuest est dans ce camp-là, sans version gratuite, à 69,99 € par an. Si tu as déjà un programme et que tu connais tes charges, le gratuit suffit.
+
+Les articles sur l’entraînement, l’alimentation et les applis sont tous sur le [blog IronQuest](https://ironquest.app/fr/blog).
+
+#### Combien coûte chaque appli sur un an ?
+
+De 0 € à 215,88 €, selon que tu restes sur la version gratuite ou que tu paies au mois. Les prix ci-dessous ont été relevés sur l’App Store français le 7 décembre 2026. Le coût sur un an compte 12 mensualités, ou 1 paiement annuel.
+
+| Appli | Version gratuite | Ce qu’elle limite | Prix sur 1 an | En français |
+| --- | --- | --- | --- | --- |
+| Hevy | Oui, sans pub | Routines et exercices perso (nombre non indiqué), historique, pas de Hevy Trainer | 0 € ; Pro 26,49 € par an, ou 41,88 € à 53,88 € au mois | Oui |
+| Strong | Oui | 3 routines perso au plus, séances illimitées | 0 € ; PRO 24,49 €, 30,99 € ou 33,99 € par an, ou 59,88 € à 71,88 € au mois | Oui |
+| Fitbod | Aucune décrite, essai gratuit puis abonnement | Tout passe par l’abonnement | 81,99 € ou 99,99 € par an, ou 161,88 € à 215,88 € au mois | Non indiqué |
+| Liftoff | Oui, suivi de base | Analyses de rang approfondies, courbes sur longue durée et scan des repas par IA réservés à Pro | Pro de 3,99 € à 89,99 €, période non indiquée | Non indiqué |
+| IronQuest | Non, essai de 14 jours si tu y as droit | Tout passe par l’abonnement | 69,99 € par an, ou 119,88 € au mois | Oui |
+
+Plusieurs fiches listent 2 ou 3 prix pour la même formule sans dire lequel paie un nouvel abonné : la colonne les donne tous. Fitbod liste des mensualités de 13,49 €, 14,99 € et 17,99 €, Hevy de 3,49 € et 4,49 €, Strong de 4,99 € et 5,99 €. La fiche d’IronQuest liste aussi deux prix annuels plus bas, 34,99 € et 49,99 €, ceux des offres réduites que l’appli propose à certains nouveaux inscrits pendant l’inscription. Les fiches de Fitbod et de Liftoff n’indiquent pas de version française. Pour comparer les fonctions plutôt que les prix, le [comparatif des applis de musculation](https://ironquest.app/fr/comparatif) les met côte à côte.
+
+#### Que limite la version gratuite de Hevy et de Strong ?
+
+Le nombre de routines perso. La fiche de Strong le dit en chiffres : la version gratuite enregistre autant de séances que tu veux, mais garde 3 routines perso au plus. Une routine, c’est une séance type enregistrée, comme « Haut du corps » ou « Jambes ». Avec un programme en 3 séances, tu es pile au plafond. Un programme en 4 séances, et la quatrième se retape à la main.
+
+Hevy ne donne pas de chiffre. Sa fiche dit que la version gratuite est sans pub, qu’elle donne accès à une bibliothèque de routines toutes faites, et que Hevy Pro ajoute les routines et les exercices perso illimités et l’intégralité de l’historique. La version gratuite a donc un plafond de routines, un plafond d’exercices perso et un historique partiel, sans que la fiche dise où ils tombent.
+
+Dans les deux cas, la version gratuite reste un carnet. Elle note ce que tu soulèves dans le programme que tu apportes. Le programme fait pour toi, chez Hevy, s’appelle Hevy Trainer et fait partie de Hevy Pro.
+
+#### Que paie-t-on avec un abonnement ?
+
+Surtout la décision de ce qu’il faut faire, et en particulier la charge de chaque série. C’est le point faible d’un débutant seul. En 2004, Glass et Stanton ont laissé 30 débutants, 13 hommes et 17 femmes, choisir leurs charges sur 5 exercices, puis ont mesuré leur 1RM, la charge maximale soulevable une fois. Les résultats sont dans le [Journal of Strength and Conditioning Research](https://doi.org/10.1519/R-12482.1). Toutes les charges choisies tombaient sous 60 % du 1RM, entre 42 et 57 %. Les auteurs concluent que cette intensité ne suffit pas à faire grossir le muscle ni à gagner en force.
+
+Ça se rattrape, mais pas tout de suite. En 2020, dans la même revue, [Glass, Ahmad et Gabler](https://doi.org/10.1519/JSC.0000000000003729) ont suivi 20 adultes de 18 à 40 ans pendant 2 semaines. Le groupe qui choisissait seul est parti de 47 % du 1RM et arrivait à 66 % au 6e jour. Le groupe à qui l’on imposait les charges est passé de 57 % à 75 %. Après les 2 semaines, les deux groupes choisissaient seuls des charges au-dessus de 60 % du 1RM. Ce sont des semaines de rodage, passées sous ce seuil pour ceux qui choisissaient seuls.
+
+IronQuest donne un programme de 3 séances, V-Taper (44 min), Iron Legs (43 min) et Boulder Shoulders (38 min), avec le poids et les reps de chaque série. Le détail exercice par exercice est dans le [programme musculation 3 jours par semaine](https://ironquest.app/fr/programme-3-jours). L’abonnement couvre aussi l’alimentation : un objectif de calories et de protéines par jour selon ton type de corps, prise de masse, recomposition ou sèche.
+
+#### Combien coûte une séance sur un an ?
+
+Moins d’un euro pour chaque formule de ce tableau, à 3 séances par semaine. Fitbod au mois dépasse 1 €, de 1,04 € à 1,38 € la séance. Le calcul est simple : 3 séances par semaine pendant 52 semaines, ça fait 156 séances par an. On divise le prix sur un an par 156.
+
+| Formule | Prix sur 1 an | Prix par séance |
+| --- | --- | --- |
+| Strong PRO annuel, prix le plus bas | 24,49 € | 0,16 € |
+| Hevy Pro annuel | 26,49 € | 0,17 € |
+| IronQuest annuel | 69,99 € | 0,45 € |
+| Fitbod annuel, prix le plus bas | 81,99 € | 0,53 € |
+| IronQuest au mois | 119,88 € | 0,77 € |
+
+Le même calcul punit les mois sans salle. À 1 séance par semaine, l’abonnement annuel d’IronQuest monte à 1,35 € la séance, et une mensualité de 9,99 € payée un mois sans salle n’achète aucune séance. Sur 12 mois, le mensuel coûte 49,89 € de plus que l’annuel, et il ne vaut le coup que pour tester l’appli quelques mois avant de payer un an.
+
+Une appli gratuite à 0 € la séance reste moins chère que tout le reste. Son coût se paie en temps, celui de bâtir un programme et de trouver ses charges seul pendant les premières semaines.
+
+#### Que vérifier dans IronQuest pendant les 2 premières semaines ?
+
+Tout le programme, deux fois. À 3 séances par semaine, 14 jours font 6 séances, donc chaque séance du programme passe 2 fois. Au bout de ces 2 semaines, tu sais si les charges proposées te conviennent et si les jours tiennent dans ta semaine.
+
+Pendant ces 2 semaines, teste le remplacement le jour où une machine est prise : IronQuest propose un exercice équivalent parmi 4 510. Les séances marchent aussi sans réseau, ce qui compte dans une salle en sous-sol. Et chaque séance rapporte de l’XP qui fait monter ton rang de E à S, si c’est ce genre de compteur qui te fait revenir.
+
+Au 7 décembre 2026, la fiche App Store annonce un essai gratuit de 14 jours sur chaque formule, si tu y as droit, et le paiement est débité à l’achat ou à la fin de l’essai. Si tu en profites et que l’appli ne te convient pas, résilie avant la fin des 14 jours dans les réglages de ton compte Apple.
+
+#### Pour qui une appli gratuite suffit-elle ?
+
+Pour quelqu’un qui a déjà un programme et qui connaît ses charges. Si tu suis un programme écrit par un coach, ou un programme connu en 3 séances que tu fais depuis des mois, Strong gratuit le note sans limite de séances, et Hevy gratuit le note aussi, sans pub. Payer pour qu’une appli décide à ta place n’a alors pas grand intérêt.
+
+IronQuest ne convient pas non plus à tout le monde. L’appli est faite pour l’iPhone et n’est pas sur Android aujourd’hui. Elle suit une méthode pour un seul objectif, un corps en V, en 3 séances par semaine : si tu prépares une compétition de force ou un marathon, ce n’est pas la bonne appli.
+
+Pour un débutant qui ne sait pas quoi mettre sur la barre, c’est l’inverse. Les 0,45 € par séance de l’abonnement annuel paient 3 séances de 38 à 44 minutes, 125 minutes par semaine, avec le poids de chaque série et un objectif de calories et de protéines. Et si tu hésites encore sur tes jours d’entraînement, l’article sur [la musculation 3 fois par semaine et les jours à choisir](https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-quels-jours) règle la question.
+
+Questions:
+
+Q: Existe-t-il une appli de musculation gratuite en français ?
+A: Oui. Hevy et Strong ont une version gratuite et listent le français dans leur fiche App Store (vérifié le 7 décembre 2026). Hevy est gratuit et sans pub, Strong garde tes séances sans limite avec 3 routines perso au plus. Liftoff a aussi un suivi de base gratuit, mais sa fiche ne liste que l’anglais comme langue.
+
+Q: Peut-on utiliser IronQuest sans abonnement ?
+A: Non. IronQuest n’a pas de version gratuite. Au 7 décembre 2026, sa fiche App Store annonce un essai gratuit de 14 jours sur chaque formule, si tu y as droit, et le paiement est débité à l’achat ou à la fin de l’essai. Pour ne rien payer pendant un essai, résilie avant sa fin depuis les réglages de ton compte Apple.
+
+Q: Un abonnement à vie, est-ce que ça vaut le coup ?
+A: Chez Hevy, le Pro à vie coûte 89,99 €, soit 3,4 ans de Pro annuel à 26,49 €. Il devient rentable à partir de la 4e année. Pour une appli que tu viens d’installer, payer 3,4 ans d’avance, c’est beaucoup de confiance.
+
+Sources:
+
+- [Glass et Stanton, 2004, Journal of Strength and Conditioning Research](https://doi.org/10.1519/R-12482.1)
+- [Glass, Ahmad et Gabler, 2020, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0000000000003729)
+- [Fiche App Store France de Hevy, lue le 7 décembre 2026](https://apps.apple.com/fr/app/hevy-workout-tracker-gym-log/id1458862350)
+- [Fiche App Store France de Strong, lue le 7 décembre 2026](https://apps.apple.com/fr/app/strong-workout-tracker-gym-log/id464254577)
+- [Fiche App Store France de Fitbod, lue le 7 décembre 2026](https://apps.apple.com/fr/app/fitbod-gym-fitness-planner/id1041517543)
+- [Fiche App Store France de Liftoff, lue le 7 décembre 2026](https://apps.apple.com/fr/app/liftoff-ranked-gym-workouts/id6448081563)
+- [Site de Liftoff, lu le 7 décembre 2026](https://liftoffrank.com/)
+- [Fiche App Store France d’IronQuest, lue le 7 décembre 2026](https://apps.apple.com/fr/app/id6759761167)
+
 ### Musculation 3 fois par semaine : quels jours choisir ?
 
 URL: https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-quels-jours

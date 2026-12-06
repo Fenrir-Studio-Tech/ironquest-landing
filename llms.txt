@@ -77,6 +77,7 @@ The [exercise library](https://ironquest.app/exercises) covers 4,510 gym exercis
 
 ## Blog (français)
 
+- [Appli de musculation gratuite ou payante ?](https://ironquest.app/fr/blog/application-musculation-gratuite-ou-payante): Hevy et Strong notent tes séances gratuitement. Un programme fait pour toi se paie de 26,49 € à 99,99 € par an, d’après les prix de l’App Store français.
 - [Musculation 3 fois par semaine : quels jours choisir ?](https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-quels-jours): Lundi, mercredi et vendredi restent le trio le plus simple, mais 2 séances d’affilée marchent aussi : les semaines qui tiennent et quoi faire d’une séance ratée.
 - [Skinny fat : prise de masse ou sèche ?](https://ironquest.app/fr/blog/skinny-fat-prise-de-masse-ou-seche): Un homme skinny fat fait une recomposition : un déficit de 450 ou 625 kcal par jour selon sa masse grasse, 2,6 g de protéines par kg de masse maigre et 3 séances de musculation par semaine.
 - [Ratio épaules/taille : le chiffre à viser](https://ironquest.app/fr/blog/ratio-epaules-taille): Vise un tour d’épaules égal à 1,618 fois ton tour de taille, les deux pris au mètre ruban, avec un tour de taille calé sur 0,447 fois ta taille. Pour 1,80 m, ça donne 80,5 cm de taille et 130,2 cm d’épaules.

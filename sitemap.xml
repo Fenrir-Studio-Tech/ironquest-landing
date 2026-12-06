@@ -6396,8 +6396,14 @@
 <loc>https://ironquest.app/fr/blog</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog" />
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
-<lastmod>2026-12-05</lastmod>
+<lastmod>2026-12-07</lastmod>
 <changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ironquest.app/fr/blog/application-musculation-gratuite-ou-payante</loc>
+<lastmod>2026-12-07</lastmod>
+<changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
@@ -6511,6 +6517,12 @@
 <url>
 <loc>https://ironquest.app/fr/blog/auteurs/elodie-garnier</loc>
 <lastmod>2026-12-04</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.3</priority>
+</url>
+<url>
+<loc>https://ironquest.app/fr/blog/auteurs/karim-delmas</loc>
+<lastmod>2026-12-07</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.3</priority>
 </url>
