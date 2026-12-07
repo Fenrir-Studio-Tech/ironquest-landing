@@ -253,6 +253,97 @@ Updated: 2026-11-20
 
 ## Blog
 
+### Do obliques make your waist wider?
+
+URL: https://ironquest.app/blog/do-obliques-make-your-waist-wider
+Author: Dan Whitlock
+Updated: 2026-12-08
+
+Bigger obliques can add a little to your waist, but no trial of oblique-only training, such as side bends, reports how much. A 2021 trial found thicker obliques on ultrasound after 4 weeks of rotation work, and a 2011 trial found no significant change in abdominal circumference after 6 weeks of ab exercises. Body fat moves the waist by centimetres. In the RFM formula, 15 % body fat sits 8.3 cm (3.3 in) of waist below 20 % for a 178 cm man. At the 1.618 shoulder to waist ratio, each 1 cm (0.4 in) added to the waist asks for 1.6 cm (0.6 in) more shoulder circumference.
+
+Key facts:
+
+- At the 1.618 ratio, 1 cm (0.4 in) of waist is worth 1.6 cm (0.6 in) of shoulder circumference.
+- In Vispute and colleagues' 2011 trial of 24 sedentary adults, 6 weeks of ab exercises had no significant effect on abdominal circumference.
+- In Niewiadomy and colleagues' 2021 trial, 4 weeks of rotation exercises thickened the obliques on ultrasound, with no waist circumference reported.
+- The RFM formula gives a 178 cm (5 ft 10 in) man a waist of 80.9 cm at 20 % body fat and 72.7 cm at 15 %.
+- None of the 20 exercises in IronQuest's 3 sessions is an ab or oblique exercise.
+
+Bigger obliques can add a little to your waist, but nobody can tell you how many centimetres a set of side bends is worth. No published trial of oblique-only training reports a waist measurement. What the research does have is a trial where obliques got thicker on ultrasound and another where 6 weeks of ab work made no significant difference to abdominal circumference. Body fat, on the other hand, moves the waist by centimetres. The number worth knowing sits on the other side of the ratio: at 1.618, every 1 cm (0.4 in) on your waist asks for 1.6 cm (0.6 in) more around your shoulders.
+
+#### Do oblique exercises make the muscles bigger?
+
+Yes, they can thicken the obliques. In a [2021 trial by Niewiadomy and colleagues](https://doi.org/10.1016/j.jbmt.2021.05.008), 73 adults aged 18 to 45 were split into a training group of 40 and a control group. The training group did rotation exercises for 4 weeks, 16 sessions in all. Ultrasound showed the internal and external obliques getting thicker in the training group, and the trunk bent further to each side.
+
+That trial measured muscle thickness and mobility. It didn't report any waist circumference, and it tested rotation exercises rather than loaded side bends. So the obliques respond to training like other muscles, and the trial leaves open how much a waist grows when they do.
+
+Some plain geometry gives a sense of scale. If a layer all the way round your trunk got 1 mm thicker, the tape would read about 6.3 mm more (2π × 1 mm). The obliques only cover the sides and front of the trunk, so a millimetre of oblique growth adds less than that.
+
+#### Do ab workouts change the waist measurement?
+
+Not significantly, in the 2011 trial that checked. [Vispute and colleagues (2011)](https://doi.org/10.1519/JSC.0b013e3181fb4a46) put 24 sedentary adults aged 18 to 40 into a control group or an ab training group. The trained group did 7 ab exercises, 2 sets of 10 reps, 5 days a week for 6 weeks, while both groups kept their calories at maintenance.
+
+After 6 weeks, body weight, body fat, abdominal fat, abdominal circumference and skinfolds were no different from the control group. The trained group managed 47 curl-ups at the end against 32 for the controls, so the muscles were working. The tape showed no significant change either way, so 6 weeks of ab work neither shrank the waist nor widened it measurably.
+
+#### How much does body fat change the waist?
+
+Several centimetres for every few points of body fat. The [relative fat mass formula of Woolcott and Bergman (2018)](https://doi.org/10.1038/s41598-018-29362-1) estimates a man's body fat from his height and his waist: 64 minus 20 times height over waist. In the paper the tape went round the top of the hip bone, at the end of a normal breath out. IronQuest puts the belly, measured at the navel, into the same formula for the body-fat estimate at the weekly check-in. Turn the formula round and it gives the waist that goes with each body-fat level.
+
+| Body fat (RFM) | Waist in the RFM formula, 178 cm (5 ft 10 in) man |
+| --- | --- |
+| 25 % | 91.3 cm (35.9 in) |
+| 20 % | 80.9 cm (31.9 in) |
+| 15 % | 72.7 cm (28.6 in) |
+| 12 % | 68.5 cm (27.0 in) |
+
+In the formula, 15 % sits 8.3 cm (3.3 in) of waist below 20 %. RFM was built from a survey of many people measured once, so it shows how waist and body fat line up across men, not the exact centimetres one lifter will lose on a cut. The formula's waist also sits lower than the narrowest point the ratio uses, so the two tapes won't read the same. That 8.3 cm is still the scale to hold against oblique growth, which no trial has put in centimetres.
+
+#### What is 1 cm of waist worth at the shoulders?
+
+At the 1.618 ratio, 1 cm (0.4 in) of waist is worth 1.6 cm (0.6 in) of shoulder circumference. The [shoulder to waist ratio calculator](https://ironquest.app/golden-ratio-calculator) multiplies your waist by 1.618 to give the shoulders to aim for, so every change at the waist moves that target.
+
+| Waist change | Shoulder circumference that matches it at 1.618 |
+| --- | --- |
+| 0.5 cm (0.2 in) | 0.8 cm (0.3 in) |
+| 1 cm (0.4 in) | 1.6 cm (0.6 in) |
+| 2 cm (0.8 in) | 3.2 cm (1.3 in) |
+| 3 cm (1.2 in) | 4.9 cm (1.9 in) |
+| 5 cm (2.0 in) | 8.1 cm (3.2 in) |
+
+The table cuts both ways. A waist that grows by 2 cm needs 3.2 cm more shoulder just to hold the same ratio. A waist that shrinks by 5 cm does the work of 8.1 cm of shoulder growth.
+
+Take a lifter 178 cm (5 ft 10 in) tall with an 86 cm waist and 118 cm around the shoulders. His ratio is 1.37, and at that waist the calculator wants 139.1 cm of shoulder, 21.1 cm more than he has. If his waist drops to 80 cm on a cut, the target falls to 129.4 cm and the gap to 11.4 cm. The shoulders haven't changed, and the gap is down by almost half.
+
+#### Should you skip oblique training for a V-taper?
+
+You don't need it for the ratio, and the data don't make it a risk either. IronQuest's 3-day program holds 20 exercises across 3 sessions and 125 min a week. None of them is an ab or oblique exercise. The sets go to the back, chest, shoulders, arms and legs, with 9 side-delt sets and a drop set a week for width (the split is in [how many sets a week shoulders need](https://ironquest.app/blog/how-many-sets-a-week-for-shoulders)).
+
+If you like heavy side bends, the trials above give no reason to drop them for the sake of your waist. If you're choosing where to spend the last 10 minutes of a session, a lateral raise moves the shoulder side of the ratio, and the calories on a cut move the waist side. The [bulk or cut calculator](https://ironquest.app/build-recomp-or-cut) picks the deficit from your body fat, up to 875 kcal a day under maintenance above 25 %, and never takes the day under your basal metabolic rate. [Bulk or cut at 20 % body fat](https://ironquest.app/blog/should-i-bulk-or-cut-at-20-percent-body-fat) covers what to pick when the waist is the problem.
+
+#### How do you track whether your waist is growing or shrinking?
+
+Measure the waist and the shoulders the same morning each week, before you eat. IronQuest's ratio calculator puts the waist tape at its narrowest point, usually a little above the navel, and the shoulder tape around the deltoids at their widest. IronQuest's weekly check-in takes the waist, the belly at the navel and the shoulders, and puts your numbers next to the golden waist and shoulders for your height. For a lifter 178 cm tall that pair is 79.6 cm and 128.7 cm. If the waist creeps up while your body-fat reading holds steady, you'll see it there, in centimetres, the same week.
+
+Questions:
+
+Q: Do side bends with a heavy dumbbell make your waist blocky?
+A: No published trial reports the waist after a block of weighted side bends, so nobody can give you a number. What the research does show is that 6 weeks of ab work made no significant difference to the waist, while in the RFM formula a few points of body fat move the waist by several centimetres.
+
+Q: Do ab exercises burn belly fat?
+A: Not on their own. In Vispute and colleagues' 2011 trial, 6 weeks of 7 ab exercises, 5 days a week, had no significant effect on body fat, abdominal fat or abdominal circumference. The trained group did get better at curl-ups.
+
+Q: What waist should I aim for at my height?
+A: IronQuest sets the golden waist at 0.447 times your height, so 79.6 cm (31.3 in) for a lifter 178 cm (5 ft 10 in) tall. The golden shoulders are 1.618 times that, 128.7 cm (50.7 in).
+
+Q: Where do I put the tape for the ratio?
+A: IronQuest's ratio calculator puts it at the narrowest point of the waist, usually a little above the navel, read after a normal breath out. Take it on the same morning each week, before you eat, along with the shoulders around the deltoids at their widest.
+
+Sources:
+
+- [Vispute, Smith, LeCheminant and Hurley, 2011, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0b013e3181fb4a46)
+- [Niewiadomy, Szuścik-Niewiadomy, Kuszewski, Kurpas and Kochan, 2021, Journal of Bodywork and Movement Therapies](https://doi.org/10.1016/j.jbmt.2021.05.008)
+- [Woolcott and Bergman, 2018, Scientific Reports](https://doi.org/10.1038/s41598-018-29362-1)
+
 ### Full body vs upper/lower on 3 days a week: which one?
 
 URL: https://ironquest.app/blog/full-body-vs-upper-lower-3-days
