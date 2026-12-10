@@ -6388,7 +6388,7 @@
 <loc>https://ironquest.app/blog</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog" />
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
-<lastmod>2026-12-08</lastmod>
+<lastmod>2026-12-11</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -6398,6 +6398,12 @@
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
 <lastmod>2026-12-07</lastmod>
 <changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ironquest.app/blog/how-long-from-20-to-15-percent-body-fat</loc>
+<lastmod>2026-12-11</lastmod>
+<changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
@@ -6498,7 +6504,7 @@
 </url>
 <url>
 <loc>https://ironquest.app/blog/authors/priya-raman</loc>
-<lastmod>2026-11-30</lastmod>
+<lastmod>2026-12-11</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.3</priority>
 </url>

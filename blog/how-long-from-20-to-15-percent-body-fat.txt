@@ -1,0 +1,209 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:I[6202,["/_next/static/chunks/2ujnh1i_fv0ck.js"],"PostHogScript"]
+6:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+c:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+e:I[68027,[],"default",1]
+:HL["/_next/static/chunks/1rr1uwkrh8qn1.css","style"]
+:HL["/_next/static/media/1ccf8ef962b3f693-s.p.0gwn7w9k-i020.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/374a88ea0960b3d4-s.p.2fz20jxmyia8o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/638f182e7ded7477-s.p.1yexyk_f9-p2r.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/dc0c65e819e3bb6c-s.p.1d4mg4yt567i3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2oszy-zibkaxh.css","style"]
+:HL["/_next/static/chunks/2kw1hyg-eubjw.css","style"]
+9:X
+0:{"P":null,"c":["","blog","how-long-from-20-to-15-percent-body-fat"],"q":"","i":false,"f":[[["",{"children":["(en)",{"children":["blog",{"children":[["slug","how-long-from-20-to-15-percent-body-fat","d",["authors","feed.xml"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1rr1uwkrh8qn1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2ujnh1i_fv0ck.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"geist_b06800b-module__bmhQKW__variable chakra_petch_f916b15e-module__2lFVia__variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col bg-void text-bone font-body","children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-tide focus:px-4 focus:py-2 focus:text-void focus:font-semibold focus:outline-none","children":"Skip to main content"}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:f:0:1:0:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L4",null,{}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L5",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2oszy-zibkaxh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2kw1hyg-eubjw.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/22i43cg4l4-dq.js","async":true,"nonce":"$undefined"}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],{},null,false,null]},null,false,"$9"]},null,false,"$9"]},null,false,null]},null,false,"$9"],["$","$1","h",{"children":[null,["$","$La",null,{"children":"$Lb"}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":"$Ld"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],false]],"m":"$undefined","G":["$e",[]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"bHLAR3sY7pZ8Urd5V8F3w"}
+f:I[22016,["/_next/static/chunks/2ujnh1i_fv0ck.js","/_next/static/chunks/22i43cg4l4-dq.js"],""]
+9:C
+10:T2286,<p>A 180 lb (81.6 kg) man goes from 20 % to 15 % body fat in about 15 weeks on IronQuest&#39;s plan. He loses 12.9 lb (5.8 kg) on the way. At 160 lb (72.6 kg) it takes about 13 weeks, and at 200 lb (90.7 kg) about 16. The same 3 men reach 12 % in 22 to 27 weeks and 10 % in 29 to 37 weeks. The pace slows below 15 % and again below 12 %, because the daily deficit shrinks at each band edge. The <a href="/build-recomp-or-cut">bulk or cut calculator</a> runs the same projection on your own weight, body fat and steps.</p>
+<h2 id="how-many-weeks-to-15-12-and-10">How many weeks to 15 %, 12 % and 10 %?</h2>
+<p>Between 13 and 16 weeks to 15 %, and roughly twice that to 10 %. The table runs IronQuest&#39;s projection for 3 men who start at 20 % and walk 7,500 to 9,999 steps a day. It reads body fat again every 7 days, counts 7,700 kcal per kg of body weight lost and counts 15 % of every kilo lost as lean mass.</p>
+<table>
+<thead>
+<tr>
+<th>Start weight</th>
+<th>Weeks to 15 %</th>
+<th>Weight at 15 %</th>
+<th>Weeks to 12 %</th>
+<th>Weight at 12 %</th>
+<th>Weeks to 10 %</th>
+<th>Weight at 10 %</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>160 lb (72.6 kg)</td>
+<td>13</td>
+<td>148.5 lb (67.4 kg)</td>
+<td>22</td>
+<td>142.5 lb (64.6 kg)</td>
+<td>29</td>
+<td>138.7 lb (62.9 kg)</td>
+</tr>
+<tr>
+<td>180 lb (81.6 kg)</td>
+<td>15</td>
+<td>167.1 lb (75.8 kg)</td>
+<td>24</td>
+<td>160.3 lb (72.7 kg)</td>
+<td>33</td>
+<td>156.0 lb (70.8 kg)</td>
+</tr>
+<tr>
+<td>200 lb (90.7 kg)</td>
+<td>16</td>
+<td>185.7 lb (84.2 kg)</td>
+<td>27</td>
+<td>178.1 lb (80.8 kg)</td>
+<td>37</td>
+<td>173.3 lb (78.6 kg)</td>
+</tr>
+</tbody></table>
+<p>The heavier man needs more weeks because 20 % of a bigger body is more fat. The 160 lb man starts with 32 lb (14.5 kg) of fat and the 200 lb man with 40 lb (18.1 kg). Both lose about 0.9 lb (0.41 kg) a week on the same 450 kcal deficit. The 200 lb man has 14.3 lb (6.5 kg) to lose before he reads 15 %, against 11.5 lb (5.2 kg) for the 160 lb man.</p>
+<h2 id="why-does-the-pace-slow-below-15">Why does the pace slow below 15 %?</h2>
+<p>The deficit shrinks at each band edge, and a smaller deficit removes fewer pounds a week. IronQuest takes 625 kcal a day off maintenance from 20 to 25 % body fat. A man who starts on the 20 % line drops under it with his first pounds. Almost the whole stretch to 15 % then runs on the 450 kcal of the band below.</p>
+<table>
+<thead>
+<tr>
+<th>Body-fat band</th>
+<th>Daily deficit</th>
+<th>Loss a week</th>
+<th>Weeks in the band, 180 lb man</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>15 to 20 %</td>
+<td>450 kcal</td>
+<td>0.9 lb (0.41 kg)</td>
+<td>15</td>
+</tr>
+<tr>
+<td>12 to 15 %</td>
+<td>350 kcal</td>
+<td>0.7 lb (0.32 kg)</td>
+<td>9</td>
+</tr>
+<tr>
+<td>10 to 12 %</td>
+<td>250 kcal</td>
+<td>0.5 lb (0.23 kg)</td>
+<td>9</td>
+</tr>
+</tbody></table>
+<p>For the 180 lb man, each of the first 5 points takes about 3 weeks, and each of the last 2 takes about 4.5 weeks. At 450 kcal a day he loses 0.5 % of his body weight a week. Helms, Aragon and Fitschen give natural bodybuilders preparing for a contest 0.5 to 1 % a week, in their 2014 review in the <a rel="noopener" href="https://doi.org/10.1186/1550-2783-11-20">Journal of the International Society of Sports Nutrition</a>. He sits at the slow end of that range. Under 15 %, 350 kcal a day comes to about 0.4 % a week.</p>
+<h2 id="what-does-the-cut-look-like-week-by-week-at-180-lb">What does the cut look like week by week at 180 lb?</h2>
+<p>His body fat falls by about 0.35 percentage points a week down to 15 %, then by about 0.3 points to 12 % and 0.2 points after that. His daily numbers at 7,500 to 9,999 steps a day:</p>
+<ol>
+<li>Lean mass: 81.6 × 0.80 = 65.3 kg (144 lb).</li>
+<li>Basal metabolic rate with Katch-McArdle: 370 + 21.6 × 65.3 = 1,781 kcal.</li>
+<li>Maintenance: 1,781 × 1.55 = 2,760 kcal, shown as 2,750 kcal.</li>
+<li>Target under 20 %: 2,760 − 450 = 2,310 kcal, rounded to 2,300 kcal a day.</li>
+</ol>
+<p>In the first week, at exactly 20 %, the 625 kcal band applies and his target is 2,150 kcal. From the first weekly check-in, he reads under 20 % and eats 2,300 kcal.</p>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Body fat</th>
+<th>Weight</th>
+<th>Daily deficit from that week</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0</td>
+<td>20.0 %</td>
+<td>180.0 lb (81.6 kg)</td>
+<td>625 kcal, then 450 kcal</td>
+</tr>
+<tr>
+<td>3</td>
+<td>19.0 %</td>
+<td>177.3 lb (80.4 kg)</td>
+<td>450 kcal</td>
+</tr>
+<tr>
+<td>6</td>
+<td>18.0 %</td>
+<td>174.6 lb (79.2 kg)</td>
+<td>450 kcal</td>
+</tr>
+<tr>
+<td>9</td>
+<td>16.9 %</td>
+<td>171.9 lb (78.0 kg)</td>
+<td>450 kcal</td>
+</tr>
+<tr>
+<td>12</td>
+<td>15.8 %</td>
+<td>169.2 lb (76.7 kg)</td>
+<td>450 kcal</td>
+</tr>
+<tr>
+<td>15</td>
+<td>14.7 %</td>
+<td>166.5 lb (75.5 kg)</td>
+<td>350 kcal</td>
+</tr>
+<tr>
+<td>18</td>
+<td>13.8 %</td>
+<td>164.4 lb (74.6 kg)</td>
+<td>350 kcal</td>
+</tr>
+<tr>
+<td>21</td>
+<td>12.9 %</td>
+<td>162.3 lb (73.6 kg)</td>
+<td>350 kcal</td>
+</tr>
+<tr>
+<td>24</td>
+<td>11.9 %</td>
+<td>160.2 lb (72.6 kg)</td>
+<td>250 kcal</td>
+</tr>
+<tr>
+<td>27</td>
+<td>11.3 %</td>
+<td>158.7 lb (72.0 kg)</td>
+<td>250 kcal</td>
+</tr>
+<tr>
+<td>30</td>
+<td>10.5 %</td>
+<td>157.2 lb (71.3 kg)</td>
+<td>250 kcal</td>
+</tr>
+<tr>
+<td>33</td>
+<td>10.0 %</td>
+<td>156.0 lb (70.8 kg)</td>
+<td>None, maintenance</td>
+</tr>
+</tbody></table>
+<p>His maintenance barely moves on the way down. Katch-McArdle reads lean mass only, and the projection takes 3.6 lb (1.6 kg) of it off over 33 weeks, so maintenance drops by about 55 kcal, to about 2,705 kcal.</p>
+<h2 id="do-your-daily-steps-change-the-number-of-weeks">Do your daily steps change the number of weeks?</h2>
+<p>From 5,000 steps a day upward, steps change the menu and leave the weeks alone. IronQuest sets the deficit in kcal from your body fat, and the activity factor only moves the maintenance it is taken from. Under 20 %, the 180 lb (81.6 kg) man eats about 2,000 kcal a day at 5,000 to 7,499 steps. He eats 2,300 kcal at 7,500 to 9,999 steps and 2,600 kcal from 10,000 steps. He reaches 15 % in week 15 in all 3 cases.</p>
+<p>Under 5,000 steps, the weeks get longer. IronQuest never sets a daily target under the basal metabolic rate, and with an activity factor of 1.2, his maintenance sits only 356 kcal above it. The deficit shrinks to about 356 kcal, his target sits at 1,800 kcal, and 15 % arrives in week 19 instead of week 15. He reaches 10 % in week 37. Walking 5,000 steps a day buys back 4 weeks on the way to 10 %.</p>
+<h2 id="why-might-your-weeks-differ-from-the-projection">Why might your weeks differ from the projection?</h2>
+<p>Expect a real cut to run less straight than the table, with some weeks where the scale stalls. The 7,700 kcal per kg is a rule of thumb. Kevin Hall worked through it in 2008 in the <a rel="noopener" href="https://doi.org/10.1038/sj.ijo.0803720">International Journal of Obesity</a>. His model found that the classic 3,500 kcal per lb roughly fits people with more than 30 kg (66 lb) of body fat. For leaner people, it overestimates the deficit needed per pound lost. More of their loss comes from lean tissue, which stores less energy than fat. A 180 lb man at 20 % carries 36 lb (16.3 kg) of fat.</p>
+<p>The body also pushes back against a deficit. Trexler, Smith-Ryan and Norton reviewed those adaptations in 2014, in the <a rel="noopener" href="https://doi.org/10.1186/1550-2783-11-7">Journal of the International Society of Sports Nutrition</a>. They describe changes in hormones, mitochondrial efficiency and energy expenditure that shrink the deficit and slow the loss. IronQuest answers a stall at the weekly check-in. After 2 reviews in a row where the average weight does not drop, it takes 200 kcal more off the day. The extra cut stops at 400 kcal and never puts the day under the basal metabolic rate.</p>
+<h2 id="who-should-not-use-these-numbers">Who should not use these numbers?</h2>
+<p>Women should not, because the bands, the deficits and the 10 % finish line are IronQuest&#39;s rules for men. A man whose 20 % comes from a body-mass-index formula should treat the start as rough. The Deurenberg formula reads muscle as fat, so a trained lifter can start leaner than he reads. A physical job also breaks the step count, since steps miss the boxes you lift all day, and your real maintenance sits above the table&#39;s. The <a href="/blog/should-i-bulk-or-cut-at-20-percent-body-fat">20 % body fat post</a> covers whether to cut at all, and the <a href="/blog/should-i-bulk-or-cut-at-15-percent-body-fat">15 % body fat post</a> covers what comes after.</p>
+<p>In IronQuest, the player gets his daily calories from the first day, and his plan draws his projected weight week by week. Each weekly check-in moves the target from his average weight and steps, and his 3 gym sessions take 125 min a week in the <a href="/3-day-workout-program">3-day workout program</a>.</p>
+5:["$","div",null,{"className":"cp","data-blog-slug":"how-long-from-20-to-15-percent-body-fat","data-blog-lang":"en","data-blog-author":"priya-raman","data-blog-cluster":"body-fat","children":[["$","header",null,{"className":"cp-header","children":[["$","$Lf",null,{"href":"/","className":"iq-wordmark","aria-label":"IRONQUEST home","children":[["$","span",null,{"aria-hidden":"true"}],"IRONQUEST"]}],["$","a",null,{"href":"https://ironquest.onelink.me/LatK?pid=blog&c=how-long-from-20-to-15-percent-body-fat&af_adset=en&af_ad=header","target":"_blank","rel":"noopener noreferrer","className":"iq-cta iq-cta--tide iq-cta--compact","children":[["$","span",null,{"children":"GET THE APP"}],["$","svg",null,{"width":"18","height":"18","viewBox":"0 0 18 18","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M3 9h11M9.5 4.5 14 9l-4.5 4.5","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"square"}]}]]}]]}],["$","main",null,{"id":"main-content","children":[["$","article",null,{"children":[["$","div",null,{"className":"cp-hero","children":["$","div",null,{"className":"cp-hero__inner","children":[["$","nav",null,{"className":"cp-crumbs","aria-label":"Breadcrumb","children":["$","ol",null,{"children":[[["$","li","/",{"children":["$","$Lf",null,{"href":"/","children":"Home"}]}],["$","li","/blog",{"children":["$","$Lf",null,{"href":"/blog","children":"Blog"}]}]],["$","li",null,{"children":["$","span",null,{"aria-current":"page","children":"How long does it take to go from 20 % to 15 % body fat?"}]}]]}]}],["$","p",null,{"className":"cp-eyebrow","children":"Body fat and diet"}],["$","h1",null,{"className":"cp-title","children":"How long does it take to go from 20 % to 15 % body fat?"}],["$","p",null,{"className":"cp-lead","children":"A 180 lb (81.6 kg) man needs about 15 weeks to go from 20 % to 15 % body fat on IronQuest's plan. He loses 12.9 lb (5.8 kg) on the way. A 160 lb (72.6 kg) man needs about 13 weeks, and a 200 lb (90.7 kg) man about 16. The deficit shrinks under 15 %, so 12 % takes 22 to 27 weeks and 10 % takes 29 to 37 weeks."}],["$","div",null,{"className":"cp-updated","children":["$","div",null,{"className":"blog-byline","children":[["$","p",null,{"className":"blog-byline__author","children":["By"," ",["$","$Lf",null,{"href":"/blog/authors/priya-raman","rel":"author","children":"Priya Raman"}],["$","span",null,{"children":"Body fat, calories and protein"}]]}],["$","p",null,{"className":"blog-byline__dates","children":[["$","span",null,{"children":["Published"," ",["$","time",null,{"dateTime":"2026-12-11","children":"December 11, 2026"}]]}],["$","span",null,{"children":["Updated"," ",["$","time",null,{"dateTime":"2026-12-11","children":"December 11, 2026"}]]}]]}]]}]}],["$","div",null,{"className":"cp-rule","aria-hidden":"true"}]]}]}],["$","div",null,{"className":"cp-body","children":["$","div",null,{"className":"cp-body__inner cp-prose","children":[["$","section",null,{"className":"blog-facts","aria-labelledby":"blog-facts-label","children":[["$","h2",null,{"id":"blog-facts-label","className":"blog-label","children":"Key facts"}],["$","ul",null,{"children":[["$","li","A 180 lb (81.6 kg) man at 20 % body fat reaches 15 % in about 15 weeks.",{"children":"A 180 lb (81.6 kg) man at 20 % body fat reaches 15 % in about 15 weeks."}],["$","li","IronQuest's deficit is 450 kcal a day from 15 to 20 % body fat.",{"children":"IronQuest's deficit is 450 kcal a day from 15 to 20 % body fat."}],["$","li","Under 15 % the deficit drops to 350 kcal a day, and to 250 kcal under 12 %.",{"children":"Under 15 % the deficit drops to 350 kcal a day, and to 250 kcal under 12 %."}],["$","li","Helms, Aragon and Fitschen give natural bodybuilders 0.5 to 1 % of body weight lost a week.",{"children":"Helms, Aragon and Fitschen give natural bodybuilders 0.5 to 1 % of body weight lost a week."}],["$","li","Hall's 2008 analysis found the 3,500 kcal per lb rule overestimates the deficit for people under 30 kg of fat.",{"children":"Hall's 2008 analysis found the 3,500 kcal per lb rule overestimates the deficit for people under 30 kg of fat."}]]}]]}],["$","div",null,{"className":"blog-body","dangerouslySetInnerHTML":{"__html":"$10"}}],"$L11","$L12","$L13"]}]}]]}],"$L14"]}],"$L15","$L16"]}]
+11:["$","p",null,{"className":"blog-cta","children":["IronQuest picks build, recomp or cut from your body fat and gives you a daily calorie and protein target."," ",["$","a",null,{"href":"https://ironquest.onelink.me/LatK?pid=blog&c=how-long-from-20-to-15-percent-body-fat&af_adset=en&af_ad=answer","target":"_blank","rel":"noopener","children":"Get IronQuest on the App Store"}]]}]
+12:["$","section",null,{"className":"blog-faq","aria-labelledby":"blog-faq-title","children":[["$","h2",null,{"id":"blog-faq-title","children":"Questions"}],[["$","div","How much weight do you lose going from 20 % to 15 % body fat?",{"className":"blog-faq__item","children":[["$","h3",null,{"children":"How much weight do you lose going from 20 % to 15 % body fat?"}],["$","p",null,{"children":"About 7 % of your body weight. In IronQuest's projection, a 160 lb (72.6 kg) man loses 11.5 lb (5.2 kg), a 180 lb (81.6 kg) man 12.9 lb (5.8 kg) and a 200 lb (90.7 kg) man 14.3 lb (6.5 kg). The projection counts 15 % of every kilo lost as lean mass and the rest as fat."}]]}],["$","div","Can you go from 20 % to 15 % body fat in 8 weeks?",{"className":"blog-faq__item","children":[["$","h3",null,{"children":"Can you go from 20 % to 15 % body fat in 8 weeks?"}],["$","p",null,{"children":"Not on IronQuest's plan, which takes 450 kcal a day off maintenance in that band. With the same 7,700 kcal per kg, 8 weeks would take a deficit of about 800 kcal a day for a 180 lb (81.6 kg) man. In Garthe's 2011 trial on elite athletes, the group aiming to lose 0.7 % of body weight a week gained 2.1 % lean mass, and the group aiming for 1.4 % a week kept about the same lean mass."}]]}],["$","div","What happens when you reach 10 % body fat?",{"className":"blog-faq__item","children":[["$","h3",null,{"children":"What happens when you reach 10 % body fat?"}],["$","p",null,{"children":"The cut ends at the first weekly review that reads 10 % or under. The target moves to maintenance, about 2,700 kcal a day for the 180 lb (81.6 kg) man, who weighs about 156 lb (70.8 kg) by then. The plan then builds: if the weekly average weight has not gone up for 2 reviews in a row, IronQuest adds 200 kcal a day, up to 600 kcal."}]]}]]]}]
+13:["$","section",null,{"className":"blog-sources","aria-labelledby":"blog-sources-title","children":[["$","h2",null,{"id":"blog-sources-title","children":"Sources"}],["$","ol",null,{"children":[["$","li","https://doi.org/10.1038/sj.ijo.0803720",{"children":[["$","cite",null,{"children":"Hall, 2008, International Journal of Obesity"}]," ",["$","a",null,{"href":"https://doi.org/10.1038/sj.ijo.0803720","rel":"noopener","children":"doi.org/10.1038/sj.ijo.0803720"}]]}],["$","li","https://doi.org/10.1186/1550-2783-11-20",{"children":[["$","cite",null,{"children":"Helms, Aragon and Fitschen, 2014, Journal of the International Society of Sports Nutrition"}]," ",["$","a",null,{"href":"https://doi.org/10.1186/1550-2783-11-20","rel":"noopener","children":"doi.org/10.1186/1550-2783-11-20"}]]}],["$","li","https://doi.org/10.1186/1550-2783-11-7",{"children":[["$","cite",null,{"children":"Trexler, Smith-Ryan and Norton, 2014, Journal of the International Society of Sports Nutrition"}]," ",["$","a",null,{"href":"https://doi.org/10.1186/1550-2783-11-7","rel":"noopener","children":"doi.org/10.1186/1550-2783-11-7"}]]}],["$","li","https://doi.org/10.1123/ijsnem.21.2.97",{"children":[["$","cite",null,{"children":"Garthe, Raastad, Refsnes, Koivisto and Sundgot-Borgen, 2011, International Journal of Sport Nutrition and Exercise Metabolism"}]," ",["$","a",null,{"href":"https://doi.org/10.1123/ijsnem.21.2.97","rel":"noopener","children":"doi.org/10.1123/ijsnem.21.2.97"}]]}]]}]]}]
+14:["$","div",null,{"className":"cp-end","children":["$","div",null,{"className":"cp-end__inner","children":[["$","section",null,{"className":"cp-download iq-brackets","aria-labelledby":"cp-download-title","children":[["$","h2",null,{"id":"cp-download-title","className":"cp-download__title","children":"Run the method in IronQuest."}],["$","p",null,{"className":"cp-download__body","children":"IronQuest loads the 3 sessions with a weight for every set and gives you a daily calorie target. On the App Store for iPhone."}],["$","div",null,{"className":"cp-download__actions","children":[["$","a",null,{"href":"https://ironquest.onelink.me/LatK?pid=blog&c=how-long-from-20-to-15-percent-body-fat&af_adset=en&af_ad=end","target":"_blank","rel":"noopener noreferrer","className":"iq-cta iq-cta--tide iq-cta--regular","children":[["$","span",null,{"children":"GET IRONQUEST"}],["$","svg",null,{"width":"18","height":"18","viewBox":"0 0 18 18","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M3 9h11M9.5 4.5 14 9l-4.5 4.5","stroke":"currentColor","strokeWidth":"1.8","strokeLinecap":"square"}]}]]}],["$","a",null,{"href":"https://ironquest.onelink.me/LatK?pid=blog&c=how-long-from-20-to-15-percent-body-fat&af_adset=en&af_ad=end","target":"_blank","rel":"noopener noreferrer","className":"iq-badge","children":[["$","svg",null,{"width":"26","height":"26","viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","children":["$","path",null,{"d":"M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"}]}],["$","span",null,{"className":"iq-badge__text","children":[["$","span",null,{"children":"Download on the"}],["$","strong",null,{"children":"App Store"}]]}]]}]]}]]}],["$","nav",null,{"className":"cp-more","aria-labelledby":"cp-more-label","children":[["$","h2",null,{"id":"cp-more-label","className":"cp-more__label","children":"Read next"}],["$","ul",null,{"children":[["$","li","/blog/should-i-bulk-or-cut-at-15-percent-body-fat",{"children":["$","$Lf",null,{"href":"/blog/should-i-bulk-or-cut-at-15-percent-body-fat","children":[["$","span",null,{"className":"cp-more__title","children":"Should I bulk or cut at 15 % body fat?"}],["$","span",null,{"className":"cp-more__text","children":"At 15 % body fat, build at maintenance calories. From 15 to 20 %, an IronQuest cut takes 450 kcal a day; a 180 lb (81.6 kg) lifter who cuts from 15 % reaches 10 % in about 20 weeks."}],["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 18 18","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M3 9h11M9.5 4.5 14 9l-4.5 4.5","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"square"}]}]]}]}],["$","li","/blog/should-i-bulk-or-cut-at-20-percent-body-fat",{"children":["$","$Lf",null,{"href":"/blog/should-i-bulk-or-cut-at-20-percent-body-fat","children":[["$","span",null,{"className":"cp-more__title","children":"Should I bulk or cut at 20 % body fat?"}],["$","span",null,{"className":"cp-more__text","children":"At 20 % body fat, lose the fat first with a 625 kcal daily deficit. A 180 lb (81.6 kg) man reaches 15 % in about 15 weeks and 10 % in about 33 weeks."}],["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 18 18","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M3 9h11M9.5 4.5 14 9l-4.5 4.5","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"square"}]}]]}]}],["$","li","/build-recomp-or-cut",{"children":["$","$Lf",null,{"href":"/build-recomp-or-cut","children":[["$","span",null,{"className":"cp-more__title","children":"Should I bulk or cut? Calculator for calories and protein"}],["$","span",null,{"className":"cp-more__text","children":"Enter your weight, body fat and daily steps to see whether to build, recomp or cut, your daily calories and protein in grams, and the weeks it takes to reach 10 % body fat."}],"$L17"]}]}]]}]]}]]}]}]
+15:["$","footer",null,{"className":"iq-footer","children":["$","div",null,{"className":"iq-footer__inner","children":[["$","div",null,{"className":"iq-footer__brand","children":[["$","p",null,{"className":"iq-wordmark","children":[["$","span",null,{"aria-hidden":"true"}],"IRONQUEST"]}],["$","a",null,{"href":"https://ironquest.onelink.me/LatK?pid=blog&c=how-long-from-20-to-15-percent-body-fat&af_adset=en&af_ad=end","target":"_blank","rel":"noopener noreferrer","className":"iq-badge","children":[["$","svg",null,{"width":"26","height":"26","viewBox":"0 0 24 24","fill":"currentColor","aria-hidden":"true","children":["$","path",null,{"d":"M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11"}]}],["$","span",null,{"className":"iq-badge__text","children":[["$","span",null,{"children":"Download on the"}],["$","strong",null,{"children":"App Store"}]]}]]}]]}],["$","nav",null,{"aria-label":"Explore","children":["$","ul",null,{"children":[["$","li","/tools",{"children":["$","a",null,{"href":"/tools","hrefLang":"$undefined","children":"Free tools"}]}],["$","li","/golden-ratio-calculator",{"children":["$","a",null,{"href":"/golden-ratio-calculator","hrefLang":"$undefined","children":"Golden ratio calculator"}]}],["$","li","/bmi-calculator",{"children":["$","a",null,{"href":"/bmi-calculator","hrefLang":"$undefined","children":"BMI calculator"}]}],["$","li","/build-recomp-or-cut",{"children":["$","a",null,{"href":"/build-recomp-or-cut","hrefLang":"$undefined","children":"Bulk or cut calculator"}]}],["$","li","/3-day-workout-program",{"children":["$","a",null,{"href":"/3-day-workout-program","hrefLang":"$undefined","children":"3-day workout program"}]}],["$","li","/exercises",{"children":["$","a",null,{"href":"/exercises","hrefLang":"$undefined","children":"Exercise library"}]}],["$","li","/compare",{"children":["$","a",null,{"href":"/compare","hrefLang":"$undefined","children":"Workout app comparison"}]}],["$","li","/blog",{"children":["$","a",null,{"href":"/blog","hrefLang":"$undefined","children":"Blog"}]}]]}]}],["$","nav",null,{"aria-label":"Legal","children":[["$","ul",null,{"children":[["$","li","/privacy",{"children":["$","a",null,{"href":"/privacy","children":"Privacy"}]}],["$","li","/terms",{"children":["$","a",null,{"href":"/terms","children":"Terms"}]}],["$","li","/support",{"children":["$","a",null,{"href":"/support","children":"Support"}]}]]}],["$","ul",null,{"lang":"fr","aria-label":"Français","children":[["$","li","/fr/privacy",{"children":["$","a",null,{"href":"/fr/privacy","hrefLang":"fr","children":"Confidentialité"}]}],["$","li","/fr/terms",{"children":["$","a",null,{"href":"/fr/terms","hrefLang":"fr","children":"Conditions"}]}],["$","li","/fr/support",{"children":["$","a",null,{"href":"/fr/support","hrefLang":"fr","children":"Assistance"}]}]]}]]}],["$","p",null,{"className":"iq-note","children":"© 2026 IronQuest"}]]}]}]
+18:T5ab,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much weight do you lose going from 20 % to 15 % body fat?","acceptedAnswer":{"@type":"Answer","text":"About 7 % of your body weight. In IronQuest's projection, a 160 lb (72.6 kg) man loses 11.5 lb (5.2 kg), a 180 lb (81.6 kg) man 12.9 lb (5.8 kg) and a 200 lb (90.7 kg) man 14.3 lb (6.5 kg). The projection counts 15 % of every kilo lost as lean mass and the rest as fat."}},{"@type":"Question","name":"Can you go from 20 % to 15 % body fat in 8 weeks?","acceptedAnswer":{"@type":"Answer","text":"Not on IronQuest's plan, which takes 450 kcal a day off maintenance in that band. With the same 7,700 kcal per kg, 8 weeks would take a deficit of about 800 kcal a day for a 180 lb (81.6 kg) man. In Garthe's 2011 trial on elite athletes, the group aiming to lose 0.7 % of body weight a week gained 2.1 % lean mass, and the group aiming for 1.4 % a week kept about the same lean mass."}},{"@type":"Question","name":"What happens when you reach 10 % body fat?","acceptedAnswer":{"@type":"Answer","text":"The cut ends at the first weekly review that reads 10 % or under. The target moves to maintenance, about 2,700 kcal a day for the 180 lb (81.6 kg) man, who weighs about 156 lb (70.8 kg) by then. The plan then builds: if the weekly average weight has not gone up for 2 reviews in a row, IronQuest adds 200 kcal a day, up to 600 kcal."}}],"inLanguage":"en"}16:[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://ironquest.app\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://ironquest.app/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How long does it take to go from 20 % to 15 % body fat?\"}]}"}}],["$","script","1",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"How long does it take to go from 20 % to 15 % body fat?\",\"description\":\"About 15 weeks for a 180 lb (81.6 kg) man on IronQuest's deficits, 13 weeks at 160 lb and 16 at 200 lb. Reaching 10 % body fat takes 29 to 37 weeks.\",\"datePublished\":\"2026-12-11\",\"dateModified\":\"2026-12-11\",\"inLanguage\":\"en\",\"image\":\"https://ironquest.app/art/og.jpg\",\"url\":\"https://ironquest.app/blog/how-long-from-20-to-15-percent-body-fat\",\"mainEntityOfPage\":\"https://ironquest.app/blog/how-long-from-20-to-15-percent-body-fat\",\"author\":{\"@type\":\"Organization\",\"name\":\"IronQuest\",\"url\":\"https://ironquest.app\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://ironquest.app/favicon/android-chrome-512x512.png\",\"width\":512,\"height\":512}},\"publisher\":{\"@type\":\"Organization\",\"name\":\"IronQuest\",\"url\":\"https://ironquest.app\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://ironquest.app/favicon/android-chrome-512x512.png\",\"width\":512,\"height\":512}}}"}}],["$","script","2",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$18"}}]]
+17:["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 18 18","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M3 9h11M9.5 4.5 14 9l-4.5 4.5","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"square"}]}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#08090B"}]]
+19:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+8:null
+d:[["$","title","0",{"children":"How long does it take to go from 20 % to 15 % body fat?"}],["$","meta","1",{"name":"description","content":"About 15 weeks for a 180 lb (81.6 kg) man on IronQuest's deficits, 13 weeks at 160 lb and 16 at 200 lb. Reaching 10 % body fat takes 29 to 37 weeks."}],["$","meta","2",{"name":"application-name","content":"IronQuest"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","link","4",{"rel":"canonical","href":"https://ironquest.app/blog/how-long-from-20-to-15-percent-body-fat"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://ironquest.app/blog/feed.xml","title":"IronQuest blog"}],["$","meta","6",{"name":"apple-itunes-app","content":"app-id=6759761167"}],["$","meta","7",{"property":"og:title","content":"How long does it take to go from 20 % to 15 % body fat?"}],["$","meta","8",{"property":"og:description","content":"About 15 weeks for a 180 lb (81.6 kg) man on IronQuest's deficits, 13 weeks at 160 lb and 16 at 200 lb. Reaching 10 % body fat takes 29 to 37 weeks."}],["$","meta","9",{"property":"og:url","content":"https://ironquest.app/blog/how-long-from-20-to-15-percent-body-fat"}],["$","meta","10",{"property":"og:site_name","content":"IronQuest"}],["$","meta","11",{"property":"og:locale","content":"en_US"}],["$","meta","12",{"property":"og:image","content":"https://ironquest.app/art/og.jpg"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:type","content":"article"}],["$","meta","16",{"property":"article:published_time","content":"2026-12-11"}],["$","meta","17",{"property":"article:modified_time","content":"2026-12-11"}],["$","meta","18",{"property":"article:author","content":"https://ironquest.app/blog/authors/priya-raman"}],["$","meta","19",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","20",{"name":"twitter:title","content":"How long does it take to go from 20 % to 15 % body fat?"}],["$","meta","21",{"name":"twitter:description","content":"About 15 weeks for a 180 lb (81.6 kg) man on IronQuest's deficits, 13 weeks at 160 lb and 16 at 200 lb. Reaching 10 % body fat takes 29 to 37 weeks."}],["$","meta","22",{"name":"twitter:image","content":"https://ironquest.app/art/og.jpg"}],["$","link","23",{"rel":"icon","href":"/favicon.ico?favicon.34b627ca259-q.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","24",{"rel":"icon","href":"/icon.png?icon.3xwo81d2yf6j8.png","sizes":"64x64","type":"image/png"}],["$","link","25",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0vnp5p980u1a4.png","sizes":"180x180","type":"image/png"}],["$","$L19","26",{}]]
