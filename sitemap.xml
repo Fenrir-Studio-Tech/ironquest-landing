@@ -6388,7 +6388,7 @@
 <loc>https://ironquest.app/blog</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog" />
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
-<lastmod>2026-12-11</lastmod>
+<lastmod>2026-12-13</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -6398,6 +6398,12 @@
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
 <lastmod>2026-12-12</lastmod>
 <changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ironquest.app/blog/do-gamified-fitness-apps-work</loc>
+<lastmod>2026-12-13</lastmod>
+<changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
@@ -6516,7 +6522,7 @@
 </url>
 <url>
 <loc>https://ironquest.app/blog/authors/owen-ferris</loc>
-<lastmod>2026-11-29</lastmod>
+<lastmod>2026-12-13</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.3</priority>
 </url>

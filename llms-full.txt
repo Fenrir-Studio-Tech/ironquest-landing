@@ -253,6 +253,101 @@ Updated: 2026-11-20
 
 ## Blog
 
+### Do gamified fitness apps actually work?
+
+URL: https://ironquest.app/blog/do-gamified-fitness-apps-work
+Author: Owen Ferris
+Updated: 2026-12-13
+
+Yes, by a small to medium amount, and by less once the program ends. A 2022 meta-analysis of 16 randomised trials found an effect of 0.42 on physical activity. That figure leaves out 2 outlier trials. About 14 weeks after the programs ended, the effect had shrunk to 0.15. In the STEP UP trial, competition was the only version still working 12 weeks after the game stopped.
+
+Key facts:
+
+- Mazeas and colleagues pooled 16 randomised trials in 2022 and found a Hedges g of 0.42 on physical activity, with 2 outlier trials set aside.
+- In the 5 trials with follow-up data, about 14 weeks after the programs ended, the effect had fallen to a Hedges g of 0.15.
+- In the STEP UP trial of 602 adults, a points competition added 920 steps a day over 24 weeks.
+- 12 weeks after STEP UP ended, only the competition arm stayed significantly above the control group, at 569 steps a day.
+- An IronQuest session pays 500 XP plus 100 XP per completed set and 200 XP per new record.
+
+Gamified fitness apps work, by a small to medium amount, and the effect shrinks once the game stops. The best summary is a 2022 meta-analysis of 16 randomised trials with 2,407 people. With 2 outlier trials set aside, game mechanics raised physical activity by a Hedges g of 0.42 while the programs ran. In the 5 trials that followed people up, about 14 weeks after the end, the effect was down to 0.15. That's still above zero, but it's a third of what it was. Some mechanics carry more of that effect than others, and the studies show which ones.
+
+#### What did the trials measure?
+
+Each trial measured physical activity in a gamified program against a control group. Mazeas, Duclos, Pereira and Chalabaev pooled the randomised ones published from 2010 to 2020 in the [Journal of Medical Internet Research](https://doi.org/10.2196/26779). Against a control group that got nothing, the effect was 0.58. Against a control group that got a non-gamified program, it was 0.23.
+
+An earlier review by Johnson and colleagues in [Internet Interventions](https://doi.org/10.1016/j.invent.2016.10.002) looked at 19 studies of gamification for health. 59 % reported positive effects and 41 % mixed ones. The evidence was clearest for health behaviours, and the authors rated most of it moderate quality or lower.
+
+#### Which game mechanics hold up in the studies?
+
+Few trials test one mechanic at a time, so the table below lists the ones that did. A gym app is a bundle of these, and the bundle is what the meta-analysis measured.
+
+| Mechanic | What the study found | Study | In IronQuest |
+| --- | --- | --- | --- |
+| Points and levels, as a bundle with other game elements | Small to medium effect while the program ran, about a third of it left some 14 weeks later | Mazeas 2022, 16 trials | XP for sessions, sets, records, steps and quests, 18 rank tiers from E I to S III |
+| Competition on points | +920 steps a day over 24 weeks, still +569 steps a day 12 weeks after the end | Patel 2019, STEP UP, 602 adults | No leaderboard. The rank comes from your own XP total |
+| Support or team play on points | +689 and +637 steps a day over 24 weeks, no longer significantly above control 12 weeks after the end | Patel 2019, STEP UP | Session cards you can share, and a first-week quest that asks for 1 share |
+| Streak shown in a log | A log showing an intact streak led to more of the behaviour than one showing a break. Being able to repair the break shrank the gap | Silverman and Barasch 2023, 7 studies | Weekly streak with up to 2 freezes |
+| Virtual rewards and social comparison, against plain tracking | No better than showing people their walking time against a daily goal, in a 10-day study | Zuckerman and Gal-Oz 2014 | Achievement cards pay XP on top of the logged numbers |
+
+#### Why does a streak work, and what happens when it breaks?
+
+A streak works because people treat keeping it as a goal of its own. Silverman and Barasch ran 7 studies for the [Journal of Consumer Research](https://doi.org/10.1093/jcr/ucac029). A log that showed an intact streak led to more of the same behaviour than a log showing the same history with a break in it. The break hurt more when people blamed themselves, and less when they could repair it.
+
+That makes a streak strong while it holds and fragile on the day it ends. A missed week in July can turn a 40-session run into 0, and the reason to open the app goes with it. IronQuest's streak counts sessions, judged week by week against the number of training days you chose. A week below target spends a freeze instead of breaking the streak. You start with 1 freeze and earn 1 back after 2 kept weeks in a row, up to 2. A week set to 0 sessions ahead of time, for a holiday, is paused and costs nothing.
+
+#### Which mechanics fade after the first weeks?
+
+The cooperative versions faded once the game stopped. In the STEP UP trial by Patel and colleagues in [JAMA Internal Medicine](https://doi.org/10.1001/jamainternmed.2019.3505), 602 adults with a BMI of 25 or more played for 24 weeks. All 3 game versions raised daily steps over that stretch. 12 weeks after the game ended, the support and team versions were no longer significantly above the control group. Only competition still held, at 569 extra steps a day.
+
+Zuckerman and Gal-Oz ran a 10-day walking study for [Personal and Ubiquitous Computing](https://doi.org/10.1007/s00779-014-0783-2). Virtual rewards and comparison with others added nothing over showing people their walking time against a daily goal.
+
+Timing matters too. Lally and colleagues followed 96 people building a new daily habit, in the [European Journal of Social Psychology](https://doi.org/10.1002/ejsp.674). Among the 39 whose data fit the model well, the median time to reach 95 % of their automaticity plateau was 66 days. The range ran from 18 to 254 days. A mechanic that loses its pull after 4 weeks drops you before the median person in that study got there.
+
+#### What does IronQuest pay XP for?
+
+IronQuest pays XP for the training you log and for the days you move. A session pays 500 XP, plus 100 XP per completed set and 200 XP per new record. Daily steps pay at 5 milestones, from 50 XP at 2,500 steps to 700 XP at 20,000. Quests run daily and weekly, with a first-week quest and time-limited events on top. 64 achievement cards pay from 250 XP for an E card to 8,000 XP for an S card.
+
+Here is a week of 3 sessions of 18 sets, with 3 training days chosen, 8,000 steps a day and a weigh-in every morning. No record is set.
+
+| Source of XP | Count in the week | XP |
+| --- | --- | --- |
+| Session of 18 sets (500 + 18 × 100 XP) | 3 sessions | 6,900 XP |
+| Step milestones at 2,500 and 5,000 steps (50 + 150 XP) | 7 days | 1,400 XP |
+| Daily Check-In quest: 8,000 steps and a weigh-in, 300 XP | 7 days | 2,100 XP |
+| Weekly Target quest: session goal reached and 56,000 steps, 1,500 XP | 1 week | 1,500 XP |
+| Week total, before achievement cards | | 11,900 XP |
+
+E III starts at 10,647 XP, so a week like this moves a new player 2 tiers. D I starts at 30,825 XP and comes in the third week. The tiers then spread out, and S III sits at 2,909,860 XP. The 59 cards in the 14 series give the later months their own targets, from 1 session up to 400 and from 1 kept week up to 104.
+
+#### How do you pick a gamified app that keeps working?
+
+Pick the one whose rewards track the training you want to keep doing. XP that pays per set rewards the work, and a streak with freezes survives a sick week. Cards that run to 400 sessions still have something left in month 6. The [IronQuest comparison pages](https://ironquest.app/compare) set it against Liftoff, Hevy, Strong, Fitbod and MacroFactor. The [guide to gym apps with ranks](https://ironquest.app/blog/gym-apps-with-ranks) shows what each ranking system measures.
+
+On IronQuest, every session you log moves the rank, the streak and the weekly quest at once. 3 sessions, a daily walk and a morning weigh-in climb 2 tiers in the first week. A freeze carries the streak through the week life gets in the way.
+
+Questions:
+
+Q: Is a gamified app better than a plain workout tracker?
+A: A little. In the Mazeas meta-analysis, gamified programs beat a non-gamified active program by a Hedges g of 0.23, against 0.58 when the control group got nothing. In a 10-day walking study by Zuckerman and Gal-Oz, virtual rewards and social comparison did no better than showing people their own walking time against a daily goal.
+
+Q: Do gamified apps work for older people or people with a health condition?
+A: The 2022 meta-analysis by Mazeas and colleagues found no difference in the effect by age group or by health status. The trials covered people aged 9 to 73, mostly adults, and a few enrolled people with obesity, type 2 diabetes or a past stroke.
+
+Q: What happens to an IronQuest streak after a missed week?
+A: If you hold a freeze, it covers the week and the streak carries on. You start with 1 freeze, hold 2 at most, and earn 1 back after 2 kept weeks in a row. With no freeze left, the streak goes back to 0 sessions.
+
+Q: How much XP does each IronQuest rank take?
+A: E II starts at 1,730 XP, E III at 10,647 XP and D I at 30,825 XP. S I starts at 2,095,871 XP and S III, the top of the 18 tiers, at 2,909,860 XP.
+
+Sources:
+
+- [Mazeas, Duclos, Pereira and Chalabaev, 2022, Journal of Medical Internet Research](https://doi.org/10.2196/26779)
+- [Patel, Small, Harrison and colleagues, 2019, JAMA Internal Medicine (STEP UP trial)](https://doi.org/10.1001/jamainternmed.2019.3505)
+- [Johnson, Deterding, Kuhn, Staneva, Stoyanov and Hides, 2016, Internet Interventions](https://doi.org/10.1016/j.invent.2016.10.002)
+- [Silverman and Barasch, 2023, Journal of Consumer Research](https://doi.org/10.1093/jcr/ucac029)
+- [Zuckerman and Gal-Oz, 2014, Personal and Ubiquitous Computing](https://doi.org/10.1007/s00779-014-0783-2)
+- [Lally, van Jaarsveld, Potts and Wardle, 2010, European Journal of Social Psychology](https://doi.org/10.1002/ejsp.674)
+
 ### How long does it take to go from 20 % to 15 % body fat?
 
 URL: https://ironquest.app/blog/how-long-from-20-to-15-percent-body-fat
