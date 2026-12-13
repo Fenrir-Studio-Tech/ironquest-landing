@@ -6388,7 +6388,7 @@
 <loc>https://ironquest.app/blog</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog" />
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
-<lastmod>2026-12-13</lastmod>
+<lastmod>2026-12-14</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -6398,6 +6398,12 @@
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
 <lastmod>2026-12-12</lastmod>
 <changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ironquest.app/blog/how-long-should-a-gym-session-last</loc>
+<lastmod>2026-12-14</lastmod>
+<changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
@@ -6510,7 +6516,7 @@
 </url>
 <url>
 <loc>https://ironquest.app/blog/authors/rachel-okafor</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-14</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.3</priority>
 </url>
