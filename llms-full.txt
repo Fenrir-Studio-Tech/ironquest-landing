@@ -1236,7 +1236,7 @@ En 3 mois de musculation à 3 séances par semaine, des hommes actifs ont pris 1
 
 #### Quels résultats après 12 semaines à 3 séances par semaine ?
 
-En moyenne 1,6 kg de masse maigre et des charges en hausse sur tous les exercices. Yang et ses collègues ont publié l’essai en 2018 dans [Frontiers in Physiology](https://doi.org/10.3389/fphys.2018.00725). Chaque séance enchaînait presse à cuisses, tirage vertical, leg curl, développé épaules et leg extension, en 3 séries de 10 reps avec 2 minutes de repos. La charge montait toutes les 4 à 5 semaines. La moitié des hommes s’entraînait 3 jours d’affilée, l’autre moitié avec 48 à 72 h entre les séances, et les deux groupes ont progressé autant.
+En moyenne 1,6 kg de masse maigre et des charges en hausse sur tous les exercices. Yang et ses collègues ont publié l’essai en 2018 dans [Frontiers in Physiology](https://doi.org/10.3389/fphys.2018.00725). Chaque séance enchaînait presse à cuisses, tirage vertical, leg curl, développé épaules et leg extension, en 3 séries de 10 reps avec 2 minutes de repos. La charge montait toutes les 4 à 5 semaines. La moitié des hommes s’entraînait 3 jours d’affilée, l’autre moitié avec 48 à 72 h entre les séances, et les deux groupes ont progressé autant. Les semaines qui tiennent avec 3 séances sont dans l’article sur les [jours à choisir](https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-quels-jours).
 
 Au scanner DXA, la masse maigre a pris 1,6 kg, soit 3,3 %, le poids de corps 1,7 kg, et la masse grasse n’a pas bougé (2 g d’écart). Voici la charge pour 10 reps avant et après les 12 semaines, les deux groupes réunis.
 
@@ -1295,7 +1295,7 @@ Q: La balance doit-elle monter pendant ces 3 mois ?
 A: Un peu. Chez Yang (2018), le poids de corps a pris 1,7 kg en 12 semaines, soit environ 140 g par semaine, et la masse grasse n’a pas bougé. Sur la balance, ça se perd dans les écarts d’un jour à l’autre. Les charges notées et le tour d’épaules montrent mieux ce qui change.
 
 Q: Les résultats sont-ils les mêmes si deux séances se suivent ?
-A: Oui, dans l’étude de Yang. La moitié des hommes s’entraînait 3 jours d’affilée, l’autre moitié avec 48 à 72 h entre les séances, et aucune différence de force ni de masse maigre n’est sortie entre les deux groupes. Le détail des semaines qui tiennent est dans l’article sur les [jours à choisir pour 3 séances](/fr/blog/musculation-3-fois-par-semaine-quels-jours).
+A: Oui, dans l’étude de Yang. La moitié des hommes s’entraînait 3 jours d’affilée, l’autre moitié avec 48 à 72 h entre les séances, et aucune différence de force ni de masse maigre n’est sortie entre les deux groupes. Le détail des semaines qui tiennent est dans l’article sur les jours à choisir pour 3 séances par semaine.
 
 Q: Les séries d’échauffement comptent-elles dans les 9 séries ?
 A: Non. IronQuest te fait faire 2 ou 3 séries plus légères avant la première série de travail de la séance, sans les noter. Les séries du tableau sont uniquement des séries de travail.
