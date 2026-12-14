@@ -1216,6 +1216,100 @@ Sources:
 
 ## Blog (français)
 
+### Musculation 3 fois par semaine : quels résultats en 3 mois ?
+
+URL: https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-resultats
+Author: Camille Rouvier
+Updated: 2026-12-15
+
+En 12 semaines à 3 séances par semaine, les 30 hommes suivis par Yang et ses collègues (2018) ont pris 1,6 kg de masse maigre en moyenne, avec une masse grasse inchangée. Leur charge pour 10 reps est montée de 31 % au tirage vertical et de 80 % à la presse à cuisses. Le muscle grossit de façon mesurable dès 3 semaines, d’après Seynnes et ses collègues (2007). Dans l’étude de Yang, chaque exercice faisait 9 séries par semaine.
+
+Key facts:
+
+- Chez Yang (2018), 12 semaines à 3 séances par semaine ont ajouté 1,6 kg de masse maigre en moyenne, sans changement de la masse grasse.
+- Dans la même étude, la charge pour 10 reps a pris 31 % au tirage vertical, 59 % au développé épaules et 80 % à la presse à cuisses.
+- Seynnes (2007) mesure un quadriceps plus gros de 3,5 % après 20 jours d’entraînement et de 6,5 % après 35 jours, pour une force maximale en hausse de 38,9 %.
+- Iversen et ses collègues (2021) placent le minimum à 4 séries par semaine et par muscle.
+- À 3 séances par semaine en salle, IronQuest alterne 2 séances full body d’environ 50 minutes, avec 9 séries par semaine sur les quadriceps, les ischios, les pectoraux et le dos.
+
+En 3 mois de musculation à 3 séances par semaine, des hommes actifs ont pris 1,5 à 2 kg de masse maigre selon le groupe, et monté leurs charges de 31 à 80 % selon l’exercice. Ce sont les chiffres de l’étude de Yang et ses collègues (2018) : 30 hommes de 21 à 35 ans, 3 séances d’environ 45 minutes par semaine pendant 12 semaines. Le muscle a commencé à grossir de façon mesurable dès la 3e semaine dans une autre étude, celle de Seynnes (2007). La balance, elle, bouge peu. Voici ce que donne chaque étape, combien de séries il faut pour y arriver et comment le suivre.
+
+#### Quels résultats après 12 semaines à 3 séances par semaine ?
+
+En moyenne 1,6 kg de masse maigre et des charges en hausse sur tous les exercices. Yang et ses collègues ont publié l’essai en 2018 dans [Frontiers in Physiology](https://doi.org/10.3389/fphys.2018.00725). Chaque séance enchaînait presse à cuisses, tirage vertical, leg curl, développé épaules et leg extension, en 3 séries de 10 reps avec 2 minutes de repos. La charge montait toutes les 4 à 5 semaines. La moitié des hommes s’entraînait 3 jours d’affilée, l’autre moitié avec 48 à 72 h entre les séances, et les deux groupes ont progressé autant.
+
+Au scanner DXA, la masse maigre a pris 1,6 kg, soit 3,3 %, le poids de corps 1,7 kg, et la masse grasse n’a pas bougé (2 g d’écart). Voici la charge pour 10 reps avant et après les 12 semaines, les deux groupes réunis.
+
+| Exercice | Charge pour 10 reps au départ | Après 12 semaines | Hausse |
+| --- | --- | --- | --- |
+| Presse à cuisses (jambe gauche) | 67 kg | 121 kg | +80 % |
+| Leg extension (jambe gauche) | 30 kg | 50 kg | +68 % |
+| Développé épaules | 10 kg | 16 kg | +59 % |
+| Leg curl (jambe gauche) | 24 kg | 37 kg | +53 % |
+| Tirage vertical | 70 kg | 91 kg | +31 % |
+
+Les exercices de jambes se faisaient une jambe à la fois, d’où les charges par jambe. Sur 12 semaines, ça représente 36 séances, environ 27 heures à 45 minutes la séance.
+
+#### Au bout de combien de temps le muscle grossit-il ?
+
+Au bout d’environ 3 semaines, et la force monte bien plus vite que la taille du muscle. Seynnes, de Boer et Narici ont suivi 7 jeunes adultes pendant 35 jours, avec 3 séances de leg extension par semaine. Leurs résultats sont parus en 2007 dans le [Journal of Applied Physiology](https://doi.org/10.1152/japplphysiol.00789.2006). La section du quadriceps avait pris 3,5 % au 20e jour, puis 6,5 % au 35e jour au milieu de la cuisse. Sur la même période, la force maximale a pris 38,9 %.
+
+Sur les 5 premières semaines, la force grimpe donc environ 6 fois plus vite que la section du muscle. L’activité électrique des muscles, mesurée à l’EMG, a pris 34,8 % dans la même étude : le corps apprend d’abord à mieux se servir du muscle qu’il a. Les charges notées montent vite pendant que le miroir change peu. Ces 7 personnes faisaient un seul exercice, sur une machine à volant d’inertie, donc ce chiffre date le début de la croissance sans prédire ce que tu prendras en 3 mois.
+
+#### Combien de séries par muscle faut-il pour ces résultats ?
+
+Dans l’étude de Yang, chaque exercice faisait 9 séries par semaine : 3 séries à chacune des 3 séances. La [revue d’Iversen, Norum, Schoenfeld et Fimland](https://doi.org/10.1007/s40279-021-01490-1), parue en 2021 dans Sports Medicine, place le minimum à 4 séries par semaine et par muscle, avec des charges que tu peux soulever 6 à 15 fois.
+
+Au-dessus de ce plancher, plus de séries donnent plus de muscle. La [méta-analyse de Schoenfeld, Ogborn et Krieger](https://doi.org/10.1080/02640414.2016.1210197) parue en 2017 réunit 15 études. Chaque série hebdomadaire de plus par muscle y va avec un gain plus élevé de 0,37 point de pourcentage. Quand les études sont classées en moins de 5, 5 à 9 et 10 séries et plus par semaine, l’écart entre ces groupes reste au stade de la tendance. Avec 3 séances d’environ 50 minutes, viser 9 à 10 séries sur chaque gros muscle tient dans la semaine.
+
+#### Combien de séries donne IronQuest à 3 séances par semaine ?
+
+Neuf séries par semaine sur les quadriceps, les ischios, les pectoraux et le dos. Si tu t’entraînes en salle et choisis 3 jours, IronQuest te donne Full Body Fondations si tu débutes, Full Body Force si tu t’entraînes déjà. Dans les deux, 2 séances full body d’environ 50 minutes, A et B, s’alternent : une semaine A, B, A, puis la suivante B, A, B. Voici le compte de Full Body Fondations, en séries de travail.
+
+| Muscle | Exercices | Semaine A, B, A | Semaine B, A, B |
+| --- | --- | --- | --- |
+| Quadriceps | presse à cuisses (A), goblet squat (B) | 9 séries | 9 séries |
+| Ischios | leg curl allongé (A), soulevé de terre roumain aux haltères (B) | 9 séries | 9 séries |
+| Pectoraux | développé couché aux haltères (A), développé incliné aux haltères (B) | 9 séries | 9 séries |
+| Dos | tirage vertical à la poulie (A), rowing assis à la poulie (B) | 9 séries | 9 séries |
+| Deltoïdes latéraux | élévations latérales (A) | 6 séries | 3 séries |
+| Deltoïdes arrière | face pull (B) | 3 séries | 6 séries |
+| Biceps | curl à la poulie basse (A) | 4 séries | 2 séries |
+| Triceps | extension à la corde en poulie haute (A) | 4 séries | 2 séries |
+| Abdos | gainage (B) | 3 séries | 6 séries |
+| Semaine | 3 séances | 56 séries | 55 séries |
+
+Les 4 gros groupes reçoivent 9 séries chaque semaine, la dose que chaque exercice recevait chez Yang. Les biceps et les triceps travaillent aussi dans les tirages et les développés. Le curl et l’extension se font en superset sur le même vis-à-vis de poulies, avec 15 s entre les deux. Full Body Force garde le même cadre avec plus de barre : squat et développé couché sur A, soulevé de terre roumain à la barre et presse à cuisses sur B, et des élévations latérales dans les deux séances, soit 9 séries par semaine. Le décompte des épaules, séance par séance, est dans l’article sur les [séries par semaine pour les épaules](https://ironquest.app/fr/blog/combien-de-series-par-semaine-pour-les-epaules).
+
+Si tu préfères 3 séances différentes, le [programme musculation 3 jours par semaine](https://ironquest.app/fr/programme-3-jours) détaille un programme en 3 séances de 44, 43 et 38 min.
+
+#### Comment suivre tes résultats dans IronQuest ?
+
+Par les charges de chaque série et par le mètre ruban, puisque la balance bouge peu. À ta première séance, tu notes la charge de chaque série, et elle devient ta cible la prochaine fois que tu refais cette séance. Dans Full Body Fondations, la règle de progression est écrite dans la séance : dès que tu fais toutes les reps de toutes les séries, prends les haltères du dessus, souvent 2 kg de plus, une plaque de plus sur la pile ou 10 kg de plus à la presse.
+
+Chaque semaine, le bilan te demande ton tour d’épaules, de taille, de ventre et de cuisse. Il affiche ta taille et tes épaules à côté de leur valeur au nombre d’or, celle qui donne le ratio de 1,618 entre les deux. Ton objectif de la semaine est de 3 séances, et ta streak compte chaque séance tant que tes semaines sont tenues. En 12 semaines, ça fait 36 séances notées, 9 séries par semaine sur chaque gros muscle et un bilan chaque semaine où tes épaules et ta taille se lisent au centimètre près.
+
+Questions:
+
+Q: La balance doit-elle monter pendant ces 3 mois ?
+A: Un peu. Chez Yang (2018), le poids de corps a pris 1,7 kg en 12 semaines, soit environ 140 g par semaine, et la masse grasse n’a pas bougé. Sur la balance, ça se perd dans les écarts d’un jour à l’autre. Les charges notées et le tour d’épaules montrent mieux ce qui change.
+
+Q: Les résultats sont-ils les mêmes si deux séances se suivent ?
+A: Oui, dans l’étude de Yang. La moitié des hommes s’entraînait 3 jours d’affilée, l’autre moitié avec 48 à 72 h entre les séances, et aucune différence de force ni de masse maigre n’est sortie entre les deux groupes. Le détail des semaines qui tiennent est dans l’article sur les [jours à choisir pour 3 séances](/fr/blog/musculation-3-fois-par-semaine-quels-jours).
+
+Q: Les séries d’échauffement comptent-elles dans les 9 séries ?
+A: Non. IronQuest te fait faire 2 ou 3 séries plus légères avant la première série de travail de la séance, sans les noter. Les séries du tableau sont uniquement des séries de travail.
+
+Q: Ces chiffres valent-ils si tu t’entraînes déjà depuis des années ?
+A: Prends-les avec prudence. Les hommes de Yang étaient actifs, mais la plupart ne faisaient pas de musculation régulière avant l’étude. Si tu t’entraînes déjà, IronQuest te donne Full Body Force, avec le squat et le développé couché à la barre en 8, 7 puis 6 reps.
+
+Sources:
+
+- [Yang, Bay, Wang, Huang, Teo et Goh, 2018, Frontiers in Physiology](https://doi.org/10.3389/fphys.2018.00725)
+- [Seynnes, de Boer et Narici, 2007, Journal of Applied Physiology](https://doi.org/10.1152/japplphysiol.00789.2006)
+- [Iversen, Norum, Schoenfeld et Fimland, 2021, Sports Medicine](https://doi.org/10.1007/s40279-021-01490-1)
+- [Schoenfeld, Ogborn et Krieger, 2017, Journal of Sports Sciences](https://doi.org/10.1080/02640414.2016.1210197)
+
 ### Tirage vertical ou tractions : lequel choisir ?
 
 URL: https://ironquest.app/fr/blog/tirage-vertical-ou-tractions
