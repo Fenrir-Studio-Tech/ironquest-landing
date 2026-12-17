@@ -68,6 +68,7 @@ The [exercise library](https://ironquest.app/exercises) covers 4,510 gym exercis
 
 ## Blog
 
+- [Apps that tell you what to do at the gym: 3 kinds](https://ironquest.app/blog/app-that-tells-you-what-to-do-at-the-gym): Gym apps that plan your training come in 3 kinds: generated sessions, a fixed program with loads, or a human coach. They cost $23.99 to $1,188 a year.
 - [How long should a gym session last to build muscle?](https://ironquest.app/blog/how-long-should-a-gym-session-last): 45 to 60 minutes, if the rests are timed. Count it as warm-up, plus each set and its rest, plus the moves between stations. A 1-hour session, minute by minute.
 - [Do gamified fitness apps actually work?](https://ironquest.app/blog/do-gamified-fitness-apps-work): Gamified fitness apps raise activity by a small to medium amount in trials, and the effect shrinks after the program ends. What XP, streaks and competition did in the studies.
 - [How long does it take to go from 20 % to 15 % body fat?](https://ironquest.app/blog/how-long-from-20-to-15-percent-body-fat): About 15 weeks for a 180 lb (81.6 kg) man on IronQuest's deficits, 13 weeks at 160 lb and 16 at 200 lb. Reaching 10 % body fat takes 29 to 37 weeks.

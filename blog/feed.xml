@@ -6,7 +6,113 @@
     <description>Articles on short gym programs, shoulder width, body fat and gym apps, with the sets, reps and calorie numbers for each one.</description>
     <language>en</language>
     <atom:link href="https://ironquest.app/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Apps that tell you what to do at the gym: 3 kinds</title>
+      <link>https://ironquest.app/blog/app-that-tells-you-what-to-do-at-the-gym</link>
+      <guid isPermaLink="true">https://ironquest.app/blog/app-that-tells-you-what-to-do-at-the-gym</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Owen Ferris</dc:creator>
+      <description>Apps that tell you what to do at the gym come in 3 kinds. A generator like Fitbod builds a new session each time. A fixed program like StrongLifts 5x5 or IronQuest repeats the same sessions and raises the load. A human coach like Future writes your plan, from $99 a month on an annual plan. For a beginner, the fixed program is the safest pick: same lifts, visible progress, a fraction of a coach&apos;s price.</description>
+      <content:encoded><![CDATA[<p>Apps that tell you what to do at the gym come in 3 kinds, and they split on who picks the next session and who picks the weight. A generator like Fitbod builds a new session every time you train. A fixed program like StrongLifts 5x5 or IronQuest gives you the same sessions every week and moves the load up. A human coach like Future writes the plan for you, from $99 a month on an annual plan, according to its US App Store page on 18 Dec 2026. For a beginner who wants to stop guessing, the fixed program is the safest pick: the same lifts come back each week, so you can see whether they went up, and it costs a fraction of a coach.</p>
+<h2 id="what-are-the-3-kinds-of-app-that-tell-you-what-to-do">What are the 3 kinds of app that tell you what to do?</h2>
+<p>The 3 kinds differ in what they take off your hands. The table below adds a fourth row, the plain logger, as the baseline that decides nothing. Prices come from each app&#39;s US App Store page, read on 18 Dec 2026.</p>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>What it decides for you</th>
+<th>What you still decide</th>
+<th>Example and US price (18 Dec 2026)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Generated sessions</td>
+<td>A new session each time, built for your level and equipment</td>
+<td>Whether to keep or edit what it builds</td>
+<td>Fitbod: Monthly Plan $15.99 or $12.99, a year of Fitbod Elite $95.99 or $79.99</td>
+</tr>
+<tr>
+<td>Fixed program with loads</td>
+<td>The same sessions every week, their sets and reps, and the rule for adding weight</td>
+<td>Which day you train</td>
+<td>StrongLifts 5x5: Pro Yearly $59.99, Pro Monthly $11.99. IronQuest: 1 of 12 programs matched to your answers</td>
+</tr>
+<tr>
+<td>Human coach</td>
+<td>A plan across training, food, recovery and sleep, adjusted by a person</td>
+<td>How closely you follow it</td>
+<td>Future: from $99 a month on an annual plan</td>
+</tr>
+<tr>
+<td>Plain logger (baseline)</td>
+<td>Nothing, it shows last session&#39;s weights and reps</td>
+<td>Everything</td>
+<td>Hevy, free version: free with no ads. Hevy Pro adds Hevy Trainer, which builds a program: $2.99 or $3.99 a month, $23.99 a year</td>
+</tr>
+</tbody></table>
+<p>Feature-by-feature tables for Fitbod, Hevy, Strong, Liftoff and MacroFactor against IronQuest are on the <a href="https://ironquest.app/compare">IronQuest comparison pages</a>.</p>
+<h2 id="what-does-an-app-that-generates-each-session-decide">What does an app that generates each session decide?</h2>
+<p>A generator decides the whole session, every time. Fitbod&#39;s App Store description says &quot;each training session is custom-built for your fitness level and equipment&quot;, mentions non-linear periodization, and says it learns from your edits to its workout recommendations. You open the app, get a list of exercises with sets and reps, and go. The description does not explain how the weights are chosen.</p>
+<p>The upside is zero planning and constant variety. The cost is that your lift list changes, so checking whether your bench press went up over 6 weeks means digging through history.</p>
+<p>The research says variety by itself doesn&#39;t cost muscle in the short run. Baz-Valle and colleagues (<a rel="noopener" href="https://doi.org/10.1371/journal.pone.0226989">PLoS ONE, 2019</a>) had one group of trained men follow exercises and rep ranges picked at random by an app each session for 8 weeks. Thigh muscle thickness rose about the same as in a group on a fixed program, and the varied group reported more motivation. A 2022 review by Kassiano and colleagues (<a rel="noopener" href="https://doi.org/10.1519/JSC.0000000000004258">Journal of Strength and Conditioning Research</a>) adds the catch: some planned variation is fine, but excessive random variation may compromise gains. A generator is a good fit if a fixed list bores you into skipping. More on how Fitbod and IronQuest differ is on the <a href="https://ironquest.app/compare/ironquest-vs-fitbod">IronQuest vs Fitbod page</a>.</p>
+<h2 id="what-does-a-fixed-program-with-loads-decide">What does a fixed program with loads decide?</h2>
+<p>A fixed program decides the sessions once and then decides when the weight goes up. StrongLifts 5x5 calls itself a &quot;3×/week strength program&quot; and says it &quot;plans every exercise, set, and weight&quot;, with &quot;fully automated progression&quot;. It&#39;s a barbell program, so it assumes a rack and a bar.</p>
+<p>The weight is the part beginners get wrong on their own. Glass and Stanton (<a rel="noopener" href="https://doi.org/10.1519/R-12482.1">Journal of Strength and Conditioning Research, 2004</a>) let 30 novice lifters choose their own loads, and they picked 42 to 57 % of their 1RM. The American College of Sports Medicine position stand on progression (<a rel="noopener" href="https://doi.org/10.1249/MSS.0b013e3181915670">Ratamess and colleagues, 2009</a>) gives the rule a program should follow: once you can do 1 or 2 reps over the target on 2 sessions in a row, add 2 to 10 % to the load.</p>
+<p>IronQuest sits in this kind. Three answers pick 1 of 12 programs: where you train (gym, dumbbells at home, or bodyweight), your level, and how many sessions a week you want. Your goal and your age change nothing in the training. If you flag a sore back or a hernia, the exercises that load the spine are swapped before the first session, for example a goblet squat in place of the barbell squat.</p>
+<h2 id="what-does-a-human-coach-add">What does a human coach add?</h2>
+<p>A coach adds a person who reads your progress and changes the plan. Future&#39;s App Store page describes a dedicated health coach who builds &quot;a personalized plan across fitness, nutrition, recovery, and sleep&quot;, weekly workouts with video demos and form guidance, bloodwork measuring 50 to 80+ biomarkers and a DEXA scan for body composition.</p>
+<p>Supervision does change what people lift. In a study by Mazzetti and colleagues (<a rel="noopener" href="https://doi.org/10.1097/00005768-200006000-00023">Medicine and Science in Sports and Exercise, 2000</a>), moderately trained men who trained under a personal trainer for 12 weeks gained more on the squat and the bench press than men who ran the same program alone, and they trained with heavier loads.</p>
+<p>The price is the problem. At $99 a month on an annual plan, Future costs $1,188 a year. A year of Fitbod Elite was listed at $79.99 or $95.99 and StrongLifts Pro Yearly at $59.99. The coach is worth it if form is the issue or if you need someone to answer to. If the issue is not knowing what to load on the bar, a program with a progression rule fixes it for far less.</p>
+<h2 id="what-does-ironquest-decide-on-each-set">What does IronQuest decide on each set?</h2>
+<p>IronQuest decides the exercises, the order, the sets, the reps and the rest, and carries your weights from one session to the next. A beginner who trains in a full gym 3 times a week shows how it works.</p>
+<p>That answer set lands on Full Body Foundation: 2 full-body sessions, A and B, that alternate A-B-A one week and B-A-B the next. The program&#39;s own description puts each one at about 50 minutes. Session A has 19 sets and session B has 18.</p>
+<table>
+<thead>
+<tr>
+<th>Session A</th>
+<th>Sets and reps</th>
+<th>Rest after</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>45° leg press</td>
+<td>12, 10, 8</td>
+<td>120 s</td>
+</tr>
+<tr>
+<td>Dumbbell bench press</td>
+<td>12, 10, 8</td>
+<td>120 s</td>
+</tr>
+<tr>
+<td>Cable pulldown</td>
+<td>12, 10, 8</td>
+<td>90 s</td>
+</tr>
+<tr>
+<td>Lying leg curl</td>
+<td>15, 12, 10</td>
+<td>60 s</td>
+</tr>
+<tr>
+<td>Dumbbell lateral raise</td>
+<td>15, 12, 10</td>
+<td>60 s</td>
+</tr>
+<tr>
+<td>Cable curl and rope pushdown, superset</td>
+<td>15, 12 each</td>
+<td>15 s between, 60 s after</td>
+</tr>
+</tbody></table>
+<p>On the first session the weight field shows 0, so you pick a load you can lift for the target reps. The weights you log become the targets the next time session A comes round. The note on the session gives the jump: once you do every rep of every set, go one weight up next session, usually 2 kg on dumbbells, one plate on a stack and 10 kg on the leg press. A player who answers &quot;intermediate&quot; gets Full Body Strength instead, with barbell squats at 8, 7 and 6 reps and 180 s of rest.</p>
+<p>If the leg press is taken, one tap opens a swap list with up to 6 similar exercises at the top, and the rest of the 4,510 in the <a href="https://ironquest.app/exercises">exercise library</a> below. The rest timer runs in the Dynamic Island, and sessions keep working with no signal.</p>
+<h2 id="who-should-skip-all-three-kinds">Who should skip all three kinds?</h2>
+<p>Anyone already running a program they trust needs a logger, not a planner. Hevy&#39;s free version shows last session&#39;s weights and reps for every exercise, which is all a lifter with a plan uses. Anyone whose real problem is technique on the squat or the deadlift will get more from a coach who watches them lift than from any app. IronQuest runs on iPhone only today, so an Android user has to look at the other two kinds.</p>
+<p>Everyone else gains most from a fixed program, because every set comes with a number to beat and a rule for when to add weight. In IronQuest, those numbers are on screen before the first set, every session adds XP towards the next rank from E to S, and the only call left at the gym is whether the last set was clean. Ranks and streaks are covered in <a href="https://ironquest.app/blog/gym-apps-with-ranks">gym apps with ranks</a> and in <a href="https://ironquest.app/blog/do-gamified-fitness-apps-work">whether gamified fitness apps work</a>.</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>How long should a gym session last to build muscle?</title>
       <link>https://ironquest.app/blog/how-long-should-a-gym-session-last</link>
