@@ -1322,6 +1322,95 @@ Sources:
 
 ## Blog (français)
 
+### Combien de temps dure une sèche ?
+
+URL: https://ironquest.app/fr/blog/combien-de-temps-dure-une-seche
+Author: Élodie Garnier
+Updated: 2026-12-19
+
+Une sèche dure le temps de descendre à 10 % de masse grasse, donc elle dépend de ton point de départ. Avec les déficits d’IronQuest et 7 500 à 9 999 pas par jour, un homme de 85 kg y arrive en 29 semaines depuis 18 %, en 34 semaines depuis 20 %, en 42 depuis 25 % et en 48 depuis 30 %. À masse grasse égale, un homme plus lourd met plus longtemps, parce que le même pourcentage représente plus de kilos de gras.
+
+Key facts:
+
+- Un homme de 85 kg à 25 % de masse grasse atteint 10 % en 42 semaines dans la projection d’IronQuest, à 68,0 kg.
+- Le déficit d’IronQuest passe de 875 kcal par jour à 25 % de masse grasse et plus à 250 kcal par jour sous 12 %.
+- De 15 à 10 % de masse grasse, la projection prend 17 des 42 semaines de la sèche de l’homme de 85 kg parti de 25 %.
+- Dans l’essai MATADOR (Byrne, 2018), les hommes allés au bout qui alternaient 2 semaines de régime et 2 semaines à la maintenance ont perdu 14,1 kg, contre 9,1 kg en continu.
+- Dans l’essai ICECAP (Peos, 2021), une semaine à la maintenance entre les blocs de 3 semaines de régime n’a pas changé la perte de gras de pratiquants de musculation.
+
+Une sèche dure le temps qu’il faut pour descendre à 10 % de masse grasse, et ce temps dépend d’abord de ton point de départ. Dans la projection d’IronQuest, un homme de 85 kg qui marche 7 500 à 9 999 pas par jour y arrive en 29 semaines depuis 18 %, en 34 semaines depuis 20 %, en 42 depuis 25 % et en 48 depuis 30 %. Une sèche « en 8 semaines » n’amène donc aucun de ces hommes à 10 % : parti de 18 %, celui de 85 kg en est à 15,3 % au bout de 8 semaines. Le [calculateur prise de masse ou sèche](https://ironquest.app/fr/prise-de-masse-ou-seche) refait ce calcul avec ton poids, ta masse grasse et tes pas.
+
+#### Combien de semaines selon ta masse grasse de départ ?
+
+De 24 à 56 semaines pour arriver à 10 %, selon ta masse grasse et ton poids au départ. Le tableau fait tourner la projection d’IronQuest pour 3 poids et 4 points de départ, à 7 500 à 9 999 pas par jour. Elle recalcule le déficit tous les 7 jours, compte 7 700 kcal par kilo perdu et range 15 % de chaque kilo perdu dans la masse maigre. Chaque case donne les semaines jusqu’à 10 % et le poids projeté à l’arrivée.
+
+| Masse grasse au départ | 70 kg | 85 kg | 100 kg |
+| --- | --- | --- | --- |
+| 18 % | 24 semaines, 62,5 kg | 29 semaines, 75,9 kg | 34 semaines, 89,3 kg |
+| 20 % | 28 semaines, 60,7 kg | 34 semaines, 73,7 kg | 40 semaines, 86,7 kg |
+| 25 % | 35 semaines, 56,0 kg | 42 semaines, 68,0 kg | 50 semaines, 80,0 kg |
+| 30 % | 40 semaines, 51,3 kg | 48 semaines, 62,3 kg | 56 semaines, 73,3 kg |
+
+À masse grasse égale, l’homme de 100 kg met 10 à 16 semaines de plus que celui de 70 kg. Son déficit est le même en kcal, alors qu’à 25 % il porte 25 kg de gras, contre 17,5 kg à 70 kg. Pour l’homme de 70 kg à 25 et 30 %, le premier déficit tombe même à 827 et 786 kcal par jour au lieu de 875 kcal, parce qu’IronQuest ne fait jamais passer ta journée sous ton métabolisme de base.
+
+Si tu vises seulement 15 %, compte 13 à 18 semaines depuis 20 % de masse grasse et 21 à 29 semaines depuis 25 %. À 15 % ou moins, le calculateur ne lance pas de sèche : il commence par une prise de masse à ta maintenance, comme l’appli le fait pour la silhouette mince. L’article [Prise de masse ou sèche : par quoi commencer ?](https://ironquest.app/fr/blog/prise-de-masse-ou-seche-par-quoi-commencer) détaille ce choix pour chaque silhouette.
+
+#### Pourquoi la fin d’une sèche est-elle la plus lente ?
+
+Parce que le déficit rétrécit à chaque palier de masse grasse franchi. IronQuest retire 875 kcal par jour à ta maintenance à 25 % et plus, 625 kcal dès 20 %, 450 kcal dès 15 %, 350 kcal dès 12 % et 250 kcal sous 12 %. Voici la sèche de l’homme de 85 kg parti de 25 %, palier par palier.
+
+| Masse grasse | Déficit par jour | Perte par semaine | Semaines dans le palier | Objectif du jour |
+| --- | --- | --- | --- | --- |
+| 25 % et plus | 875 kcal | 0,80 kg | 1 | 1 850 kcal |
+| 20 à 25 % | 625 kcal | 0,57 kg | 11 | 2 050 à 2 100 kcal |
+| 15 à 20 % | 450 kcal | 0,41 kg | 13 | 2 200 kcal |
+| 12 à 15 % | 350 kcal | 0,32 kg | 9 | 2 300 kcal |
+| 10 à 12 % | 250 kcal | 0,23 kg | 8 | 2 350 à 2 400 kcal |
+
+Les 5 derniers points, de 15 à 10 %, prennent 17 semaines, soit 40 % de la sèche, pour environ 4,9 kg perdus. Son assiette grossit pendant ce temps : l’objectif passe de 1 850 kcal la première semaine à 2 400 kcal vers la fin, alors que sa maintenance ne baisse que de 2 700 à 2 600 kcal.
+
+Ce ralentissement est prévu par les paliers. À 450 kcal par jour, il perd environ 0,5 % de son poids par semaine. C’est le bas de la fourchette de 0,5 à 1 % par semaine que Helms, Aragon et Fitschen donnent aux culturistes naturels en préparation pour garder le plus de muscle possible, dans leur revue de 2014 du [Journal of the International Society of Sports Nutrition](https://doi.org/10.1186/1550-2783-11-20). Sous 12 %, ses 0,23 kg par semaine font environ 0,33 % de son poids, encore plus doucement.
+
+#### Tes pas changent-ils la durée de la sèche ?
+
+Peu, tant que tu marches au moins 5 000 pas par jour. Le déficit est fixé en kcal par ta masse grasse, et tes pas déplacent la maintenance dont IronQuest le retire, donc ce que tu manges. À 85 kg et 25 %, la sèche dure 43 semaines entre 5 000 et 7 499 pas par jour, 42 semaines entre 7 500 et 9 999 pas et 42 semaines dès 10 000 pas. Entre 5 000 et 7 499 pas, le plancher du métabolisme de base ramène le premier déficit à 655 kcal au lieu de 875 kcal, d’où la semaine de plus.
+
+Sous 5 000 pas par jour, tout ralentit. Avec un facteur d’activité de 1,2, ta maintenance ne dépasse ton métabolisme de base que de 20 %, et le déficit tombe à environ 350 kcal par jour dès le départ. La même sèche prend alors 57 semaines. Marcher 5 000 pas par jour lui fait gagner 14 semaines.
+
+#### Faut-il faire des pauses pendant une longue sèche ?
+
+Tu peux, sans perdre ta sèche : dans les deux essais cités ici, le groupe à pauses n’a pas perdu moins de gras. Compte chaque semaine de pause en plus des semaines du tableau, qui supposent que tu manges ton objectif chaque jour.
+
+Dans l’essai MATADOR, publié en 2018 dans l’[International Journal of Obesity](https://doi.org/10.1038/ijo.2017.206), Byrne et ses collègues ont mis 51 hommes obèses à 67 % de leurs besoins pendant 16 semaines de régime. Un groupe les a enchaînées. L’autre a alterné 2 semaines de régime et 2 semaines à la maintenance, sur 30 semaines en tout. Chez ceux qui sont allés au bout, le groupe à pauses a perdu 14,1 kg, dont 12,3 kg de gras, contre 9,1 kg, dont 8,0 kg de gras, pour le groupe continu. Ces hommes pesaient environ 110 kg au départ, loin d’un pratiquant à 20 % de masse grasse.
+
+L’essai ICECAP de Peos et ses collègues, publié en 2021 dans [Medicine and Science in Sports and Exercise](https://doi.org/10.1249/MSS.0000000000002636), porte sur 61 adultes qui faisaient déjà de la musculation, dont 32 femmes, autour de 25 % de masse grasse. Un groupe a fait 12 semaines de déficit modéré d’affilée. L’autre a fait 4 blocs de 3 semaines de déficit, séparés chacun par une semaine à la maintenance, 15 semaines en tout. À la fin, masse grasse, masse maigre et poids ne différaient pas entre les deux groupes, et le groupe à pauses avait moins faim et moins envie de manger.
+
+#### Peut-on raccourcir une sèche en mangeant moins ?
+
+Oui, au prix de la masse maigre que tu aurais pu gagner en route. Garthe et ses collègues ont fait perdre environ 5,5 % de leur poids à 24 athlètes de haut niveau, dans l’[International Journal of Sport Nutrition and Exercise Metabolism en 2011](https://doi.org/10.1123/ijsnem.21.2.97). Tous faisaient 4 séances de musculation par semaine dans leur entraînement habituel. Le groupe qui visait 0,7 % de son poids par semaine a mis 8,5 semaines et a gagné 2,1 % de masse maigre. Le groupe qui visait 1,4 % a fini en 5,3 semaines, et sa masse maigre n’a pas bougé.
+
+Le skinny fat qui coupe ses calories en deux pour finir avant l’été fait le pari inverse : il perd plus vite et construit moins de muscle, alors que c’est le muscle des épaules et du dos qui lui manque. L’article [Skinny fat : prise de masse ou sèche ?](https://ironquest.app/fr/blog/skinny-fat-prise-de-masse-ou-seche) détaille le déficit qui convient à ce profil.
+
+Dans IronQuest, tu reçois dès le premier jour ton objectif en kcal et la projection de ton poids semaine par semaine sur un an. Chaque bilan hebdomadaire relit ta moyenne de poids et tes pas, change de palier quand ta masse grasse passe un seuil, et termine la sèche au premier bilan qui lit 10 %. Tu vois ainsi chaque semaine ton poids du bilan à côté du poids projeté, et le jour où la sèche s’arrête, ton objectif passe à ta maintenance.
+
+Questions:
+
+Q: Une sèche de 12 semaines, est-ce que ça suffit ?
+A: Pas pour arriver à 10 % de masse grasse. Dans la projection d’IronQuest, un homme de 85 kg parti de 18 % en est à 14,1 % au bout de 12 semaines, à 16,0 % s’il est parti de 20 % et à 19,6 % s’il est parti de 25 %. Il lui reste alors 17, 22 et 30 semaines avant 10 %.
+
+Q: Combien de kilos perd-on pendant une sèche jusqu’à 10 % ?
+A: Pour un homme de 85 kg, la projection d’IronQuest donne 9,1 kg depuis 18 % de masse grasse, 11,3 kg depuis 20 %, 17,0 kg depuis 25 % et 22,7 kg depuis 30 %. Elle compte 15 % de chaque kilo perdu en masse maigre et le reste en gras.
+
+Q: Que fait IronQuest quand la balance ne bouge plus pendant la sèche ?
+A: Il attend 2 bilans hebdomadaires de suite sans baisse de ta moyenne de poids sur 7 jours, puis retire 200 kcal de plus à ta journée, 400 kcal au maximum. Un seul bilan sans baisse ne déclenche rien, et le déficit ne fait jamais passer ta journée sous ton métabolisme de base.
+
+Sources:
+
+- [Byrne, Sainsbury, King, Hills et Wood, 2018, International Journal of Obesity](https://doi.org/10.1038/ijo.2017.206)
+- [Peos, Helms, Fournier, Ong, Hall, Krieger et Sainsbury, 2021, Medicine and Science in Sports and Exercise](https://doi.org/10.1249/MSS.0000000000002636)
+- [Helms, Aragon et Fitschen, 2014, Journal of the International Society of Sports Nutrition](https://doi.org/10.1186/1550-2783-11-20)
+- [Garthe, Raastad, Refsnes, Koivisto et Sundgot-Borgen, 2011, International Journal of Sport Nutrition and Exercise Metabolism](https://doi.org/10.1123/ijsnem.21.2.97)
+
 ### Musculation 3 fois par semaine : quels résultats en 3 mois ?
 
 URL: https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-resultats
