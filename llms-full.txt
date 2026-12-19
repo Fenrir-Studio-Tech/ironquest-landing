@@ -253,6 +253,103 @@ Updated: 2026-11-20
 
 ## Blog
 
+### Upper/lower/full body 3-day split: who should run it?
+
+URL: https://ironquest.app/blog/upper-lower-full-body-3-day-split
+Author: Rachel Okafor
+Updated: 2026-12-20
+
+An upper/lower/full body split trains the upper body on Monday, the legs on Wednesday and everything on Friday, so the chest, back, quads, hamstrings and abs each get 2 sessions a week. Run it if your legs matter as much as your upper body. In a worked week with the same Monday and Wednesday, a full-body Friday takes the quads and hamstrings from 6 sets on 1 day to 9 sets on 2 days. If shoulders and arms come first, upper, lower, upper keeps 3 more shoulder sets and 2 more sets for each arm.
+
+Key facts:
+
+- In the worked week, upper/lower/full body gives the quads and hamstrings 9 sets each on 2 days; upper, lower, upper gives them 6 sets on 1 day.
+- Upper, lower, upper keeps a shoulder press and 2 more sets each for the biceps and triceps, for 9 shoulder sets a week against 6.
+- Chest and back get the same 6 and 9 weekly sets in both splits, on 2 days each.
+- Schoenfeld, Ogborn and Krieger's 2016 meta-analysis found more growth from training a muscle twice a week than once, with volume equated.
+- IronQuest gives gym players who pick 1 to 3 sessions a week a full-body A/B program of about 50 minutes a session, and moves to upper/lower at 4 sessions.
+
+An upper/lower/full body split trains the upper body on Monday, the legs on Wednesday and everything on Friday, so the chest, back, quads, hamstrings and abs each get 2 sessions a week. Run it if your legs matter as much as your upper body. With the same Monday and Wednesday, a full-body Friday takes the quads and hamstrings from 6 sets on 1 day to 9 sets on 2 days. If your shoulders and arms come first, upper, lower, upper is the better week, and the table below shows by how many sets.
+
+#### What does an upper/lower/full body week look like?
+
+It's 3 sessions of 45 to 50 minutes, and only Friday differs from an upper, lower, upper week. The worked week below uses real IronQuest sessions with their sets and rests: Upper A and Lower A from Upper Lower Foundation, the app's gym program for beginners who train 4 times a week, and Full Body B from Full Body Foundation. The minutes are the ones the app gives each program, about 45 minutes a session for the first and about 50 for the second.
+
+| Day | Session | Lifts | Sets | Time |
+| --- | --- | --- | --- | --- |
+| Monday | Upper A | Dumbbell bench press, cable pulldown, seated cable row, lateral raise, cable curl and rope pushdown superset | 16 | About 45 min |
+| Wednesday | Lower A | 45° leg press, dumbbell Romanian deadlift, leg extension, lying leg curl, standing calf raise, plank | 18 | About 45 min |
+| Friday | Full Body B | Goblet squat, dumbbell Romanian deadlift, incline dumbbell press, seated cable row, face pull, plank | 18 | About 50 min |
+
+The rests are 1:30 to 2:00 on the presses, pulldowns, rows, squats and hinges, and 1:00 on everything else. The arm superset runs 15 seconds between the curl and the pushdown and 1:00 after the pair. In an upper, lower, upper week, Friday is Upper B instead: machine chest press, neutral-grip pulldown, seated dumbbell shoulder press, face pull, and a hammer curl and lying triceps extension superset, 16 sets in about 45 minutes.
+
+#### How many sets does each muscle get in each split?
+
+Chest and back come out the same in both splits, and the difference sits in the legs, the shoulders and the arms. The third column is the week IronQuest gives a gym beginner on 3 sessions: Full Body Foundation's A, B, A.
+
+| Muscle | Upper, lower, upper | Upper/lower/full body | Full body A, B, A |
+| --- | --- | --- | --- |
+| Chest | 6 sets, 2 days | 6 sets, 2 days | 9 sets, 3 days |
+| Back | 9 sets, 2 days | 9 sets, 2 days | 9 sets, 3 days |
+| Quads | 6 sets, 1 day | 9 sets, 2 days | 9 sets, 3 days |
+| Hamstrings (leg curl, Romanian deadlift) | 6 sets, 1 day | 9 sets, 2 days | 9 sets, 3 days |
+| Side delts (lateral raise) | 3 sets, 1 day | 3 sets, 1 day | 6 sets, 2 days |
+| Shoulder press | 3 sets, 1 day | 0 | 0 |
+| Rear delts (face pull) | 3 sets, 1 day | 3 sets, 1 day | 3 sets, 1 day |
+| Biceps and triceps | 4 sets each, 2 days | 2 sets each, 1 day | 4 sets each, 2 days |
+| Calves | 3 sets, 1 day | 3 sets, 1 day | 0 |
+| Abs | 3 sets, 1 day | 6 sets, 2 days | 3 sets, 1 day |
+| Total | 50 sets, about 135 min | 52 sets, about 140 min | 56 sets, about 150 min |
+
+The full-body Friday takes about 5 minutes more than an upper Friday. It swaps the shoulder press and the arm superset for a goblet squat, a Romanian deadlift and a plank, which leaves the shoulders with 6 sets a week instead of 9. For full body against a week that alternates upper and lower sessions, see [full body vs upper/lower on 3 days](https://ironquest.app/blog/full-body-vs-upper-lower-3-days).
+
+#### Who should run upper/lower/full body?
+
+Anyone who wants bigger legs without giving up 2 upper-body days. In 2016, [Schoenfeld, Ogborn and Krieger](https://doi.org/10.1007/s40279-016-0543-8) pooled 10 studies and found more growth, with the weekly volume equated, when a muscle was trained twice a week than once. Their conclusion was that the major muscle groups should be trained at least twice a week. Upper/lower/full body does that for the legs, and it adds sets on top. [Schoenfeld, Ogborn and Krieger's 2017 meta-analysis](https://doi.org/10.1080/02640414.2016.1210197) linked each extra weekly set to 0.37 of a percentage point more growth, so the 3 extra quad sets and 3 extra hamstring sets count as well.
+
+It's also the split to fall back on when a 4-day upper/lower week loses a day. Monday and Wednesday stay as they were, and Friday holds one squat, one hinge, one press and one row in place of the 2 sessions that no longer fit.
+
+It holds up better when a session goes missing. Miss Wednesday in an upper, lower, upper week and the legs get no direct sets that week. Miss it in upper/lower/full body and Friday still gives the quads 3 sets and the hamstrings 3.
+
+#### Who should stick with upper, lower, upper?
+
+Anyone whose first goal is wider shoulders and bigger arms. An upper Friday adds 3 sets of shoulder press, and the arms get 4 sets each instead of 2. The legs still get 6 sets each, above the floor of 4 weekly sets per muscle in [Iversen and colleagues' 2021 review](https://doi.org/10.1007/s40279-021-01490-1).
+
+One day a week for the legs is the weaker choice for leg growth, but the gap shrinks when the sets are there. In [Schoenfeld, Grgic and Krieger's 2019 update](https://doi.org/10.1080/02640414.2018.1555906), with the weekly sets matched, training a muscle more often made no significant difference to growth. So a lifter on upper, lower, upper who wants more leg work can add a set to each of the 4 leg lifts on Wednesday instead of changing the split. That's about 8 more minutes on a day that already runs 45, and it takes the quads and hamstrings to 8 sets each.
+
+#### Which days should each session go on?
+
+Monday, Wednesday and Friday is the easy version: the upper body trains Monday and Friday, and the legs Wednesday and Friday, with 48 hours between the 2 leg days. The order that causes trouble is Monday upper, Wednesday full body, Thursday lower, because the squat and the Romanian deadlift come back on legs that trained the day before.
+
+If your 6:30 am Monday slot is the one that keeps disappearing, put the full-body day on Monday and run upper on Wednesday and lower on Friday. A missed Monday then costs 3 sets on each of 6 muscle groups, and 5 of them still get their other day that week. Only the face pull is lost.
+
+#### How does IronQuest set up a 3-day week?
+
+With 2 full-body sessions that alternate. A gym player who picks 1 to 3 sessions a week gets Full Body Foundation as a beginner or Full Body Strength with training experience, about 50 minutes a session. On 3 days that's A, B, A one week and B, A, B the next, so the quads, the hamstrings, the chest and the back get 9 sets each in both weeks, spread over 3 days. At 4 sessions a week the app moves the player to an upper/lower program. The program library also holds IronQuest's [3-day upper, lower, upper program](https://ironquest.app/3-day-workout-program), for anyone who wants the shoulder-heavy week.
+
+The app doesn't tie a session to a weekday. It offers the session you haven't done yet, then the one you did longest ago, so a missed session comes up next time instead of dropping out of the week. When the leg press is taken, one tap swaps it for an equivalent among 4,510 exercises, and the [exercise finder](https://ironquest.app/exercises) shows the alternatives for the most used lifts. You open the app on Friday and the session is ready, with the reps of every set written in and the weights you logged last time carried over, so the 50 minutes go to lifting.
+
+Questions:
+
+Q: Is upper/lower/full body better than push, pull, legs on 3 days?
+A: Push, pull, legs on 3 days trains each muscle once a week, and upper/lower/full body trains the chest, back, quads and hamstrings twice. Schoenfeld, Ogborn and Krieger's 2016 meta-analysis favoured twice a week, and the 2019 update with Grgic found no significant difference once the weekly sets match. The second day mostly makes it easier to fit more sets for each muscle.
+
+Q: Can the upper and lower days fall on back-to-back days?
+A: Yes. They train different muscles, so Monday upper and Tuesday lower works. Keep at least one day between the lower day and the full-body day, because both of them load the quads and the hamstrings.
+
+Q: How many exercises go in the full-body day?
+A: 6 in the worked week: a squat, a hip hinge, an incline press, a row, a face pull and a plank, 18 sets in about 50 minutes. One lift per major muscle is enough, because the upper and lower days carry the rest of the week's sets.
+
+Q: Is upper/lower/full body a good split for a beginner?
+A: It works, but a beginner learns 3 different sessions instead of 2. IronQuest starts gym beginners on 1 to 3 sessions a week with 2 full-body sessions that alternate, and only moves them to upper/lower at 4 sessions a week.
+
+Sources:
+
+- [Schoenfeld, Ogborn and Krieger, 2016, Sports Medicine](https://doi.org/10.1007/s40279-016-0543-8)
+- [Schoenfeld, Grgic and Krieger, 2019, Journal of Sports Sciences](https://doi.org/10.1080/02640414.2018.1555906)
+- [Schoenfeld, Ogborn and Krieger, 2017, Journal of Sports Sciences](https://doi.org/10.1080/02640414.2016.1210197)
+- [Iversen, Norum, Schoenfeld and Fimland, 2021, Sports Medicine](https://doi.org/10.1007/s40279-021-01490-1)
+
 ### Apps that tell you what to do at the gym: 3 kinds
 
 URL: https://ironquest.app/blog/app-that-tells-you-what-to-do-at-the-gym
