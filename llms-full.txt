@@ -1419,6 +1419,104 @@ Sources:
 
 ## Blog (français)
 
+### Full body ou split quand on s’entraîne 3 fois par semaine ?
+
+URL: https://ironquest.app/fr/blog/full-body-ou-split-3-fois-par-semaine
+Author: Camille Rouvier
+Updated: 2026-12-21
+
+À 3 séances par semaine, le full body et le split haut/bas du corps donnent à peu près autant de muscle si le nombre de séries par semaine est le même. La méta-analyse de Ramos-Campo et ses collègues (2024), qui réunit 14 études, ne trouve pas de différence de force ni de masse musculaire entre les deux. Le choix se fait donc sur les minutes par séance et sur les muscles qui reçoivent le plus de séries. Le push/pull/legs sur 3 jours, lui, ne fait travailler chaque muscle qu’une fois par semaine.
+
+Key facts:
+
+- Ramos-Campo et ses collègues (2024) réunissent 14 études et 392 personnes, sans différence de force ni de masse musculaire entre split et full body à volume égal.
+- Schoenfeld, Grgic et Krieger (2019) ne trouvent pas d’effet significatif de la fréquence sur la prise de muscle quand le nombre de séries par semaine est le même, sur 25 études.
+- Une semaine full body A, B, A d’IronQuest compte 56 séries en 3 séances d’environ 50 minutes, avec 9 séries sur les pectoraux, le dos, les quadriceps et les ischios.
+- Le programme haut, bas, haut de la page programme 3 jours tient 60 séries en 125 min, avec 9 séries sur les deltoïdes latéraux et 6 séries sur les quadriceps.
+- Un tour de push/pull/legs sur 3 jours compte 54 séries en 3 séances d’environ 55 minutes, et chaque muscle n’y travaille qu’un jour sur 7.
+
+À 3 séances par semaine, le full body et le split haut/bas du corps construisent à peu près autant de muscle, à condition de faire le même nombre de séries par semaine. Ce qui change entre les deux, c’est la durée de chaque séance et la répartition des séries entre les muscles. Le push/pull/legs, la troisième option, ne fait travailler chaque muscle qu’une fois par semaine quand il tient en 3 jours. Pour choisir, le plus simple est de poser les 3 semaines côte à côte, séance par séance, avec leurs minutes.
+
+#### Le full body ou le split donne-t-il plus de muscle ?
+
+Aucun des deux, tant que les séries par semaine sont les mêmes. La [méta-analyse de Ramos-Campo et ses collègues](https://doi.org/10.1519/JSC.0000000000004774), parue en 2024 dans le Journal of Strength and Conditioning Research, réunit 14 études et 392 personnes. À volume égal, les routines en split et les routines full body y donnent des gains de force et de masse musculaire similaires, sans différence significative.
+
+La fréquence par muscle pèse peu elle aussi. Schoenfeld, Grgic et Krieger ont repris 25 études dans le [Journal of Sports Sciences](https://doi.org/10.1080/02640414.2018.1555906) en 2019. Quand le nombre de séries par semaine est le même, travailler un muscle 1, 2 ou 3 fois par semaine ne change pas significativement sa croissance. La fréquence sert surtout à répartir les séries : en full body, les 9 séries de pectoraux de la semaine se font par 3 à chaque séance.
+
+#### À quoi ressemblent les 3 semaines possibles ?
+
+Ce sont 3 semaines de 3 séances qui ne mettent pas les mêmes muscles le même jour. Les 3 exemples ci-dessous sont de vraies séances d’IronQuest, en salle.
+
+**Full body A, B, A.** C’est Full Body Fondations, le programme qu’IronQuest donne à un débutant qui choisit 3 séances. La séance A enchaîne presse à cuisses, développé couché aux haltères, tirage vertical à la poulie, leg curl allongé, élévations latérales, puis un superset curl et extension triceps à la poulie. La séance B enchaîne goblet squat, soulevé de terre roumain aux haltères, développé incliné aux haltères, rowing assis à la poulie, face pull et gainage. Chaque séance dure environ 50 minutes, et la semaine suivante passe en B, A, B.
+
+**Haut, bas, haut.** C’est le programme en 3 séances de la page [programme musculation 3 jours par semaine](https://ironquest.app/fr/programme-3-jours). Lundi, 44 min de haut du corps : tractions lestées, développé incliné aux haltères, superset biceps et triceps, élévations latérales avec rowing menton, écarté poulie basse vers le haut. Mercredi, 43 min de bas du corps : squat, soulevé de terre roumain, mollets, leg curl, leg extension, et un rowing assis pour le dos. Vendredi, 38 min de haut du corps : tractions prise neutre, développé militaire aux haltères, développé couché aux haltères, oiseau, rowing menton large et avant-bras.
+
+**Push, pull, legs.** C’est un tour du programme Push Pull Legs d’IronQuest, prévu pour 6 ou 7 séances par semaine. La séance push commence par 4 séries de 5 reps au développé couché, puis développé militaire, développé incliné, élévations latérales et deux extensions triceps. La séance pull commence par 4 séries de 5 reps au rowing barre, puis tractions, rowing assis, face pull et deux curls. La séance jambes commence par 4 séries de 5 reps au squat, puis soulevé de terre roumain à la barre, presse à cuisses, leg curl et mollets. Chaque séance dure environ 55 minutes.
+
+#### Combien de minutes et de séries par muscle dans chaque semaine ?
+
+Entre 125 et environ 165 minutes, et des séries très différentes d’un muscle à l’autre. Le tableau compte les séries de travail directes, sans les échauffements, pour une semaine de chaque.
+
+| Semaine | Full body A, B, A | Haut, bas, haut | Push, pull, legs |
+| --- | --- | --- | --- |
+| Minutes par séance | environ 50 min | 44, 43 et 38 min | environ 55 min |
+| Minutes par semaine | environ 150 min | 125 min | environ 165 min |
+| Séries par semaine | 56 | 60 | 54 |
+| Pectoraux | 9 séries, 3 séances | 9 séries, 2 séances | 7 séries, 1 séance |
+| Dos | 9 séries, 3 séances | 9 séries, 3 séances | 10 séries, 1 séance |
+| Deltoïdes latéraux | 6 séries, 2 séances | 9 séries, 2 séances | 3 séries, 1 séance |
+| Quadriceps | 9 séries, 3 séances | 6 séries, 1 séance | 7 séries, 1 séance |
+| Ischios | 9 séries, 3 séances | 6 séries, 1 séance | 6 séries, 1 séance |
+| Biceps | 4 séries, 2 séances | 3 séries, 1 séance | 5 séries, 1 séance |
+| Triceps | 4 séries, 2 séances | 3 séries, 1 séance | 6 séries, 1 séance |
+
+Le full body met 9 séries partout sur les gros muscles, réparties sur les 3 séances. Le haut, bas, haut est la semaine la plus courte : 125 min, soit environ 25 minutes de moins que le full body. Il donne 9 séries aux deltoïdes latéraux, ceux qui élargissent les épaules, et seulement 6 séries aux quadriceps et aux ischios. Le push, pull, legs dure le plus longtemps et laisse les deltoïdes latéraux à 3 séries.
+
+La [revue d’Iversen, Norum, Schoenfeld et Fimland](https://doi.org/10.1007/s40279-021-01490-1), parue en 2021 dans Sports Medicine, fixe un plancher d’au moins 4 séries par semaine et par muscle. Le full body le passe sur tous les muscles du tableau. Le haut, bas, haut reste à 3 séries directes pour les biceps et les triceps, et le push, pull, legs à 3 pour les deltoïdes latéraux, sans compter le travail indirect des tractions et des développés. Le compte par séance des épaules est dans l’article sur les [séries par semaine pour les épaules](https://ironquest.app/fr/blog/combien-de-series-par-semaine-pour-les-epaules).
+
+#### Le push/pull/legs sur 3 jours, est-ce une bonne idée ?
+
+C’est la moins pratique des 3 options sur 3 jours, parce que chaque muscle ne travaille qu’une fois par semaine. La [méta-analyse de Schoenfeld, Ogborn et Krieger](https://doi.org/10.1007/s40279-016-0543-8), parue en 2016 dans Sports Medicine, concluait que 2 séances par muscle et par semaine donnaient plus de muscle qu’une seule. Celle de 2019, plus large, ne trouve plus d’écart significatif à volume égal. Mais à 1 séance par muscle, tout le volume tombe le même jour : 10 séries de dos d’affilée dans la séance pull, à commencer par 4 séries de 5 reps au rowing barre.
+
+Un essai de Schoenfeld et ses collègues, paru en 2015 dans le [Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0000000000000970), a comparé les deux formules chez des hommes déjà entraînés, à séries égales. Un groupe faisait 3 séances full body par semaine, l’autre un split où chaque muscle passait une fois par semaine. Après 8 semaines, les fléchisseurs du coude, biceps compris, avaient plus grossi dans le groupe full body.
+
+L’autre souci est pratique. Si la séance jambes saute un mercredi chargé, les jambes ne travaillent pas de la semaine. En full body, une séance ratée laisse 2 séances qui touchent encore tous les gros muscles.
+
+#### Lequel choisir selon ton emploi du temps ?
+
+Celui qui tient dans tes créneaux. Si tes séances ne peuvent pas dépasser 45 minutes, le haut, bas, haut passe avec ses séances de 38 à 44 min. Si tu as environ 50 minutes 3 fois par semaine et que tu veux des jambes qui suivent le haut du corps, le full body donne 9 séries partout.
+
+Les deux formules ne demandent pas le même matériel par défaut. Full Body Fondations se fait sur machines, à la poulie et aux haltères, sans attente au rack. Le haut, bas, haut prévoit une barre pour le squat et une barre de traction, avec des remplacements si elles manquent. Les jours comptent moins : une étude de Yang et ses collègues, parue en 2018 dans [Frontiers in Physiology](https://doi.org/10.3389/fphys.2018.00725), n’a trouvé aucune différence de force ni de composition corporelle en 12 semaines entre 3 jours d’affilée et 3 jours espacés. Les semaines qui tiennent sont dans l’article sur les [jours à choisir pour 3 séances par semaine](https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-quels-jours).
+
+#### Que fait IronQuest quand tu choisis 3 séances par semaine ?
+
+Il te met en full body. Dans IronQuest, la répartition suit le nombre de séances que tu choisis. En salle, un pratiquant déjà entraîné reçoit un full body A et B de 1 à 3 séances, un haut/bas du corps à 4, un haut/bas plus push/pull/legs à 5 et un push/pull/legs à 6 ou 7. Un débutant passe du full body au haut/bas dès 4 séances. À 3 séances, c’est donc Full Body Fondations si tu débutes, Full Body Force si tu t’entraînes déjà, avec le squat et le développé couché à la barre.
+
+Les 2 séances s’alternent toutes seules : A, B, A une semaine, B, A, B la suivante. À partir de la deuxième fois, chaque série reprend les reps et la charge que tu as notées la dernière fois sur cette séance, et le chrono de repos démarre quand tu la valides. Ce que tu gagnes avec le full body d’IronQuest : une semaine de 3 séances déjà répartie, avec 9 séries sur chaque gros muscle, sans rien construire toi-même. Si tu préfères 3 séances différentes en haut, bas, haut, le programme de 125 min reste détaillé sur la page [programme 3 jours](https://ironquest.app/fr/programme-3-jours). Les résultats à attendre au bout de 12 semaines sont dans l’article sur les [résultats de la musculation 3 fois par semaine](https://ironquest.app/fr/blog/musculation-3-fois-par-semaine-resultats).
+
+Questions:
+
+Q: Combien d’exercices mettre dans une séance full body ?
+A: 6 ou 7. Dans Full Body Fondations, la séance A enchaîne 7 exercices pour 19 séries, dont un superset curl et extension triceps à la poulie, et la séance B en compte 6 pour 18 séries, en environ 50 minutes chacune.
+
+Q: Full body ou split, lequel pour une prise de masse ?
+A: Aucun des deux à séries égales. La méta-analyse de Ramos-Campo et ses collègues (2024) portait justement sur la masse musculaire et la force. Pour une prise de masse, le choix reste une affaire de minutes par séance et de séries par muscle.
+
+Q: Si tu rates une séance, laquelle faire ensuite dans IronQuest ?
+A: Celle que l’appli te propose. Elle reprend d’abord une séance du programme jamais faite, sinon celle que tu as faite il y a le plus longtemps. La séance ratée revient donc en premier, et la rotation A, B continue sans trou.
+
+Q: Le full body convient-il si tu t’entraînes déjà depuis des années ?
+A: Oui, avec plus de barre. À 3 séances en salle, un pratiquant entraîné reçoit Full Body Force dans IronQuest. Le squat et le développé couché à la barre se font en 8, 7 puis 6 reps, et le soulevé de terre roumain à la barre en 10, 8 puis 6 reps.
+
+Sources:
+
+- [Ramos-Campo, Benito-Peinado, Andreu-Caravaca, Rojo-Tirado et Rubio-Arias, 2024, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0000000000004774)
+- [Schoenfeld, Grgic et Krieger, 2019, Journal of Sports Sciences](https://doi.org/10.1080/02640414.2018.1555906)
+- [Schoenfeld, Ogborn et Krieger, 2016, Sports Medicine](https://doi.org/10.1007/s40279-016-0543-8)
+- [Schoenfeld, Ratamess, Peterson, Contreras et Tiryaki-Sonmez, 2015, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0000000000000970)
+- [Iversen, Norum, Schoenfeld et Fimland, 2021, Sports Medicine](https://doi.org/10.1007/s40279-021-01490-1)
+- [Yang, Bay, Wang, Huang, Teo et Goh, 2018, Frontiers in Physiology](https://doi.org/10.3389/fphys.2018.00725)
+
 ### Combien de temps dure une sèche ?
 
 URL: https://ironquest.app/fr/blog/combien-de-temps-dure-une-seche

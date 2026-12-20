@@ -6396,8 +6396,17 @@
 <loc>https://ironquest.app/fr/blog</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog" />
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
-<lastmod>2026-12-19</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ironquest.app/fr/blog/full-body-ou-split-3-fois-par-semaine</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog/full-body-vs-upper-lower-3-days" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog/full-body-ou-split-3-fois-par-semaine" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ironquest.app/blog/full-body-vs-upper-lower-3-days" />
+<lastmod>2026-12-21</lastmod>
+<changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
@@ -6462,6 +6471,9 @@
 </url>
 <url>
 <loc>https://ironquest.app/blog/full-body-vs-upper-lower-3-days</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog/full-body-vs-upper-lower-3-days" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog/full-body-ou-split-3-fois-par-semaine" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ironquest.app/blog/full-body-vs-upper-lower-3-days" />
 <lastmod>2026-12-06</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -6564,7 +6576,7 @@
 </url>
 <url>
 <loc>https://ironquest.app/fr/blog/auteurs/camille-rouvier</loc>
-<lastmod>2026-12-15</lastmod>
+<lastmod>2026-12-21</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.3</priority>
 </url>
