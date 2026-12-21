@@ -253,6 +253,109 @@ Updated: 2026-11-20
 
 ## Blog
 
+### Should I bulk or cut at 25 % body fat?
+
+URL: https://ironquest.app/blog/should-i-bulk-or-cut-at-25-percent-body-fat
+Author: Priya Raman
+Updated: 2026-12-22
+
+At 25 % body fat, a man should cut before he bulks. IronQuest takes 875 kcal a day off maintenance from 25 % body fat up, and never makes the deficit bigger than the gap between his maintenance and his basal metabolic rate. A moderately active 210 lb (95.3 kg) man at 25 % eats 2,100 kcal in week 1, then 2,350 kcal once the first weekly review reads him under 25 %. He reaches 20 % in about 13 weeks.
+
+Key facts:
+
+- IronQuest applies an 875 kcal daily deficit to men at 25 % body fat and above, capped at the gap between maintenance and the basal metabolic rate.
+- Once a weekly review reads under 25 %, the deficit drops to 625 kcal, and under 20 % it drops to 450 kcal.
+- A moderately active 210 lb (95.3 kg) man at 25 % eats 2,100 kcal a day in week 1 and 2,350 kcal from week 2.
+- IronQuest's projection takes a 210 lb (95.3 kg) man from 25 % to 20 % body fat in about 13 weeks.
+- In Murphy and Koehler's 2022 meta-regression, a deficit of about 500 kcal a day was enough to stop lean mass gains.
+
+At 25 % body fat, cut first and build later. IronQuest takes 875 kcal a day off a man's maintenance from 25 % body fat up, and the deficit never gets bigger than the gap between his maintenance and his basal metabolic rate. A 210 lb (95.3 kg) man at 25 % who is moderately active maintains on about 2,950 kcal, so he starts on 2,100 kcal and 114 g of protein. That 875 kcal band only lasts while he reads 25 % or more. His first weekly review puts him near 24.5 %, so from week 2 the deficit is 625 kcal and his day goes up to 2,350 kcal. He reaches 20 % in about 13 weeks.
+
+#### Why cut rather than bulk at 25 % body fat?
+
+A surplus on a body at 25 % fat adds a bigger share of fat than the same surplus on a lean body. Forbes reviewed overfeeding studies of 3 weeks or more in 2000, in the [Annals of the New York Academy of Sciences](https://doi.org/10.1111/j.1749-6632.2000.tb06482.x). Thin people gained 60 to 70 % of the extra weight as lean tissue. People with obesity gained 30 to 40 % as lean tissue. Across Forbes's data, the more fat a body starts with, the smaller the lean share of any weight change.
+
+IronQuest never starts a plan in a surplus, not even a build. A build starts at maintenance, and adds 200 kcal a day only after 2 weekly reviews in a row without a gain, up to 600 kcal. At 25 %, each silhouette that covers that body fat starts in a deficit: skinny-fat runs a recomp, while muscular-but-fat and overweight run a cut. The [deficit for each body-fat band](https://ironquest.app/build-recomp-or-cut) is the same whichever name the plan carries.
+
+#### How many calories do you eat at 25 % body fat?
+
+Between 1,750 and 2,450 kcal a day in week 1, for moderately active men of 180 to 240 lb (81.6 to 108.9 kg). The table runs IronQuest's projection from exactly 25 %. Maintenance is the Katch-McArdle formula on lean mass, 370 + 21.6 × lean mass in kg, times 1.55 for a moderately active day. The projection counts 7,700 kcal per kg lost, with 15 % of every kilo coming from lean mass.
+
+| Weight at 25 % | Maintenance | Week 1 target | Target from week 2 | Weeks to 20 % | Weight at 20 % | Weeks to 10 % |
+| --- | --- | --- | --- | --- | --- | --- |
+| 180 lb (81.6 kg) | 2,600 kcal | 1,750 kcal | 2,000 kcal | 11 | 166 lb (75.3 kg) | 41 |
+| 210 lb (95.3 kg) | 2,950 kcal | 2,100 kcal | 2,350 kcal | 13 | 194 lb (87.9 kg) | 47 |
+| 240 lb (108.9 kg) | 3,300 kcal | 2,450 kcal | 2,700 kcal | 15 | 221 lb (100.4 kg) | 54 |
+
+All 3 men lose about 1.75 lb (0.8 kg) in week 1, because the deficit is the same 875 kcal. That is 0.97 % of body weight at 180 lb, 0.84 % at 210 lb and 0.73 % at 240 lb. From week 2, a 625 kcal deficit removes about 1.25 lb (0.57 kg) a week.
+
+#### When does the 875 kcal deficit shrink?
+
+At the first weekly review that reads you under 25 %, and again at the first one under 20 %. Each review recomputes the target from the body fat reached, so the deficit falls by 250 kcal at the first step (875 to 625 kcal) and by 175 kcal at the second (625 to 450 kcal). For the 210 lb man, the day goes from 2,100 to 2,350 kcal after week 1, eases to 2,300 kcal after week 5 as his lean mass slips, then rises to 2,500 kcal after week 13, when the deficit becomes 450 kcal.
+
+Starting above 25 % keeps the 875 kcal band longer. Here is the same 210 lb (95.3 kg) man, moderately active, from 3 starting points:
+
+| Start | Weeks at 875 kcal | Deficit drops to 450 kcal after | Weeks to 10 % |
+| --- | --- | --- | --- |
+| 25 % | 1 | 13 weeks | 47 |
+| 28 % | 6 | 19 weeks | 51 |
+| 30 % | 10 | 22 weeks | 54 |
+
+Starting 5 percentage points higher adds 7 weeks to the whole cut, and the 30 % start spends its first 10 weeks losing 1.75 lb (0.8 kg) a week.
+
+#### How fast should the scale drop at 25 %?
+
+About 0.5 to 1 % of body weight a week, the range Helms, Aragon and Fitschen give natural bodybuilders dieting for a contest, in the [Journal of the International Society of Sports Nutrition in 2014](https://doi.org/10.1186/1550-2783-11-20). Week 1 at 875 kcal sits at the top of that range for a 180 lb man. From week 2, 1.25 lb (0.57 kg) a week is 0.7 % of a 178 lb (80.9 kg) body.
+
+The slower end has data behind it for lifters who want to keep muscle. Garthe and colleagues put 24 elite athletes on 2 rates of loss in 2011, in the [International Journal of Sport Nutrition and Exercise Metabolism](https://doi.org/10.1123/ijsnem.21.2.97). Both groups lost about 5.5 % of body weight. The group aiming for 0.7 % a week gained 2.1 % lean mass, and the group aiming for 1.4 % a week kept the same lean mass.
+
+IronQuest's weekly review judges the pace on the week's average weigh-in, not on one morning. After 2 reviews in a row without a drop, it takes 200 kcal more off the day, up to 400 kcal, inside the same cap.
+
+#### Can you build muscle on a cut from 25 %?
+
+Expect strength to keep climbing and lean mass to hold rather than grow. Murphy and Koehler pooled trials that paired resistance training with an energy deficit for 3 weeks or more, in the [Scandinavian Journal of Medicine and Science in Sports in 2022](https://doi.org/10.1111/sms.14075). In the trials with a control group eating enough, lean mass gains were smaller in the deficit groups, with an effect size of −0.57. Strength gains were about the same as in the groups eating enough. Their meta-regression found that a deficit of about 500 kcal a day was enough to stop lean mass gains.
+
+A cut from 25 % runs at 875, then 625 kcal, both above that 500 kcal line, and only goes under it below 20 % (450, then 350 and 250 kcal). IronQuest's projection already counts 15 % of every kilo lost as lean mass. The build starts at 10 % body fat, when the deficit stops.
+
+#### Does your activity level change the numbers?
+
+It changes the food more than the weeks, until you get down to sedentary. IronQuest's onboarding asks for an activity level, which you can change later in the plan settings, and turns it into a multiplier: 1.2 for sedentary, 1.375 for lightly active, 1.55 for moderately active and 1.725 for very active. Here is the 210 lb (95.3 kg) man at 25 % on each:
+
+| Activity level | Maintenance | Week 1 target | Weeks to 20 % | Weeks to 10 % |
+| --- | --- | --- | --- | --- |
+| Sedentary | 2,300 kcal | 1,900 kcal | 22 | 59 |
+| Lightly active | 2,650 kcal | 1,900 kcal | 13 | 48 |
+| Moderately active | 2,950 kcal | 2,100 kcal | 13 | 47 |
+| Very active | 3,300 kcal | 2,450 kcal | 13 | 47 |
+
+The sedentary row hits the floor. His maintenance is only about 380 kcal above his basal metabolic rate of about 1,910 kcal, so the deficit can't go past that, and his day lands on 1,900 kcal once rounded to the nearest 50 kcal. He loses about 0.77 lb (0.35 kg) a week. The lightly active row is capped at about 720 kcal in week 1 for the same reason. Above that, more movement buys more food on the same timeline. When the app has your step count, each weekly review reads the week's average steps and moves the multiplier.
+
+#### How sure is the 25 % reading?
+
+A formula built on body mass index reads muscle as fat. IronQuest's setup estimates body fat with the Deurenberg formula, from body mass index and age, then keeps the estimate inside the band of the silhouette you pick: 18 to 28 % for muscular-but-fat, 25 to 40 % for overweight. A trained man who picks muscular-but-fat can't be read above 28 %. If you log a body fat at a weekly check-in, the next target is computed from it.
+
+The bands and their deficits are IronQuest's rules for men, so women should not use these numbers. A physical job on top of training also puts real maintenance above the table's, since the highest multiplier IronQuest assigns is 1.725.
+
+In IronQuest, the 210 lb man gets his 2,100 kcal and 114 g of protein on day 1. The week he reads under 25 %, the check-in moves him to 2,350 kcal without him redoing any math, and the [20 % plan](https://ironquest.app/blog/should-i-bulk-or-cut-at-20-percent-body-fat) and the [road from 20 to 15 %](https://ironquest.app/blog/how-long-from-20-to-15-percent-body-fat) take over from there.
+
+Questions:
+
+Q: Should I do a recomp instead of a cut at 25 % body fat?
+A: In IronQuest the two share the same calories. The skinny-fat silhouette covers 18 to 25 % body fat and runs a recomp, the muscular-but-fat one covers 18 to 28 % and runs a cut, and both take the band deficit off maintenance, so the same body-fat reading gives the same calories. The muscular-but-fat silhouette can be read up to 28 %, the skinny-fat one only up to 25 %.
+
+Q: How much protein do I need at 25 % body fat?
+A: IronQuest sets protein at 1.6 g per kg of lean mass, on a cut and on a build. At 25 % body fat that is 98 g a day at 180 lb (81.6 kg), 114 g at 210 lb (95.3 kg) and 131 g at 240 lb (108.9 kg). Reading lean mass keeps the fat you carry from pushing the number up.
+
+Q: What happens when I reach 10 % body fat?
+A: The cut ends at the first weekly review that reads 10 % or less. The plan moves to maintenance calories and a build, and adds 200 kcal a day only after 2 weekly reviews in a row without a gain, up to 600 kcal.
+
+Sources:
+
+- [Forbes, 2000, Annals of the New York Academy of Sciences](https://doi.org/10.1111/j.1749-6632.2000.tb06482.x)
+- [Murphy and Koehler, 2022, Scandinavian Journal of Medicine and Science in Sports](https://doi.org/10.1111/sms.14075)
+- [Helms, Aragon and Fitschen, 2014, Journal of the International Society of Sports Nutrition](https://doi.org/10.1186/1550-2783-11-20)
+- [Garthe, Raastad, Refsnes, Koivisto and Sundgot-Borgen, 2011, International Journal of Sport Nutrition and Exercise Metabolism](https://doi.org/10.1123/ijsnem.21.2.97)
+
 ### Upper/lower/full body 3-day split: who should run it?
 
 URL: https://ironquest.app/blog/upper-lower-full-body-3-day-split
