@@ -6388,7 +6388,7 @@
 <loc>https://ironquest.app/blog</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog" />
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
-<lastmod>2026-12-22</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -6398,6 +6398,15 @@
 <xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog" />
 <lastmod>2026-12-23</lastmod>
 <changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ironquest.app/blog/lat-pulldown-vs-pull-up</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog/lat-pulldown-vs-pull-up" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog/tirage-vertical-ou-tractions" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ironquest.app/blog/lat-pulldown-vs-pull-up" />
+<lastmod>2026-12-24</lastmod>
+<changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
@@ -6459,6 +6468,9 @@
 </url>
 <url>
 <loc>https://ironquest.app/fr/blog/tirage-vertical-ou-tractions</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ironquest.app/blog/lat-pulldown-vs-pull-up" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://ironquest.app/fr/blog/tirage-vertical-ou-tractions" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ironquest.app/blog/lat-pulldown-vs-pull-up" />
 <lastmod>2026-12-12</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -6558,7 +6570,7 @@
 </url>
 <url>
 <loc>https://ironquest.app/blog/authors/dan-whitlock</loc>
-<lastmod>2026-12-08</lastmod>
+<lastmod>2026-12-24</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.3</priority>
 </url>

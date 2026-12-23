@@ -253,6 +253,109 @@ Updated: 2026-11-20
 
 ## Blog
 
+### Lat pulldown vs pull-up: which one, and when to switch
+
+URL: https://ironquest.app/blog/lat-pulldown-vs-pull-up
+Author: Dan Whitlock
+Updated: 2026-12-24
+
+Use the lat pulldown until you can do 10 strict pull-ups on your first set, then make the pull-up your main vertical pull. Both lifts lean mostly on the lats and biceps (Doma and colleagues, 2013). The pulldown goes up a plate at a time, and 8 weeks of standard pulldowns took a group of students from about 2 to about 6 pull-ups (Li and colleagues, 2025). To know when to test yourself on the bar, count your pulldown reps with your body weight on the stack.
+
+Key facts:
+
+- In Doma, Deakin and Ness (2013), the lats and biceps were among the most active of the 6 muscles measured in both the chin-up and the lat pulldown, with the lower-back muscles ranking alongside them on the way up of the chin-up.
+- Among 35 college men, the pulldown one-rep max averaged 0.93 times body weight, against 1.16 times for the pull-up, body weight plus added load (Johnson and colleagues, 2009).
+- In 25 trained men, pulldown reps with body weight on the stack tracked pull-up reps (r = 0.62), while the pulldown one-rep max did not (r = 0.09).
+- After 8 weeks of standard lat pulldowns, 3 sessions a week, the group average went from 2.18 to 5.82 pull-ups (Li and colleagues, 2025).
+- In IronQuest's gym programs that include pull-ups, a first set under 10 reps sends you to the assisted pull-up machine.
+
+If your first set of pull-ups stops short of 10 strict reps, the lat pulldown is the better lift for now. It trains the same muscles and goes up a plate at a time, until you can move your own body over the bar for proper sets. Past 10 strict reps, the pull-up takes the slot and a dip belt carries the progress from there. The number that tells you when to try sits on the pulldown: your reps with your body weight on the stack.
+
+#### Do the lat pulldown and the pull-up work the same muscles?
+
+Yes, the lats and the biceps do most of the work in both. [Doma, Deakin and Ness](https://doi.org/10.1080/14763141.2012.760204) compared the chin-up, the underhand version of the pull-up, with the lat pulldown in 2013. They put electrodes on 6 muscles: biceps, triceps, pectoralis major, latissimus dorsi, rectus abdominis and the lower-back muscles. In both lifts, the lats and the biceps were among the most active muscles, and on the chin-up the lower back joined them on the way up.
+
+The difference is in what moves. On a chin-up, your body travels to a fixed bar, with no seat and no thigh pad to brace against. In the lifting phase, the chin-up asked more of the biceps and the lower back, and the shoulders and the base of the neck moved more. In the lowering phase of the pulldown, the rectus abdominis worked harder. The authors called the chin-up the more functional of the two. They measured muscle activity during the lift and never tracked muscle growth over weeks, so the study can't say which one builds a wider back.
+
+On the pulldown, wedge your thighs under the pad, grip the bar overhand and pull it to the top of your chest without leaning back. You should feel it under the armpit and down the side of your back. If your forearms give out first, you are gripping the bar harder than you need to.
+
+#### Why can't you pull your own body weight on the stack?
+
+Because the two lifts don't load the same way: the same lifter moves more on the pull-up, relative to body weight. [Johnson and colleagues](https://doi.org/10.1519/JSC.0b013e3181a2d7f5) tested one-rep maxes on both lifts in 35 college men and 23 college women in 2009. On the pull-up, the load was body weight plus any weight added, or minus the help of a counterweight.
+
+The men's pulldown max averaged 0.93 times body weight. Their pull-up max averaged 1.16 times body weight. For the women, the figures were 0.55 and 0.73. The two maxes moved together in the men (r = 0.78), much less in the women (r = 0.44, not significant).
+
+| Body weight | Average pulldown max (0.93 x body weight) | Average pull-up max (1.16 x body weight) | Matching weight on a dip belt |
+| --- | --- | --- | --- |
+| 70 kg (154 lb) | 65 kg (144 lb) on the stack | 81 kg (179 lb) | 11 kg (25 lb) |
+| 80 kg (176 lb) | 74 kg (164 lb) on the stack | 93 kg (205 lb) | 13 kg (28 lb) |
+| 90 kg (198 lb) | 84 kg (185 lb) on the stack | 104 kg (230 lb) | 14 kg (32 lb) |
+
+The table applies the averages of Johnson's 35 men to 3 body weights. It is no prediction for you, because the spread from one man to the next was wide. It still makes one useful point. The average man in that sample couldn't pull his own body weight once on the pulldown, yet he could do a single pull-up with about 16 % of his body weight hanging from a belt. Pulling your body weight on the stack for 10 or 12 reps is a high standard.
+
+#### Which pulldown number says you're ready for pull-ups?
+
+Your reps with your body weight on the stack. [Sanchez-Moreno and colleagues](https://pubmed.ncbi.nlm.nih.gov/26176615/) tested 25 trained men in 2016. They measured each man's maximum pull-ups, his pulldown one-rep max, his pulldown reps at 80 % of that max, and his pulldown reps with his body weight on the stack.
+
+The pulldown one-rep max told them almost nothing about pull-ups (r = 0.09). Reps at 80 % of the max told them nothing either (r = −0.15). Reps with body weight on the stack were the best marker of the 3 (r = 0.62). The pulldown max rose with body mass and lean mass, so heavier men pulled more on the machine. Pull-ups went the other way, with fewer reps as body mass, lean mass or fat mass went up. The men with the most pull-ups were lighter and got more reps with their body weight on the stack.
+
+A simple test follows from that result. The day your first pulldown set goes through all its reps with your body weight on the pin, open the next session with one set of strict pull-ups: arms straight at the bottom, chin over the bar at the top, no kick. The study reports a correlation and sets no cut-off, so treat the 10-rep line as a gym rule.
+
+| Where your first set stands | What to do next session |
+| --- | --- |
+| Pulldown set 1 below your body weight on the stack | Stay on the pulldown and add a plate once every rep of every set goes through |
+| Pulldown set 1 at your body weight on the stack, every rep done | Open the session with one set of strict pull-ups |
+| Under 10 strict pull-ups on that set | Back to the pulldown or the assisted pull-up machine, and test again later |
+| 10 strict pull-ups or more | The pull-up becomes your main vertical pull |
+| Every rep of every pull-up set, 2 sessions in a row | Add weight on a dip belt |
+
+#### Do pulldowns make you better at pull-ups?
+
+Yes. [Li and colleagues](https://doi.org/10.1002/ejsc.12243) put 34 recreationally active male college students on the lat pulldown for 8 weeks. Each could do at least 1 pull-up at the start, and none had done systematic upper-body or back strength training in the previous 6 months. They trained 3 times a week, 4 sets of 12 reps with 3 minutes of rest, with the load rising from 65 to 80 % of their one-rep max.
+
+The group on a standard pulldown went from 2.18 to 5.82 pull-ups on average. The other group held 2 elastic bands fixed to the ends of the bar, so the load wobbled, and went from 2.18 to 8.47. The gap between the 2 groups is what the study set out to test. For a lifter stuck at 3 pull-ups, the first group is the useful one: plain pulldowns alone more than doubled their pull-ups in 8 weeks. The study had no group that skipped training, so part of the gain may come from practice at the test.
+
+[Halet and colleagues](https://doi.org/10.1519/JSC.0b013e3181b338ec) add a caveat. In 28 college women swimmers, pull-up reps were only moderately related to the pulldown one-rep max (r = 0.34, not significant), and not at all to reps at 80 % of it (r = 0.07). The authors concluded that one lift can't stand in for the other. The pulldown gets you ready for pull-ups, and only a set on the bar tells you that you're there.
+
+#### Which one builds a wider back?
+
+The one you can load with clean reps on every set. Back width comes from the lats, and both lifts train them. A lifter with 3 pull-ups can't do 3 sets of 10 to 12 reps on the bar. He ends up with half reps and a swing. On the pulldown, he picks the weight that matches his reps and gets full range on every one.
+
+Past 10 strict pull-ups, the pull-up earns the slot. Your whole body travels to the bar, and Doma's chin-up data show more lower-back work on the way up. From there it loads with a dip belt, one plate at a time. The pulldown keeps a place later in the session, or with a neutral-grip V-handle for a different angle.
+
+Width matters for the V that the [golden ratio calculator](https://ironquest.app/golden-ratio-calculator) measures: shoulders at 1.618 times your waist. Lats widen the frame under the arms, and side delts do most of the work at the top. [How many sets a week shoulders need](https://ironquest.app/blog/how-many-sets-a-week-for-shoulders) covers the side-delt dose, and [do obliques make your waist wider](https://ironquest.app/blog/do-obliques-make-your-waist-wider) covers the other half of the ratio.
+
+#### What does IronQuest do with pulldowns and pull-ups?
+
+IronQuest places the pulldown or the pull-up according to the program your answers give you: equipment, level and sessions a week. At the gym, on 1 to 3 sessions a week, beginner or trained, the vertical pull is the cable pulldown. It runs 3 sets of 12, 10 then 8 reps with 90 seconds of rest, the weight going up each set as the reps come down. Once you get every rep of every set, the session note tells you to add one plate on the stack the next session.
+
+The 4-session upper/lower programs keep a pulldown on both upper days, one with a bar and one with a neutral-grip handle. Pull-ups come in with the programs for trained lifters at 5 sessions a week and more. They open the pull session, or come straight after the barbell row, in 10, 8 then 6 reps with 2 minutes 30 seconds of rest. Under 10 reps on the first set, the note sends you to the assisted pull-up machine. Once every rep of every set goes through 2 sessions in a row, you add weight on a belt. That's the same 10-rep line as the test above. If you report a shoulder or arm problem during setup, the pull-up and the cable pulldown both become a neutral-grip pulldown.
+
+If the pulldown station is taken, IronQuest has demos for 4,510 exercises and swaps one for another in a single tap during the session. The [lat pulldown alternatives](https://ironquest.app/exercises/lat-pulldown-alternatives) page lists the closest options, and the [weighted pull-up alternatives](https://ironquest.app/exercises/weighted-pull-up-alternatives) page covers the belt stage. With IronQuest, each session opens on the weights you logged last time, the note tells you when to add a plate, and on pull-ups when to use the assisted machine or add weight on a belt. The weekly check-in puts your shoulder measurement next to your golden shoulder number, 1.618 times the ideal waist for your height.
+
+Questions:
+
+Q: Wide grip or close grip on the lat pulldown?
+A: The way your palms face matters more than how wide your hands are. In Lusk, Hale and Russell (2010), 12 men pulled at 70 % of their one-rep max, and the overhand grip worked the lats harder than the underhand grip at both widths.
+
+Q: Should the pulldown bar go in front of or behind the head?
+A: In front, down to the top of the chest or just under the chin, with your head straight. That is the version Lusk and colleagues (2010) tested, with the bar pulled to the front, and the one Li and colleagues (2025) used, with the bar pulled below the chin.
+
+Q: Are chin-ups harder on the biceps than pulldowns?
+A: On the way up, yes. Doma, Deakin and Ness (2013) found more biceps and lower-back activity in the lifting phase of the chin-up than in the pulldown. On the pulldown itself, Lusk and colleagues (2010) found no effect of grip on biceps activity.
+
+Q: How long does it take to go from a few pull-ups to 10?
+A: None of the studies cited here gives a timeline for 10 pull-ups. In Li and colleagues (2025), 8 weeks of pulldowns, 3 sessions a week, took the standard group's average from about 2 to about 6 pull-ups, with wide gaps from one person to the next.
+
+Sources:
+
+- [Doma, Deakin and Ness, 2013, Sports Biomechanics](https://doi.org/10.1080/14763141.2012.760204)
+- [Johnson, Lynch, Nash, Cygan and Mayhew, 2009, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0b013e3181a2d7f5)
+- [Sanchez-Moreno, Pareja-Blanco, Diaz-Cueli and González-Badillo, 2016, Journal of Sports Medicine and Physical Fitness](https://pubmed.ncbi.nlm.nih.gov/26176615/)
+- [Li, Yan, Qiao, Quan, Chen, Gong, Niu and Wang, 2025, European Journal of Sport Science](https://doi.org/10.1002/ejsc.12243)
+- [Lusk, Hale and Russell, 2010, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0b013e3181ddb0ab)
+- [Halet, Mayhew, Murphy and Fanthorpe, 2009, Journal of Strength and Conditioning Research](https://doi.org/10.1519/JSC.0b013e3181b338ec)
+
 ### Should I bulk or cut at 25 % body fat?
 
 URL: https://ironquest.app/blog/should-i-bulk-or-cut-at-25-percent-body-fat
